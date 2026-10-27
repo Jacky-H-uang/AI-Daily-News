@@ -17,6 +17,7 @@
 
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
+- [RSI 研究者之间有哪些分歧？](podcast/rsi-researchers-debate-中文总结.md) — John Schulman、Beren Millidge 与 Charlie O’Neill 讨论递归自我改进的瓶颈、自动化研究员的训练方式、长时程 RL、持续学习与时间线预测。
 - [Noam Brown：智能体集群、对齐与递归自我改进](podcast/noam-brown-podcast-中文总结.md) — Dwarkesh Patel 对话 OpenAI 研究员 Noam Brown，讨论多智能体协作、递归自我改进（RSI）、奖励黑客与思维链监控。
 
 ## Blog
@@ -35,9 +36,10 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 按收录日期倒序更新，最新内容放在最前面。
 
-| 日期 | 来源 / 作者 | 内容 | 分类 | 主题 | 中文总结 |
+| 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-26 | Dwarkesh Patel × Noam Brown | [Noam Brown – Agent swarms, alignment, & recursive self-improvement](https://www.dwarkesh.com/p/noam-brown) | Podcast | 多智能体、对齐、RSI | [阅读总结](podcast/noam-brown-podcast-中文总结.md) |
+| 2026-10-27 | Dwarkesh Podcast × John Schulman（**Thinking Machines**）、Beren Millidge（**Zyphra**）、Charlie O’Neill（**Baseten**） | [AI researchers debate how close we are to recursive self-improvement](https://www.dwarkesh.com/p/john-beren-charlie) | Podcast | RSI、RL、持续学习 | [阅读总结](podcast/rsi-researchers-debate-中文总结.md) |
+| 2026-10-26 | Dwarkesh Podcast × Noam Brown（**OpenAI**） | [Noam Brown – Agent swarms, alignment, & recursive self-improvement](https://www.dwarkesh.com/p/noam-brown) | Podcast | 多智能体、对齐、RSI | [阅读总结](podcast/noam-brown-podcast-中文总结.md) |
 
 ## 文件夹结构
 
@@ -45,6 +47,7 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 .
 ├── README.md
 ├── podcast/                  # 播客与访谈总结
+│   ├── rsi-researchers-debate-中文总结.md
 │   └── noam-brown-podcast-中文总结.md
 ├── blog/                     # 博客与技术文章总结
 └── news/                     # Startup / Neo Lab 新闻与动态
