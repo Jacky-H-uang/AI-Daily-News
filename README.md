@@ -28,9 +28,33 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 ## Startup / Neo Lab News
 
-初创公司与 Neo Lab 的产品、研究、融资及团队动态，存放于 [`news/`](news/)。
+AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
-暂无收录。
+- [OpenAI 与 Anthropic 宣称反驳指数时间假说](news/openai-anthropic-eth-中文总结.md) — 两家实验室的数学主张仍待人类专家验证，不等于解决 P vs NP。
+- [Google DeepMind 发布 Genie 4](news/google-genie-4-中文总结.md) — 实时交互世界模型加入原生音频、自然语言控制与最长约两分钟的场景连贯性。
+- [Oracle 深化与 OpenAI 合作](news/oracle-openai-ai-workspace-中文总结.md) — ChatGPT 与 Codex 接入企业应用，OCI 继续扩展软硬件生态。
+- [Apple Creator Studio 支持 MCP](news/apple-creator-studio-mcp-中文总结.md) — Keynote、Pages、Numbers 将向外部 AI 代理开放文档读写与自动化工作流。
+- [Broadcom 为 Anthropic 安排芯片融资](news/broadcom-anthropic-chip-financing-中文总结.md) — 630 亿美元 SPV 融资安排折射 AI 算力扩张与供应商金融的深度绑定。
+- [微软开放自愿离职买断](news/microsoft-voluntary-buyouts-中文总结.md) — 约 6 万名员工符合申请资格，不等于同等人数已经离职。
+- [Infisical 获 4000 万美元 B 轮](news/infisical-series-b-中文总结.md) — 为 AI 代理提供凭据隔离、身份和权限管理。
+- [Hyphenate 获 4500 万美元 A 轮](news/hyphenate-series-a-中文总结.md) — 用可审计的 AI 代理执行跨系统财务流程。
+- [Machenta 获 4000 万美元种子轮](news/machenta-seed-中文总结.md) — 探索仿真预训练与一次示范驱动的机器人即时学习。
+- [Avante 获 3000 万美元 A 轮](news/avante-series-a-中文总结.md) — 将 AI 代理用于企业福利合同、理赔、续约与员工咨询。
+
+### News 写作方式
+
+统一信息逻辑，但不统一小标题。每篇开头直接给出核心结论，再根据新闻内容命名小标题，避免机械套用模板。
+
+写作时应回答四个问题：
+
+1. 发生了什么，哪些数字、能力或背景最关键？
+2. 这条新闻为什么值得追踪，它与此前情况有何不同？
+3. 哪些是已知事实，哪些仍是公司自述或待验证主张？
+4. 后续出现什么证据或变化，才值得更新判断？
+
+小标题应概括本条新闻特有的问题、机制或争议，而不是重复使用“速览”“关键细节”“为什么重要”等通用标题。
+
+配图只采用对应报道或官方公告中的图片，本地保存至 `news/images/` 并注明来源；没有可靠对应图片时不强行补图。
 
 ## 每日记录
 
@@ -38,6 +62,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-28 | Business Insider × **OpenAI／Anthropic** | [OpenAI 与 Anthropic 宣称反驳 ETH](https://www.businessinsider.tw/article/8882) | News | AI 数学研究、形式化验证 | [阅读总结](news/openai-anthropic-eth-中文总结.md) |
+| 2026-10-28 | TechCrunch × **Google DeepMind** | [Genie 4 世界模型加入原生音频](https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/) | News | 世界模型、机器人仿真 | [阅读总结](news/google-genie-4-中文总结.md) |
+| 2026-10-28 | UNWIRE.PRO × **Oracle／OpenAI** | [Oracle AI Workspace 与企业集成](https://unwire.pro/2026/10/28/oracle-openai-ai-workspace-chatgpt-amd-intel-oci/ai/) | News | 企业 Agent、云基础设施 | [阅读总结](news/oracle-openai-ai-workspace-中文总结.md) |
+| 2026-10-28 | 联合新闻网 × **Apple** | [Creator Studio 与 iWork 支持 MCP](https://tech.udn.com/tech/story/123454/9841062) | News | MCP、办公 Agent | [阅读总结](news/apple-creator-studio-mcp-中文总结.md) |
+| 2026-10-28 | TechNews × **Broadcom／Anthropic** | [630 亿美元芯片融资安排](https://technews.tw/2026/10/27/broadcom-anthropic-deal/) | News | AI 算力、供应商融资 | [阅读总结](news/broadcom-anthropic-chip-financing-中文总结.md) |
+| 2026-10-28 | 澎湃新闻 × **Microsoft** | [约 6 万名员工获自愿买断资格](https://www.thepaper.cn/newsDetail_forward_34340081) | News | 组织调整、AI 投资 | [阅读总结](news/microsoft-voluntary-buyouts-中文总结.md) |
+| 2026-10-28 | PR Newswire × **Infisical** | [4000 万美元 B 轮融资](https://www.prnewswire.com/news-releases/infisical-raises-40-million-at-600-million-valuation-to-secure-the-ai-agent-economy-302920994.html) | News | Agent 安全、密钥管理 | [阅读总结](news/infisical-series-b-中文总结.md) |
+| 2026-10-28 | Unite.AI × **Hyphenate** | [4500 万美元 A 轮融资](https://www.unite.ai/hyphenate-raises-45m-series-a-autonomous-finance-agents/) | News | 财务 Agent、审计 | [阅读总结](news/hyphenate-series-a-中文总结.md) |
+| 2026-10-28 | Unite.AI × **Machenta** | [4000 万美元种子轮融资](https://www.unite.ai/machenta-raises-40m-seed-instant-robot-learning/) | News | 机器人、一次示范学习 | [阅读总结](news/machenta-seed-中文总结.md) |
+| 2026-10-28 | GeekWire × **Avante** | [3000 万美元 A 轮融资](https://www.geekwire.com/2026/seattle-startup-avante-raises-30m-to-bring-ai-agents-to-corporate-benefits-teams/) | News | 福利 Agent、垂直应用 | [阅读总结](news/avante-series-a-中文总结.md) |
 | 2026-10-27 | Dwarkesh Podcast × John Schulman（**Thinking Machines**）、Beren Millidge（**Zyphra**）、Charlie O’Neill（**Baseten**） | [AI researchers debate how close we are to recursive self-improvement](https://www.dwarkesh.com/p/john-beren-charlie) | Podcast | RSI、RL、持续学习 | [阅读总结](podcast/rsi-researchers-debate-中文总结.md) |
 | 2026-10-26 | Dwarkesh Podcast × Noam Brown（**OpenAI**） | [Noam Brown – Agent swarms, alignment, & recursive self-improvement](https://www.dwarkesh.com/p/noam-brown) | Podcast | 多智能体、对齐、RSI | [阅读总结](podcast/noam-brown-podcast-中文总结.md) |
 
@@ -46,11 +80,9 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 ```text
 .
 ├── README.md
-├── podcast/                  # 播客与访谈总结
-│   ├── rsi-researchers-debate-中文总结.md
-│   └── noam-brown-podcast-中文总结.md
+├── podcast/                  # 2 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # Startup / Neo Lab 新闻与动态
+└── news/                     # 10 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
