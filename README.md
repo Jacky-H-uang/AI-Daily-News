@@ -30,6 +30,14 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+- [Google DeepMind 发布 Gemini 4 Carbon](news/gemini-4-carbon-中文总结.md) — 优先向网络安全防御者开放，强化长时程工程、漏洞发现与修复能力。
+- [微软与 Alphabet 同日财报](news/microsoft-alphabet-earnings-中文总结.md) — AI 云业务继续增长，但巨额基础设施投入使自由现金流表现出现分化。
+- [微软把 Copilot Harness 开放给 Foundry 开发者](news/microsoft-copilot-harness-foundry-中文总结.md) — 将多模型编排、工具、沙箱与治理能力变成托管 Agent 服务。
+- [Liquid AI 发布 LFM3](news/liquid-ai-lfm3-中文总结.md) — 六个约 2B 参数的专用模型共用开放底座，面向本地微调和端侧部署。
+- [Fragment 携 5600 万美元融资亮相](news/fragment-56m-funding-中文总结.md) — 用 Agent 调查和解决采购、订单与付款流程中的异常。
+- [General Compute 获 1 亿美元 A 轮](news/general-compute-series-a-中文总结.md) — 以专用芯片和托管推理服务切入算力基础设施。
+- [百奥几何 A 轮系列融资超 1 亿美元](news/biogeometry-series-a-plus-中文总结.md) — 同时投入生物模型、自动化实验室与自研药物管线。
+- [美国司法部问询英伟达收购 Hugging Face](news/nvidia-hugging-face-doj-inquiry-中文总结.md) — 监管关注 AI 模型与工具分发入口的竞争影响，目前不等于已认定违法。
 - [OpenAI 与 Anthropic 宣称反驳指数时间假说](news/openai-anthropic-eth-中文总结.md) — 两家实验室的数学主张仍待人类专家验证，不等于解决 P vs NP。
 - [Google DeepMind 发布 Genie 4](news/google-genie-4-中文总结.md) — 实时交互世界模型加入原生音频、自然语言控制与最长约两分钟的场景连贯性。
 - [Oracle 深化与 OpenAI 合作](news/oracle-openai-ai-workspace-中文总结.md) — ChatGPT 与 Codex 接入企业应用，OCI 继续扩展软硬件生态。
@@ -62,6 +70,14 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-29 | Google 官方 × **Google DeepMind** | [Gemini 4 Carbon 发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) | News | 网络安全、长时程 Agent | [阅读总结](news/gemini-4-carbon-中文总结.md) |
+| 2026-10-29 | Barron's × **Microsoft／Alphabet** | [微软与 Alphabet 同日财报](https://www.barrons.com/articles/microsoft-earnings-stock-price-ai-ce971f77) | News | AI 云、资本开支、现金流 | [阅读总结](news/microsoft-alphabet-earnings-中文总结.md) |
+| 2026-10-29 | Microsoft 官方 × **Microsoft／GitHub** | [Copilot Harness 进入 Foundry](https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/) | News | Agent 编排、多模型、开发平台 | [阅读总结](news/microsoft-copilot-harness-foundry-中文总结.md) |
+| 2026-10-29 | Liquid AI 官方 × **Liquid AI** | [LFM3 开放模型系列](https://www.liquid.ai/blog/lfm3) | News | 开放权重、端侧模型、多模态 | [阅读总结](news/liquid-ai-lfm3-中文总结.md) |
+| 2026-10-29 | GlobeNewswire × **Fragment** | [5600 万美元融资与采购 Agent](https://www.globenewswire.com/news-release/2026/10/28/3390260/0/en/fragment-launches-with-56-million-to-automate-the-work-enterprise-software-leaves-behind.html) | News | 企业 Agent、采购、初创融资 | [阅读总结](news/fragment-56m-funding-中文总结.md) |
+| 2026-10-29 | General Compute 官方 × **General Compute** | [1 亿美元 A 轮融资](https://www.generalcompute.com/blog/general-compute-100m-series-a) | News | 推理云、专用芯片、初创融资 | [阅读总结](news/general-compute-series-a-中文总结.md) |
+| 2026-10-29 | 界面新闻 × **百奥几何** | [A 轮系列融资超 1 亿美元](https://k.sina.cn/article_6192937794_17120bb4202002vvfs.html) | News | AI for Science、自动化实验室 | [阅读总结](news/biogeometry-series-a-plus-中文总结.md) |
+| 2026-10-29 | Reuters × **NVIDIA／Hugging Face** | [美国司法部问询收购竞争影响](https://www.reuters.com/world/us-doj-is-inquiring-about-nvidias-purchase-hugging-face-sources-say-2026-10-28/) | News | AI 并购、反垄断、开放生态 | [阅读总结](news/nvidia-hugging-face-doj-inquiry-中文总结.md) |
 | 2026-10-28 | Business Insider × **OpenAI／Anthropic** | [OpenAI 与 Anthropic 宣称反驳 ETH](https://www.businessinsider.tw/article/8882) | News | AI 数学研究、形式化验证 | [阅读总结](news/openai-anthropic-eth-中文总结.md) |
 | 2026-10-28 | TechCrunch × **Google DeepMind** | [Genie 4 世界模型加入原生音频](https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/) | News | 世界模型、机器人仿真 | [阅读总结](news/google-genie-4-中文总结.md) |
 | 2026-10-28 | UNWIRE.PRO × **Oracle／OpenAI** | [Oracle AI Workspace 与企业集成](https://unwire.pro/2026/10/28/oracle-openai-ai-workspace-chatgpt-amd-intel-oci/ai/) | News | 企业 Agent、云基础设施 | [阅读总结](news/oracle-openai-ai-workspace-中文总结.md) |
@@ -82,7 +98,7 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md
 ├── podcast/                  # 2 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 10 篇研究、产品、融资及行业新闻总结
+└── news/                     # 18 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
