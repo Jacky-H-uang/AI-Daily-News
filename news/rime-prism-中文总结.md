@@ -5,6 +5,7 @@
 - **发布日期**：2026-10-28
 - **收录日期**：2026-10-30
 - **原文链接**：https://dealroom.co/news/167796-voice-ai-startup-rime-launches-prism-after-24m-series-a/
+- **配图**：![Rime Prism](https://mmx.prnewswire.com/media/MS2022856/2026-10-28-ID-363450-Rime-AI.jpg?id=OA3045216&p=medium)（图片来源：Rime 官方 PR Newswire 通稿配图）
 
 ## 核心结论
 

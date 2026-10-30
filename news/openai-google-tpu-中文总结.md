@@ -5,6 +5,7 @@
 - **发布日期**：2026-10-27（The Information 报道）/ 2026-10-28（多家媒体跟进）
 - **收录日期**：2026-10-30
 - **原文链接**：https://www.siliconreport.com/openai-pursues-purchase-of-google-tpus-report-says
+- **配图**：![Google TPU](https://storage.googleapis.com/gweb-cloudblog-publish/images/1_Z5xATZ3.max-2000x2000.png)（图片来源：Google Cloud 官方博客 TPU 资料图）
 
 ## 核心结论
 

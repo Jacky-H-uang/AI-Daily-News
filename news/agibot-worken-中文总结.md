@@ -5,6 +5,7 @@
 - **发布日期**：2026-10-29（上海 Innovation Day 2026）
 - **收录日期**：2026-10-30
 - **原文链接**：https://www.prnewswire.com/apac/news-releases/agibot-introduces-worken-to-measure-productive-robot-work-at-agibot-innovation-day-2026-302923481.html
+- **配图**：![AGIBOT Innovation Day](https://mmx.prnewswire.com/media/MS2023470/20261029040008EDT_image_1.jpg?id=OA3047211)（图片来源：PR Newswire 官方通稿现场图）
 
 ## 核心结论
 

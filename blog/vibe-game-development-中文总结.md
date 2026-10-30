@@ -5,6 +5,7 @@
 - **发布日期**：2026-10-28
 - **收录日期**：2026-10-30
 - **原文链接**：https://simonwillison.net/2026/Oct/28/vibe-game-development/
+- **配图**：![Tree Appreciator 游戏截图](https://static.simonwillison.net/static/2026/tree-appreciator.webp)（图片来源：Simon Willison 博客原文配图）
 
 ## 核心结论
 

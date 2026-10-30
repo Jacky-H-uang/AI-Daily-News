@@ -5,6 +5,7 @@
 - **发布日期**：2026-10-29（此前 2026-10-06 为公开预览）
 - **收录日期**：2026-10-30
 - **原文链接**：https://www.pymnts.com/news/artificial-intelligence/2026/mistral-touts-cyber-capabilities-chonk-ai-model/
+- **配图**：![Mistral Large 4](https://www.pymnts.com/wp-content/uploads/2024/02/Mistral-AI.jpg?w=620)（图片来源：PYMNTS 报道主图，Mistral 品牌图）
 
 ## 核心结论
 

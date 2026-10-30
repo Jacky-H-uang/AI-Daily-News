@@ -17,7 +17,7 @@
 
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
-- [Practical AI：中西部 AI 峰会特辑](podcast/practical-ai-midwest-ai-summit-podcast-中文总结.md) — 如何做出“够用且可信”的 AI 工作流；本稿为依据节目简介整理的短版。
+- [Practical AI：中西部 AI 峰会特辑](podcast/practical-ai-midwest-ai-summit-podcast-中文总结.md) — 如何做出“够用且可信”的 AI 工作流；Heidi Porter 部分依据公开文字稿展开，其余段落依据节目简介。
 - [RSI 研究者之间有哪些分歧？](podcast/rsi-researchers-debate-中文总结.md) — John Schulman、Beren Millidge 与 Charlie O’Neill 讨论递归自我改进的瓶颈、自动化研究员的训练方式、长时程 RL、持续学习与时间线预测。
 - [Noam Brown：智能体集群、对齐与递归自我改进](podcast/noam-brown-podcast-中文总结.md) — Dwarkesh Patel 对话 OpenAI 研究员 Noam Brown，讨论多智能体协作、递归自我改进（RSI）、奖励黑客与思维链监控。
 

@@ -5,6 +5,7 @@
 - **发布日期**：2026-10-29
 - **收录日期**：2026-10-30
 - **原文链接**：https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/
+- **配图**：![Spawn 游戏内截图](https://static.simonwillison.net/static/2026-10-29/IMG_9406.webp)（图片来源：Simon Willison 博客原文配图）
 
 ## 核心结论
 

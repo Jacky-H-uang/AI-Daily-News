@@ -5,6 +5,7 @@
 - **发布日期**：2026-10-29
 - **收录日期**：2026-10-30
 - **原文链接**：https://www.roboticstomorrow.com/news/2026/10/29/opentrons-announces-40m-series-e-round-to-standardize-ai-driven-science-on-its-robots/27316/
+- **配图**：![Opentrons](https://mms.businesswire.com/media/20261029104545/en/2951410/22/Opentrons_Logo_1.jpg)（图片来源：官方 BusinessWire 通稿附图）
 
 ## 核心结论
 
