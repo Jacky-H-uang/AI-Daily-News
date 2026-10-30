@@ -17,6 +17,7 @@
 
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
+- [Practical AI：中西部 AI 峰会特辑](podcast/practical-ai-midwest-ai-summit-podcast-中文总结.md) — 如何做出“够用且可信”的 AI 工作流；本稿为依据节目简介整理的短版。
 - [RSI 研究者之间有哪些分歧？](podcast/rsi-researchers-debate-中文总结.md) — John Schulman、Beren Millidge 与 Charlie O’Neill 讨论递归自我改进的瓶颈、自动化研究员的训练方式、长时程 RL、持续学习与时间线预测。
 - [Noam Brown：智能体集群、对齐与递归自我改进](podcast/noam-brown-podcast-中文总结.md) — Dwarkesh Patel 对话 OpenAI 研究员 Noam Brown，讨论多智能体协作、递归自我改进（RSI）、奖励黑客与思维链监控。
 
@@ -24,12 +25,20 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
-暂无收录。
+- [2026 年 10 月，Vibe Coding 游戏迎来拐点](blog/vibe-game-development-中文总结.md) — 模型终于能做出“真正好玩”的游戏，瓶颈从“能不能做”转向“想什么”。
+- [Spawn 如何用一群智能体“每小时上线”](blog/spawn-ai-pilled-中文总结.md) — 智能体直接改线上代码、每小时发布，token 花费约为工资支出的 30 倍。
 
 ## Startup / Neo Lab News
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+- [Mistral Large 4「Le Chonk」开放权重发布](news/mistral-large-4-le-chonk-中文总结.md) — 约 1 万亿参数、52B 激活的开源编码与网络安全旗舰，许可证留有 MaaS 例外。
+- [OpenAI × ServiceNow 扩大合作](news/openai-servicenow-中文总结.md) — ServiceNow MCP 插件即日起可在 ChatGPT 中使用，多数能力仍是 2027 年路线图。
+- [智元 Innovation Day：Worken 与 GO-3、G2 Max](news/agibot-worken-中文总结.md) — 提出“有效智能工时”Worken 度量，发布 GO-3 预览与工业机器人 G2 Max。
+- [Rime 推出 Prism 企业语音模型](news/rime-prism-中文总结.md) — “先写后说”的文本检查点设计，瞄准医疗、金融等受监管客服场景。
+- [Opentrons 获 4000 万美元 E 轮](news/opentrons-series-e-中文总结.md) — 把 AI 实验做成可重复的机器人流水线，押注“自主科学”执行层。
+- [据报道：OpenAI 计划直接购买 Google TPU](news/openai-google-tpu-中文总结.md) — 尚未获双方确认，指向头部厂商芯片供应从单一依赖转向多源组合。
+- [Neocloud 资本潮：NexGen 与 Nscale](news/neocloud-nexgen-nscale-中文总结.md) — GPU 算力变成可抵押、可证券化的资产，一级与二级市场同时为它定价。
 - [Google DeepMind 发布 Gemini 4 Carbon](news/gemini-4-carbon-中文总结.md) — 优先向网络安全防御者开放，强化长时程工程、漏洞发现与修复能力。
 - [微软与 Alphabet 同日财报](news/microsoft-alphabet-earnings-中文总结.md) — AI 云业务继续增长，但巨额基础设施投入使自由现金流表现出现分化。
 - [微软把 Copilot Harness 开放给 Foundry 开发者](news/microsoft-copilot-harness-foundry-中文总结.md) — 将多模型编排、工具、沙箱与治理能力变成托管 Agent 服务。
@@ -70,6 +79,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-30 | PYMNTS × **Mistral AI** | [Mistral Large 4「Le Chonk」开放权重发布](https://www.pymnts.com/news/artificial-intelligence/2026/mistral-touts-cyber-capabilities-chonk-ai-model/) | News | 开源大模型、编码、网络安全 | [阅读总结](news/mistral-large-4-le-chonk-中文总结.md) |
+| 2026-10-30 | OpenAI 官方 × **OpenAI／ServiceNow** | [OpenAI × ServiceNow 扩大合作](https://openai.com/index/openai-servicenow-partnership-expansion) | News | 企业 Agent、ITSM | [阅读总结](news/openai-servicenow-中文总结.md) |
+| 2026-10-30 | PR Newswire × **智元机器人（AGIBOT）** | [智元 Innovation Day：Worken 与 GO-3、G2 Max](https://www.prnewswire.com/apac/news-releases/agibot-introduces-worken-to-measure-productive-robot-work-at-agibot-innovation-day-2026-302923481.html) | News | 具身智能、机器人 | [阅读总结](news/agibot-worken-中文总结.md) |
+| 2026-10-30 | Dealroom × **Rime** | [Rime 推出 Prism 企业语音模型](https://dealroom.co/news/167796-voice-ai-startup-rime-launches-prism-after-24m-series-a/) | News | 语音 AI、企业客服 | [阅读总结](news/rime-prism-中文总结.md) |
+| 2026-10-30 | RoboticsTomorrow × **Opentrons Labworks** | [Opentrons 获 4000 万美元 E 轮](https://www.roboticstomorrow.com/news/2026/10/29/opentrons-announces-40m-series-e-round-to-standardize-ai-driven-science-on-its-robots/27316/) | News | AI for Science、实验室自动化 | [阅读总结](news/opentrons-series-e-中文总结.md) |
+| 2026-10-30 | Silicon Report × **OpenAI／Google** | [据报道：OpenAI 计划直接购买 Google TPU](https://www.siliconreport.com/openai-pursues-purchase-of-google-tpus-report-says) | News | 算力、芯片 | [阅读总结](news/openai-google-tpu-中文总结.md) |
+| 2026-10-30 | Citybiz × **NexGen Cloud／Nscale** | [Neocloud 资本潮：NexGen 获 1.06 亿美元 GPU 融资，Nscale 据报冲刺 IPO](https://www.citybiz.co/article/926634/usd-ai-leads-106-million-financing-for-nexgen-clouds-gpu-expansion-in-finland/) | News | 算力基建、GPU 融资 | [阅读总结](news/neocloud-nexgen-nscale-中文总结.md) |
+| 2026-10-30 | Simon Willison × **Simon Willison** | [2026 年 10 月，Vibe Coding 游戏迎来拐点](https://simonwillison.net/2026/Oct/28/vibe-game-development/) | Blog | Vibe Coding、游戏 | [阅读总结](blog/vibe-game-development-中文总结.md) |
+| 2026-10-30 | Simon Willison × **Spawn** | [Spawn 如何用一群智能体“每小时上线”](https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/) | Blog | 智能体开发、生产发布 | [阅读总结](blog/spawn-ai-pilled-中文总结.md) |
+| 2026-10-30 | Practical AI × **SEP** | [中西部 AI 峰会特辑](https://ms.podbean.com/podcast-detail/322wa-701df/Practical-AI-Podcast) | Podcast | AI 工作流、组织落地 | [阅读总结](podcast/practical-ai-midwest-ai-summit-podcast-中文总结.md) |
 | 2026-10-29 | Google 官方 × **Google DeepMind** | [Gemini 4 Carbon 发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) | News | 网络安全、长时程 Agent | [阅读总结](news/gemini-4-carbon-中文总结.md) |
 | 2026-10-29 | Barron's × **Microsoft／Alphabet** | [微软与 Alphabet 同日财报](https://www.barrons.com/articles/microsoft-earnings-stock-price-ai-ce971f77) | News | AI 云、资本开支、现金流 | [阅读总结](news/microsoft-alphabet-earnings-中文总结.md) |
 | 2026-10-29 | Microsoft 官方 × **Microsoft／GitHub** | [Copilot Harness 进入 Foundry](https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work/) | News | Agent 编排、多模型、开发平台 | [阅读总结](news/microsoft-copilot-harness-foundry-中文总结.md) |
@@ -96,9 +115,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 2 篇播客与访谈总结
+├── podcast/                  # 3 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 18 篇研究、产品、融资及行业新闻总结
+└── news/                     # 25 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
