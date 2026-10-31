@@ -17,6 +17,7 @@
 
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
+- [Eye on A.I.：AI 智能体将拿走 50% 的流量](podcast/eye-on-ai-tealium-podcast-中文总结.md) — Tealium CEO Jeff Lunsford 谈智能体流量已占约 20%、一年内或升至 50%，以及实时数据层为何是关键；本稿依据节目简介整理，未找到完整文字稿。
 - [Practical AI：中西部 AI 峰会特辑](podcast/practical-ai-midwest-ai-summit-podcast-中文总结.md) — 如何做出“够用且可信”的 AI 工作流；Heidi Porter 部分依据公开文字稿展开，其余段落依据节目简介。
 - [RSI 研究者之间有哪些分歧？](podcast/rsi-researchers-debate-中文总结.md) — John Schulman、Beren Millidge 与 Charlie O’Neill 讨论递归自我改进的瓶颈、自动化研究员的训练方式、长时程 RL、持续学习与时间线预测。
 - [Noam Brown：智能体集群、对齐与递归自我改进](podcast/noam-brown-podcast-中文总结.md) — Dwarkesh Patel 对话 OpenAI 研究员 Noam Brown，讨论多智能体协作、递归自我改进（RSI）、奖励黑客与思维链监控。
@@ -25,6 +26,8 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+- [Simon Willison 转述：把一台任天堂 NES 编译进 Qwen 权重里](blog/nesformer-中文总结.md) — Drew Breunig 把 NES 的 6502 CPU 编译进 Qwen3.5 权重，600 帧与传统模拟器逐帧一致。
+- [Celine Xu：AI 救不了糟糕的软件](blog/ai-wont-save-bad-software-中文总结.md) — AI 写代码越快，软件工程纪律越重要；混乱代码同样会拖慢智能体。
 - [2026 年 10 月，Vibe Coding 游戏迎来拐点](blog/vibe-game-development-中文总结.md) — 模型终于能做出“真正好玩”的游戏，瓶颈从“能不能做”转向“想什么”。
 - [Spawn 如何用一群智能体“每小时上线”](blog/spawn-ai-pilled-中文总结.md) — 智能体直接改线上代码、每小时发布，token 花费约为工资支出的 30 倍。
 
@@ -32,6 +35,13 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+- [01.AI 获杭州国资数亿元投资、总部落户临平](news/01ai-hangzhou-中文总结.md) — 李开复公司全面转向企业 AI，总部落地临平并打造产业 AI 转型基地。
+- [四大实验室统一 AI 训练退出信号](news/ai-training-opt-out-中文总结.md) — 一个 robots.txt 规则可拒所有爬虫训练，Anthropic 已实施，其余三家 2027 年前落地。
+- [Cohere E 轮目标 70 亿加元、加拿大政府拟投 16 亿](news/cohere-series-e-中文总结.md) — 主权 AI 变成国家参股，估值 357 亿加元，Schwarz Group 领投。
+- [建筑 AI 创业公司 Dream 拿 1700 万美元种子轮](news/dream-architecture-中文总结.md) — a16z 领投，要造“建筑世界模型”，直接生成可施工图纸。
+- [Thrun 的 Dulo 拿下 1.3 亿美元种子轮（据报道）](news/dulo-seed-中文总结.md) — 为硬件设计造基础模型，The Information 报道、联合创始人已确认。
+- [前 Meta AI 总监 Rohit Patel 离职创业 Ndoc](news/ndoc-中文总结.md) — 不给表格贴 AI，要重做文档本身，3 人团队未融资。
+- [建筑机器人 Origin 隐身出道即拿 2000 万美元](news/origin-robots-中文总结.md) — OG-1 专做室内装修，Accel 与 Zacua 领投。
 - [Mistral Large 4「Le Chonk」开放权重发布](news/mistral-large-4-le-chonk-中文总结.md) — 约 1 万亿参数、52B 激活的开源编码与网络安全旗舰，许可证留有 MaaS 例外。
 - [OpenAI × ServiceNow 扩大合作](news/openai-servicenow-中文总结.md) — ServiceNow MCP 插件即日起可在 ChatGPT 中使用，多数能力仍是 2027 年路线图。
 - [智元 Innovation Day：Worken 与 GO-3、G2 Max](news/agibot-worken-中文总结.md) — 提出“有效智能工时”Worken 度量，发布 GO-3 预览与工业机器人 G2 Max。
@@ -79,6 +89,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-31 | TechNode × **01.AI** | [01.AI 获杭州国资数亿元投资、总部落户临平](https://technode.com/2026/10/30/kai-fu-lees-01-ai-secures-hangzhou-state-investment-worth-hundreds-of-millions-of-rmb/) | News | 企业 AI、融资 | [阅读总结](news/01ai-hangzhou-中文总结.md) |
+| 2026-10-31 | AI Weekly × **OpenAI／Google／Microsoft／Anthropic** | [四大实验室统一 AI 训练退出信号](https://aiweekly.co/alerts/openai-google-microsoft-anthropic-back-one-ai-opt-out-token) | News | 行业规则、训练数据 | [阅读总结](news/ai-training-opt-out-中文总结.md) |
+| 2026-10-31 | Pulse2 × **Cohere** | [Cohere E 轮目标 70 亿加元、加拿大政府拟投 16 亿](https://pulse2.com/cohere-announces-series-e-initial-close-targeting-up-to-c7-billion-at-c35-7-billion-valuation/) | News | 主权 AI、融资 | [阅读总结](news/cohere-series-e-中文总结.md) |
+| 2026-10-31 | Binance Square × **Dream** | [建筑 AI 创业公司 Dream 拿 1700 万美元种子轮](https://www.binance.com/en/square/post/10-30-2026-ai-architecture-startup-dream-raises-17-million-in-seed-funding-382816464183926) | News | 建筑 AI、世界模型、融资 | [阅读总结](news/dream-architecture-中文总结.md) |
+| 2026-10-31 | SiliconANGLE × **Dulo** | [Thrun 的 Dulo 拿下 1.3 亿美元种子轮（据报道）](https://siliconangle.com/2026/10/30/google-x-co-founder-sebastian-thrun-raises-130m-for-ai-engineering-startup-dulo/) | News | 硬件设计、基础模型、融资 | [阅读总结](news/dulo-seed-中文总结.md) |
+| 2026-10-31 | News18 × **Ndoc** | [前 Meta AI 总监 Rohit Patel 离职创业 Ndoc](https://www.news18.com/tech/former-meta-ai-director-rohit-patel-launches-startup-to-challenge-microsoft-office-says-adding-ai-to-spreadsheets-kills-my-soul-ws-l-10405254.html) | News | AI 原生文档、新产品 | [阅读总结](news/ndoc-中文总结.md) |
+| 2026-10-31 | evertiq × **Origin** | [建筑机器人 Origin 隐身出道即拿 2000 万美元](https://evertiq.com/news/2026-10-30-us-startup-origin-raises-20m-to-build-robots-for-construction) | News | 具身智能、建筑机器人、融资 | [阅读总结](news/origin-robots-中文总结.md) |
+| 2026-10-31 | Medium × **Celine Xu** | [AI 救不了糟糕的软件](https://medium.com/@yangxu_16238/ai-wont-save-you-from-bad-software-why-managers-still-need-engineering-discipline-9bf0270e90a2) | Blog | 工程纪律、AI 编程 | [阅读总结](blog/ai-wont-save-bad-software-中文总结.md) |
+| 2026-10-31 | Simon Willison × **Drew Breunig** | [把一台任天堂 NES 编译进 Qwen 权重里](https://simonwillison.net/tags/qwen/) | Blog | 模型权重、CPU 编译 | [阅读总结](blog/nesformer-中文总结.md) |
+| 2026-10-31 | Eye on A.I. × **Tealium** | [AI 智能体将拿走 50% 的流量](https://allfeeds.ai/podcast/gtfp42gwnz) | Podcast | 智能体流量、实时数据层 | [阅读总结](podcast/eye-on-ai-tealium-podcast-中文总结.md) |
 | 2026-10-30 | PYMNTS × **Mistral AI** | [Mistral Large 4「Le Chonk」开放权重发布](https://www.pymnts.com/news/artificial-intelligence/2026/mistral-touts-cyber-capabilities-chonk-ai-model/) | News | 开源大模型、编码、网络安全 | [阅读总结](news/mistral-large-4-le-chonk-中文总结.md) |
 | 2026-10-30 | OpenAI 官方 × **OpenAI／ServiceNow** | [OpenAI × ServiceNow 扩大合作](https://openai.com/index/openai-servicenow-partnership-expansion) | News | 企业 Agent、ITSM | [阅读总结](news/openai-servicenow-中文总结.md) |
 | 2026-10-30 | PR Newswire × **智元机器人（AGIBOT）** | [智元 Innovation Day：Worken 与 GO-3、G2 Max](https://www.prnewswire.com/apac/news-releases/agibot-introduces-worken-to-measure-productive-robot-work-at-agibot-innovation-day-2026-302923481.html) | News | 具身智能、机器人 | [阅读总结](news/agibot-worken-中文总结.md) |
@@ -115,9 +135,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 3 篇播客与访谈总结
+├── podcast/                  # 4 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 25 篇研究、产品、融资及行业新闻总结
+└── news/                     # 32 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
