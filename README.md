@@ -17,20 +17,44 @@
 
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
+
+### 2026-11-02
+
 - [AI Voices（11 月 1 日）：劳动力数据、实验室里的智能体与“智能体经济”的三区世界](podcast/ai-voices-nov1-podcast-中文总结.md) — 依据完整文字稿整理的晨间简报。
+
+### 2026-10-31
+
 - [Eye on A.I.：AI 智能体将拿走 50% 的流量](podcast/eye-on-ai-tealium-podcast-中文总结.md) — Tealium CEO Jeff Lunsford 谈智能体流量已占约 20%、一年内或升至 50%，以及实时数据层为何是关键；本稿依据节目简介整理，未找到完整文字稿。
+
+### 2026-10-30
+
 - [Practical AI：中西部 AI 峰会特辑](podcast/practical-ai-midwest-ai-summit-podcast-中文总结.md) — 如何做出“够用且可信”的 AI 工作流；Heidi Porter 部分依据公开文字稿展开，其余段落依据节目简介。
+
+### 2026-10-27
+
 - [RSI 研究者之间有哪些分歧？](podcast/rsi-researchers-debate-中文总结.md) — John Schulman、Beren Millidge 与 Charlie O’Neill 讨论递归自我改进的瓶颈、自动化研究员的训练方式、长时程 RL、持续学习与时间线预测。
+
+### 2026-10-26
+
 - [Noam Brown：智能体集群、对齐与递归自我改进](podcast/noam-brown-podcast-中文总结.md) — Dwarkesh Patel 对话 OpenAI 研究员 Noam Brown，讨论多智能体协作、递归自我改进（RSI）、奖励黑客与思维链监控。
 
 ## Blog
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
-- [Jepsen 测 ParticleDB：当 LLM 写出一个“没人能解释”的数据库](blog/jepsen-particledb-llm-tradeoffs-中文总结.md) — 96 个问题背后的 LLM 开发权衡。
+
+### 2026-11-02
+
+- ⭐ [Jepsen 测 ParticleDB：当 LLM 写出一个“没人能解释”的数据库](blog/jepsen-particledb-llm-tradeoffs-中文总结.md) — 96 个问题背后的 LLM 开发权衡。
 - [Parameter Labs：一个公开分享链接如何接管他人的 ChatGPT 账号](blog/parameter-chatgpt-takeover-中文总结.md) — 沙箱逃逸链复盘，已于 10 月 26 日修复。
+
+### 2026-10-31
+
 - [Simon Willison 转述：把一台任天堂 NES 编译进 Qwen 权重里](blog/nesformer-中文总结.md) — Drew Breunig 把 NES 的 6502 CPU 编译进 Qwen3.5 权重，600 帧与传统模拟器逐帧一致。
 - [Celine Xu：AI 救不了糟糕的软件](blog/ai-wont-save-bad-software-中文总结.md) — AI 写代码越快，软件工程纪律越重要；混乱代码同样会拖慢智能体。
+
+### 2026-10-30
+
 - [2026 年 10 月，Vibe Coding 游戏迎来拐点](blog/vibe-game-development-中文总结.md) — 模型终于能做出“真正好玩”的游戏，瓶颈从“能不能做”转向“想什么”。
 - [Spawn 如何用一群智能体“每小时上线”](blog/spawn-ai-pilled-中文总结.md) — 智能体直接改线上代码、每小时发布，token 花费约为工资支出的 30 倍。
 
@@ -38,13 +62,19 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
-- [沙特阿美完成对 HUMAIN 的 49% 入股](news/aramco-humain-中文总结.md) — 26 亿美元现金加注沙特全栈 AI，PIF 持股 51%。
+
+### 2026-11-02
+
+- ⭐ [沙特阿美完成对 HUMAIN 的 49% 入股](news/aramco-humain-中文总结.md) — 26 亿美元现金加注沙特全栈 AI，PIF 持股 51%。
 - [Mintive 获 700 万美元种子轮](news/mintive-seed-中文总结.md) — 给公司里的每个 AI 智能体发一张“身份证”。
 - [Minicor 获 380 万美元种子轮](news/minicor-seed-中文总结.md) — 让 AI 应用接上没有 API 的老系统。
-- [DeepSeek 开源 dsh-superagent：一个 Router 带一群 Worker 的“超级智能体”原型](news/deepseek-dsh-superagent-中文总结.md) — DeepSeek Harness 团队开源的 Router–Worker 编码智能体研究原型。
-- [苹果 × 阿里巴巴：Qwen 接入中国版 Apple Intelligence](news/apple-qwen-china-中文总结.md) — 11 月 4 日开测、12 月随 iOS 27.3 上线，首批仅 iPhone。
+- ⭐ [DeepSeek 开源 dsh-superagent：一个 Router 带一群 Worker 的“超级智能体”原型](news/deepseek-dsh-superagent-中文总结.md) — DeepSeek Harness 团队开源的 Router–Worker 编码智能体研究原型。
+- ⭐ [苹果 × 阿里巴巴：Qwen 接入中国版 Apple Intelligence](news/apple-qwen-china-中文总结.md) — 11 月 4 日开测、12 月随 iOS 27.3 上线，首批仅 iPhone。
 - [谷歌 Project Suncatcher：轨道上的 TPU 第一次回了一首俳句](news/google-suncatcher-中文总结.md) — 数据中心级 TPU 在轨推理的“Hello World”。
 - [Serval 获 1.5 亿美元 C 轮、估值 30 亿美元](news/serval-series-c-中文总结.md) — 红杉押注“用智能体取代 ServiceNow”。
+
+### 2026-10-31
+
 - [01.AI 获杭州国资数亿元投资、总部落户临平](news/01ai-hangzhou-中文总结.md) — 李开复公司全面转向企业 AI，总部落地临平并打造产业 AI 转型基地。
 - [四大实验室统一 AI 训练退出信号](news/ai-training-opt-out-中文总结.md) — 一个 robots.txt 规则可拒所有爬虫训练，Anthropic 已实施，其余三家 2027 年前落地。
 - [Cohere E 轮目标 70 亿加元、加拿大政府拟投 16 亿](news/cohere-series-e-中文总结.md) — 主权 AI 变成国家参股，估值 357 亿加元，Schwarz Group 领投。
@@ -52,6 +82,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 - [Thrun 的 Dulo 拿下 1.3 亿美元种子轮（据报道）](news/dulo-seed-中文总结.md) — 为硬件设计造基础模型，The Information 报道、联合创始人已确认。
 - [前 Meta AI 总监 Rohit Patel 离职创业 Ndoc](news/ndoc-中文总结.md) — 不给表格贴 AI，要重做文档本身，3 人团队未融资。
 - [建筑机器人 Origin 隐身出道即拿 2000 万美元](news/origin-robots-中文总结.md) — OG-1 专做室内装修，Accel 与 Zacua 领投。
+
+### 2026-10-30
+
 - [Mistral Large 4「Le Chonk」开放权重发布](news/mistral-large-4-le-chonk-中文总结.md) — 约 1 万亿参数、52B 激活的开源编码与网络安全旗舰，许可证留有 MaaS 例外。
 - [OpenAI × ServiceNow 扩大合作](news/openai-servicenow-中文总结.md) — ServiceNow MCP 插件即日起可在 ChatGPT 中使用，多数能力仍是 2027 年路线图。
 - [智元 Innovation Day：Worken 与 GO-3、G2 Max](news/agibot-worken-中文总结.md) — 提出“有效智能工时”Worken 度量，发布 GO-3 预览与工业机器人 G2 Max。
@@ -59,6 +92,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 - [Opentrons 获 4000 万美元 E 轮](news/opentrons-series-e-中文总结.md) — 把 AI 实验做成可重复的机器人流水线，押注“自主科学”执行层。
 - [据报道：OpenAI 计划直接购买 Google TPU](news/openai-google-tpu-中文总结.md) — 尚未获双方确认，指向头部厂商芯片供应从单一依赖转向多源组合。
 - [Neocloud 资本潮：NexGen 与 Nscale](news/neocloud-nexgen-nscale-中文总结.md) — GPU 算力变成可抵押、可证券化的资产，一级与二级市场同时为它定价。
+
+### 2026-10-29
+
 - [Google DeepMind 发布 Gemini 4 Carbon](news/gemini-4-carbon-中文总结.md) — 优先向网络安全防御者开放，强化长时程工程、漏洞发现与修复能力。
 - [微软与 Alphabet 同日财报](news/microsoft-alphabet-earnings-中文总结.md) — AI 云业务继续增长，但巨额基础设施投入使自由现金流表现出现分化。
 - [微软把 Copilot Harness 开放给 Foundry 开发者](news/microsoft-copilot-harness-foundry-中文总结.md) — 将多模型编排、工具、沙箱与治理能力变成托管 Agent 服务。
@@ -67,6 +103,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 - [General Compute 获 1 亿美元 A 轮](news/general-compute-series-a-中文总结.md) — 以专用芯片和托管推理服务切入算力基础设施。
 - [百奥几何 A 轮系列融资超 1 亿美元](news/biogeometry-series-a-plus-中文总结.md) — 同时投入生物模型、自动化实验室与自研药物管线。
 - [美国司法部问询英伟达收购 Hugging Face](news/nvidia-hugging-face-doj-inquiry-中文总结.md) — 监管关注 AI 模型与工具分发入口的竞争影响，目前不等于已认定违法。
+
+### 2026-10-28
+
 - [OpenAI 与 Anthropic 宣称反驳指数时间假说](news/openai-anthropic-eth-中文总结.md) — 两家实验室的数学主张仍待人类专家验证，不等于解决 P vs NP。
 - [Google DeepMind 发布 Genie 4](news/google-genie-4-中文总结.md) — 实时交互世界模型加入原生音频、自然语言控制与最长约两分钟的场景连贯性。
 - [Oracle 深化与 OpenAI 合作](news/oracle-openai-ai-workspace-中文总结.md) — ChatGPT 与 Codex 接入企业应用，OCI 继续扩展软硬件生态。
