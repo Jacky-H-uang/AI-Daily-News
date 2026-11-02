@@ -17,6 +17,7 @@
 
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
+- [AI Voices（11 月 1 日）：劳动力数据、实验室里的智能体与“智能体经济”的三区世界](podcast/ai-voices-nov1-podcast-中文总结.md) — 依据完整文字稿整理的晨间简报。
 - [Eye on A.I.：AI 智能体将拿走 50% 的流量](podcast/eye-on-ai-tealium-podcast-中文总结.md) — Tealium CEO Jeff Lunsford 谈智能体流量已占约 20%、一年内或升至 50%，以及实时数据层为何是关键；本稿依据节目简介整理，未找到完整文字稿。
 - [Practical AI：中西部 AI 峰会特辑](podcast/practical-ai-midwest-ai-summit-podcast-中文总结.md) — 如何做出“够用且可信”的 AI 工作流；Heidi Porter 部分依据公开文字稿展开，其余段落依据节目简介。
 - [RSI 研究者之间有哪些分歧？](podcast/rsi-researchers-debate-中文总结.md) — John Schulman、Beren Millidge 与 Charlie O’Neill 讨论递归自我改进的瓶颈、自动化研究员的训练方式、长时程 RL、持续学习与时间线预测。
@@ -26,6 +27,8 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+- [Jepsen 测 ParticleDB：当 LLM 写出一个“没人能解释”的数据库](blog/jepsen-particledb-llm-tradeoffs-中文总结.md) — 96 个问题背后的 LLM 开发权衡。
+- [Parameter Labs：一个公开分享链接如何接管他人的 ChatGPT 账号](blog/parameter-chatgpt-takeover-中文总结.md) — 沙箱逃逸链复盘，已于 10 月 26 日修复。
 - [Simon Willison 转述：把一台任天堂 NES 编译进 Qwen 权重里](blog/nesformer-中文总结.md) — Drew Breunig 把 NES 的 6502 CPU 编译进 Qwen3.5 权重，600 帧与传统模拟器逐帧一致。
 - [Celine Xu：AI 救不了糟糕的软件](blog/ai-wont-save-bad-software-中文总结.md) — AI 写代码越快，软件工程纪律越重要；混乱代码同样会拖慢智能体。
 - [2026 年 10 月，Vibe Coding 游戏迎来拐点](blog/vibe-game-development-中文总结.md) — 模型终于能做出“真正好玩”的游戏，瓶颈从“能不能做”转向“想什么”。
@@ -35,6 +38,13 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+- [沙特阿美完成对 HUMAIN 的 49% 入股](news/aramco-humain-中文总结.md) — 26 亿美元现金加注沙特全栈 AI，PIF 持股 51%。
+- [Mintive 获 700 万美元种子轮](news/mintive-seed-中文总结.md) — 给公司里的每个 AI 智能体发一张“身份证”。
+- [Minicor 获 380 万美元种子轮](news/minicor-seed-中文总结.md) — 让 AI 应用接上没有 API 的老系统。
+- [DeepSeek 开源 dsh-superagent：一个 Router 带一群 Worker 的“超级智能体”原型](news/deepseek-dsh-superagent-中文总结.md) — DeepSeek Harness 团队开源的 Router–Worker 编码智能体研究原型。
+- [苹果 × 阿里巴巴：Qwen 接入中国版 Apple Intelligence](news/apple-qwen-china-中文总结.md) — 11 月 4 日开测、12 月随 iOS 27.3 上线，首批仅 iPhone。
+- [谷歌 Project Suncatcher：轨道上的 TPU 第一次回了一首俳句](news/google-suncatcher-中文总结.md) — 数据中心级 TPU 在轨推理的“Hello World”。
+- [Serval 获 1.5 亿美元 C 轮、估值 30 亿美元](news/serval-series-c-中文总结.md) — 红杉押注“用智能体取代 ServiceNow”。
 - [01.AI 获杭州国资数亿元投资、总部落户临平](news/01ai-hangzhou-中文总结.md) — 李开复公司全面转向企业 AI，总部落地临平并打造产业 AI 转型基地。
 - [四大实验室统一 AI 训练退出信号](news/ai-training-opt-out-中文总结.md) — 一个 robots.txt 规则可拒所有爬虫训练，Anthropic 已实施，其余三家 2027 年前落地。
 - [Cohere E 轮目标 70 亿加元、加拿大政府拟投 16 亿](news/cohere-series-e-中文总结.md) — 主权 AI 变成国家参股，估值 357 亿加元，Schwarz Group 领投。
@@ -89,6 +99,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-02 | MarkTechPost × **DeepSeek Harness** | [DeepSeek 开源 dsh-superagent：一个 Router 带一群 Worker 的“超级智能体”原型](https://www.marktechpost.com/2026/11/01/deepseek-dsh-superagent-router-worker-coding-agent/) | News | 开源智能体 | [阅读总结](news/deepseek-dsh-superagent-中文总结.md) |
+| 2026-11-02 | 人民日报 × **苹果、阿里巴巴** | [苹果 × 阿里巴巴：Qwen 接入中国版 Apple Intelligence](https://peoplesdaily.pdnews.cn/business/er/30053462528) | News | 产品发布、合作 | [阅读总结](news/apple-qwen-china-中文总结.md) |
+| 2026-11-02 | securities.io × **沙特阿美、HUMAIN** | [沙特阿美完成对 HUMAIN 的 49% 入股](https://www.securities.io/aramco-closes-49-humain-stake-with-2-6-billion-cash-contribution/) | News | 投资、主权 AI | [阅读总结](news/aramco-humain-中文总结.md) |
+| 2026-11-02 | TechBooky × **谷歌** | [谷歌 Project Suncatcher：轨道上的 TPU 第一次回了一首俳句](https://www.techbooky.com/google-gets-first-ai-response-from-project-suncatcher-satellite/) | News | 研究、算力 | [阅读总结](news/google-suncatcher-中文总结.md) |
+| 2026-11-02 | Tech Company News × **Mintive** | [Mintive 获 700 万美元种子轮](https://www.techcompanynews.com/mintive-raises-7m-in-funding-led-by-cowboy-ventures/) | News | 融资、智能体基础设施 | [阅读总结](news/mintive-seed-中文总结.md) |
+| 2026-11-02 | Nairametrics × **Minicor** | [Minicor 获 380 万美元种子轮](https://nairametrics.com/2026/11/01/nigerian-co-founded-ai-startup-minicor-raises-3-8-million-to-bridge-ai-and-legacy-business-software/) | News | 融资、企业 AI | [阅读总结](news/minicor-seed-中文总结.md) |
+| 2026-11-02 | Unite.AI × **Serval** | [Serval 获 1.5 亿美元 C 轮、估值 30 亿美元](https://www.unite.ai/serval-raises-150m-series-c-at-3b-valuation-to-hire-over-500/) | News | 融资、企业智能体 | [阅读总结](news/serval-series-c-中文总结.md) |
+| 2026-11-02 | Parameter Labs | [Parameter Labs：一个公开分享链接如何接管他人的 ChatGPT 账号](https://www.parameter.ai/labs/we-found-a-gap-at-openai) | Blog | 安全长文 | [阅读总结](blog/parameter-chatgpt-takeover-中文总结.md) |
+| 2026-11-02 | Jepsen × **Kyle Kingsbury** | [Jepsen 测 ParticleDB：当 LLM 写出一个“没人能解释”的数据库](https://jepsen.io/analyses/particledb-1.1.4) | Blog | 长文、数据库实证 | [阅读总结](blog/jepsen-particledb-llm-tradeoffs-中文总结.md) |
+| 2026-11-02 | AI Voices | [AI Voices（11 月 1 日）：劳动力数据、实验室里的智能体与“智能体经济”的三区世界](https://globaladvisors.biz/2026/11/01/ai-voices-podcast-e61c89aae240769817a683b727a2be5d/) | Podcast | 智能体经济 | [阅读总结](podcast/ai-voices-nov1-podcast-中文总结.md) |
 | 2026-10-31 | TechNode × **01.AI** | [01.AI 获杭州国资数亿元投资、总部落户临平](https://technode.com/2026/10/30/kai-fu-lees-01-ai-secures-hangzhou-state-investment-worth-hundreds-of-millions-of-rmb/) | News | 企业 AI、融资 | [阅读总结](news/01ai-hangzhou-中文总结.md) |
 | 2026-10-31 | AI Weekly × **OpenAI／Google／Microsoft／Anthropic** | [四大实验室统一 AI 训练退出信号](https://aiweekly.co/alerts/openai-google-microsoft-anthropic-back-one-ai-opt-out-token) | News | 行业规则、训练数据 | [阅读总结](news/ai-training-opt-out-中文总结.md) |
 | 2026-10-31 | Pulse2 × **Cohere** | [Cohere E 轮目标 70 亿加元、加拿大政府拟投 16 亿](https://pulse2.com/cohere-announces-series-e-initial-close-targeting-up-to-c7-billion-at-c35-7-billion-valuation/) | News | 主权 AI、融资 | [阅读总结](news/cohere-series-e-中文总结.md) |
@@ -135,9 +155,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 4 篇播客与访谈总结
+├── podcast/                  # 5 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 32 篇研究、产品、融资及行业新闻总结
+└── news/                     # 39 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
