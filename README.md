@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-03
+
+- [The Register《The Kettle》（11 月 2 日）：Anthropic 的 IPO 招股书承诺很大，难回答的问题更多](podcast/kettle-anthropic-ipo-podcast-中文总结.md) — 依据完整文字稿整理，约 28 分钟。
+
 ### 2026-11-02
 
 - [AI Voices（11 月 1 日）：劳动力数据、实验室里的智能体与“智能体经济”的三区世界](podcast/ai-voices-nov1-podcast-中文总结.md) — 依据完整文字稿整理的晨间简报。
@@ -43,6 +47,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-03
+
+- [EvalShift：给智能体写评测，先忘掉“答得好不好”，去查“到底干了什么”](blog/agent-evals-evalshift-中文总结.md) — 七步法：查结果与轨迹、冻结套件进 CI。
+- [Hanging Context：检索正在变成智能体的判断力——选哪段、要不要搜、搜多深](blog/retrieval-agentic-hanging-context-中文总结.md) — 三篇预印本：SpectRAG、元认知监督、GraphNIAH。
+
 ### 2026-11-02
 
 - ⭐ [Jepsen 测 ParticleDB：当 LLM 写出一个“没人能解释”的数据库](blog/jepsen-particledb-llm-tradeoffs-中文总结.md) — 96 个问题背后的 LLM 开发权衡。
@@ -62,6 +71,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-03
+
+- [Anthropic 更新 IPO 文件：三季度收入近 170 亿美元，净亏 233 亿美元，算力承诺高达 8950 亿美元](news/anthropic-s1-update-中文总结.md) — 首家纯模型公司 IPO 前的算术：收入曲线陡峭，账单曲线更陡峭。
+- [美团 LongCat-2.5 发布：1.6 万亿参数原生多模态模型，押注长程智能体任务与国产芯片](news/longcat-2-5-中文总结.md) — 100 万上下文、长程强化学习训练，权重尚未发布、成绩待独立验证。
+- [SemiAnalysis 发布 GDPx：最强智能体也只能完成 12% 的专家工作，金融与法律双双得零分](news/gdpx-benchmark-中文总结.md) — 206 个真实工作任务、每任务 8 小时；失败模式是违规而非无能。
+- [Cohere 完成 E 轮首关：目标最高 70 亿加元、估值 357 亿加元，加拿大政府参投](news/cohere-series-e-first-close-中文总结.md) — 主权 AI 从政府采购升级为政府参股的又一案例。
+- [以色列 42AI 走出隐身：6250 万美元种子轮，做预测客户行为的“行为世界模型”](news/42ai-seed-中文总结.md) — 世界模型对准人类行为，已落地 10 家大型经纪商。
+- [Tutor Intelligence 获 7500 万美元 B 轮：用在工厂里干活的机器人，训机器人基础模型](news/tutor-series-b-中文总结.md) — a16z 领投、累计 1.17 亿美元，机器人按小时/按件付费。
+- [GenRobot AI 获 1 亿美元 A+ 轮：给机器人造“数据采集器”，先解决训练数据从哪来](news/genrobot-series-a-plus-中文总结.md) — 人类演示采集设备 + Matrix 数据平台，上汽、百度等参投。
 
 ### 2026-11-02
 
@@ -138,6 +157,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-03 | Bloomberg 经 Advisor Perspectives × **Anthropic** | [Anthropic 更新 IPO 文件：三季度收入近 170 亿美元，净亏 233 亿美元，算力承诺高达 8950 亿美元](https://www.advisorperspectives.com/articles/2026/11/02/anthropic-revenue-17-billion-before-mega-ipo) | News | IPO、财报 | [阅读总结](news/anthropic-s1-update-中文总结.md) |
+| 2026-11-03 | AI Affairs × **美团 LongCat** | [美团 LongCat-2.5 发布：1.6 万亿参数原生多模态模型，押注长程智能体任务与国产芯片](https://www.aiaffairs.com/technology/meituan-releases-longcat-2-5-long-running-coding-tasks/) | News | 模型发布 | [阅读总结](news/longcat-2-5-中文总结.md) |
+| 2026-11-03 | DEV × **SemiAnalysis** | [SemiAnalysis 发布 GDPx：最强智能体也只能完成 12% 的专家工作，金融与法律双双得零分](https://dev.to/danielsamfdo/12-of-the-economy-the-benchmark-that-grades-ai-agents-like-employees-5f8g) | News | 研究、评测基准 | [阅读总结](news/gdpx-benchmark-中文总结.md) |
+| 2026-11-03 | FinSMEs × **Cohere** | [Cohere 完成 E 轮首关：目标最高 70 亿加元、估值 357 亿加元，加拿大政府参投](https://www.finsmes.com/2026/11/cohere-holds-initial-closing-of-cad-7-billion-series-e-funding.html) | News | 融资、主权 AI | [阅读总结](news/cohere-series-e-first-close-中文总结.md) |
+| 2026-11-03 | Unite.AI × **42AI** | [以色列 42AI 走出隐身：6250 万美元种子轮，做预测客户行为的“行为世界模型”](https://www.unite.ai/42ai-secures-62-5m-in-seed-funding-for-behavioral-world-model/) | News | 融资、初创公司 | [阅读总结](news/42ai-seed-中文总结.md) |
+| 2026-11-03 | The AI Insider × **Tutor Intelligence** | [Tutor Intelligence 获 7500 万美元 B 轮：用在工厂里干活的机器人，训机器人基础模型](https://theaiinsider.tech/2026/11/02/tutor-intelligence-raises-75m-in-series-b-funding-to-expand-robot-production-and-ai-training/) | News | 融资、机器人 | [阅读总结](news/tutor-series-b-中文总结.md) |
+| 2026-11-03 | TechNode × **GenRobot AI** | [GenRobot AI 获 1 亿美元 A+ 轮：给机器人造“数据采集器”，先解决训练数据从哪来](https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/) | News | 融资、机器人数据 | [阅读总结](news/genrobot-series-a-plus-中文总结.md) |
+| 2026-11-03 | EvalShift | [EvalShift：给智能体写评测，先忘掉“答得好不好”，去查“到底干了什么”](https://www.evalshift.dev/blog/ai-evals-for-agents) | Blog | 长文、工程实践 | [阅读总结](blog/agent-evals-evalshift-中文总结.md) |
+| 2026-11-03 | Hanging Context | [Hanging Context：检索正在变成智能体的判断力——选哪段、要不要搜、搜多深](https://hangingcontext.com/stories/2026-11-02/retrieval-turns-agentic/) | Blog | 研究笔记 | [阅读总结](blog/retrieval-agentic-hanging-context-中文总结.md) |
+| 2026-11-03 | The Register | [The Register《The Kettle》（11 月 2 日）：Anthropic 的 IPO 招股书承诺很大，难回答的问题更多](https://www.theregister.com/ai-and-ml/2026/11/02/anthropics-ipo-prospectus-is-big-on-promises-short-on-answers-to-tough-questions/5306811) | Podcast | IPO 分析 | [阅读总结](podcast/kettle-anthropic-ipo-podcast-中文总结.md) |
 | 2026-11-02 | MarkTechPost × **DeepSeek Harness** | [DeepSeek 开源 dsh-superagent：一个 Router 带一群 Worker 的“超级智能体”原型](https://www.marktechpost.com/2026/11/01/deepseek-dsh-superagent-router-worker-coding-agent/) | News | 开源智能体 | [阅读总结](news/deepseek-dsh-superagent-中文总结.md) |
 | 2026-11-02 | 人民日报 × **苹果、阿里巴巴** | [苹果 × 阿里巴巴：Qwen 接入中国版 Apple Intelligence](https://peoplesdaily.pdnews.cn/business/er/30053462528) | News | 产品发布、合作 | [阅读总结](news/apple-qwen-china-中文总结.md) |
 | 2026-11-02 | securities.io × **沙特阿美、HUMAIN** | [沙特阿美完成对 HUMAIN 的 49% 入股](https://www.securities.io/aramco-closes-49-humain-stake-with-2-6-billion-cash-contribution/) | News | 投资、主权 AI | [阅读总结](news/aramco-humain-中文总结.md) |
@@ -194,9 +223,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 5 篇播客与访谈总结
+├── podcast/                  # 6 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 39 篇研究、产品、融资及行业新闻总结
+└── news/                     # 46 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
