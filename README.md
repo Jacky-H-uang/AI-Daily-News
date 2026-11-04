@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-04
+
+- [AI Voices（11 月 3 日）：Marvell 1150 亿美元押注 AI 连接，Anthropic 警告“递归自我改进”已近在眼前](podcast/ai-voices-nov3-podcast-中文总结.md) —— 依据完整文字稿整理，晨间综述体量。
+
 ### 2026-11-03
 
 - [The Register《The Kettle》（11 月 2 日）：Anthropic 的 IPO 招股书承诺很大，难回答的问题更多](podcast/kettle-anthropic-ipo-podcast-中文总结.md) — 依据完整文字稿整理，约 28 分钟。
@@ -47,6 +51,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-04
+
+- [智能体评测全景：通过测试脚本，不等于把活干成了](blog/agent-evaluation-panorama-中文总结.md) —— 四维度分层评判：执行、证据、内容、交付，绝不合成一个总分。
+- [智能体写的 PR，大多根本没人审：代码生成的瓶颈已经移到评审席上](blog/agent-pr-review-study-中文总结.md) —— EASE 2026 研究解读与六条评审规则。
+
 ### 2026-11-03
 
 - [EvalShift：给智能体写评测，先忘掉“答得好不好”，去查“到底干了什么”](blog/agent-evals-evalshift-中文总结.md) — 七步法：查结果与轨迹、冻结套件进 CI。
@@ -71,6 +80,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-04
+
+- ⭐ [OpenAI 发布 LifeVal：给智能体出一张“过日子”的考卷，GPT-6 Astra 平均 80.6%](news/openai-lifeval-中文总结.md) —— 找托育、报幼儿园、办手续，分数是自家出题自家判卷的内部曲线。
+- ⭐ [Deep Principle 发布 Hydrogen-1.0：753B 参数科学模型，MIT 协议开源权重](news/deep-principle-hydrogen-1-0-中文总结.md) —— 用实验记录（含失败）训练的科学模型，基准待独立验证。
+- [Trajectory 获 4500 万美元 A 轮：让不懂训练的专家自己“持续训练”模型](news/trajectory-series-a-中文总结.md) —— 红杉领投、估值 3 亿美元，后训练交给业务专家。
+- [Clark 推出审计 AI 员工 Clerks 并获 1100 万美元种子轮：审计从“年审快照”走向“实时核验”](news/clark-seed-中文总结.md) —— Touring Capital 领投，持证会计师仍签字担责。
+- ⭐ [Hg 与 Anthropic 合投一家欧洲 AI 落地公司：模型厂商开始亲自“进场做服务”](news/hg-anthropic-europe-venture-中文总结.md) —— 基于 Claude、派驻工程师，2026 年内启动，名称与金额未披露。
+- [阿布扎比一日签下四个 OpenAI 协议：能源、政府与投资全线接入前沿 AI](news/abu-dhabi-openai-deals-中文总结.md) —— 含“机器可读政府”食品进口试点与五年推广协议。
+- [四大模型厂商联手推统一 AI 抓取退出信号：robots.txt 里写一次，全网通用](news/ai-scraping-optout-standard-中文总结.md) —— 目前仅 Anthropic 落地，其余为承诺，仍非正式 IETF 标准。
 
 ### 2026-11-03
 
@@ -157,6 +176,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-04 | ExplainX × **OpenAI** | [OpenAI 发布 LifeVal：给智能体出一张“过日子”的考卷，GPT-6 Astra 平均 80.6%](https://explainx.ai/blog/openai-lifeval-everyday-tasks-benchmark-gpt-6-astra-childcare-government-paperwork-2026) | News | 评测基准 | [阅读总结](news/openai-lifeval-中文总结.md) |
+| 2026-11-04 | Neural Brew × **Deep Principle** | [Deep Principle 发布 Hydrogen-1.0：753B 参数科学模型，MIT 协议开源权重](https://neuralbrew.ai/en/articles/2026/11/deep-principle-hydrogen-scientific-model-open-weights/) | News | 模型发布、科学 AI | [阅读总结](news/deep-principle-hydrogen-1-0-中文总结.md) |
+| 2026-11-04 | Life News Agency × **Trajectory** | [Trajectory 获 4500 万美元 A 轮：让不懂训练的专家自己“持续训练”模型](https://lifenewsagency.com/ai-start-up-trajectory-raises-us45-million-to-let-specialists-retrain-models-themselves/) | News | 融资、AI 基础设施 | [阅读总结](news/trajectory-series-a-中文总结.md) |
+| 2026-11-04 | Venture Capital Access Online × **Clark** | [Clark 推出审计 AI 员工 Clerks 并获 1100 万美元种子轮：审计从“年审快照”走向“实时核验”](https://www.vcaonline.com/news/2026110204/clark-launches-autonomous-ai-employees-for-audit-and-raises-11m-seed-round-bringing-total-funding-to-16m/) | News | 融资、AI 应用 | [阅读总结](news/clark-seed-中文总结.md) |
+| 2026-11-04 | Hg × **Hg、Anthropic** | [Hg 与 Anthropic 合投一家欧洲 AI 落地公司：模型厂商开始亲自“进场做服务”](https://www.webdisclosure.com/press-release/hg-etr-new-ai-transformation-company-raises-funding-to-advance-ai-adoption-in-europe-iuIMBeReb2v) | News | 行业动向 | [阅读总结](news/hg-anthropic-europe-venture-中文总结.md) |
+| 2026-11-04 | Kuwait Media × **OpenAI、阿布扎比** | [阿布扎比一日签下四个 OpenAI 协议：能源、政府与投资全线接入前沿 AI](https://kuwaitimedia.com/abu-dhabi-four-openai-deals-sheikh-khaled-altman/) | News | 行业动向 | [阅读总结](news/abu-dhabi-openai-deals-中文总结.md) |
+| 2026-11-04 | MLLLM × **Google、OpenAI、Anthropic、微软** | [四大模型厂商联手推统一 AI 抓取退出信号：robots.txt 里写一次，全网通用](https://www.mlllm.io/articles/3667-openai-google-microsoft-and-anthropic-back-unified-ai-scraping-opt-out-signal-in-robots-txt/) | News | 行业标准 | [阅读总结](news/ai-scraping-optout-standard-中文总结.md) |
+| 2026-11-04 | Medium × **Tidianestano** | [智能体评测全景：通过测试脚本，不等于把活干成了](https://medium.com/@tidianestano/ai-agent-evaluation-why-passing-tests-isnt-enough-fc2f8ce8a6c3) | Blog | 长文、工程实践 | [阅读总结](blog/agent-evaluation-panorama-中文总结.md) |
+| 2026-11-04 | Medium × **Nijeesh .N.J** | [智能体写的 PR，大多根本没人审：代码生成的瓶颈已经移到评审席上](https://medium.com/@nijeesh10th/ai-agents-write-the-pull-requests-now-a-new-study-says-most-get-no-review-89331634e201) | Blog | 研究解读、工程实践 | [阅读总结](blog/agent-pr-review-study-中文总结.md) |
+| 2026-11-04 | Global Advisors × **AI Voices** | [AI Voices（11 月 3 日）：Marvell 1150 亿美元押注 AI 连接，Anthropic 警告“递归自我改进”已近在眼前](https://globaladvisors.biz/2026/11/03/ai-voices-podcast-498cc56b195f3789c15e67f103571f93/) | Podcast | 新闻综述 | [阅读总结](podcast/ai-voices-nov3-podcast-中文总结.md) |
 | 2026-11-03 | Bloomberg 经 Advisor Perspectives × **Anthropic** | [Anthropic 更新 IPO 文件：三季度收入近 170 亿美元，净亏 233 亿美元，算力承诺高达 8950 亿美元](https://www.advisorperspectives.com/articles/2026/11/02/anthropic-revenue-17-billion-before-mega-ipo) | News | IPO、财报 | [阅读总结](news/anthropic-s1-update-中文总结.md) |
 | 2026-11-03 | AI Affairs × **美团 LongCat** | [美团 LongCat-2.5 发布：1.6 万亿参数原生多模态模型，押注长程智能体任务与国产芯片](https://www.aiaffairs.com/technology/meituan-releases-longcat-2-5-long-running-coding-tasks/) | News | 模型发布 | [阅读总结](news/longcat-2-5-中文总结.md) |
 | 2026-11-03 | DEV × **SemiAnalysis** | [SemiAnalysis 发布 GDPx：最强智能体也只能完成 12% 的专家工作，金融与法律双双得零分](https://dev.to/danielsamfdo/12-of-the-economy-the-benchmark-that-grades-ai-agents-like-employees-5f8g) | News | 研究、评测基准 | [阅读总结](news/gdpx-benchmark-中文总结.md) |
@@ -223,9 +252,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 6 篇播客与访谈总结
+├── podcast/                  # 7 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 46 篇研究、产品、融资及行业新闻总结
+└── news/                     # 53 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
