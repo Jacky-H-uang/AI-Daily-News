@@ -5,7 +5,7 @@
 - **发布日期**：2026-10-30
 - **收录日期**：2026-10-31
 - **原文链接**：https://medium.com/@yangxu_16238/ai-wont-save-you-from-bad-software-why-managers-still-need-engineering-discipline-9bf0270e90a2
-- **配图**：![AI 与工程纪律](images/ai-wont-save-bad-software.webp)（示意图（AI 生成）：智能体在混乱代码与整洁模块化代码中的对照；文件在 drafts/2026-10-31/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![AI 与工程纪律](images/ai-wont-save-bad-software.webp)
 
 ## 核心结论
 

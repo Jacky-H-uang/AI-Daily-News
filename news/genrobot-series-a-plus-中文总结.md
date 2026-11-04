@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-02（第三季度完成、本日披露）
 - **收录日期**：2026-11-03
 - **原文链接**：https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/
-- **配图**：![GenRobot 数据采集](images/genrobot-data.webp)（示意图（AI 生成）：真人佩戴动作捕捉设备演示家务任务、数据同步 feeding 机器人训练系统的示意；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![GenRobot 数据采集](images/genrobot-data.webp)
 
 ## 核心结论
 

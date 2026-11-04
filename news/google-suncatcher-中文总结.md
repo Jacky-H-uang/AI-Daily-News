@@ -5,7 +5,7 @@
 - **发布日期**：2026-10-30
 - **收录日期**：2026-11-02
 - **原文链接**：https://www.techbooky.com/google-gets-first-ai-response-from-project-suncatcher-satellite/
-- **配图**：![Project Suncatcher](images/google-suncatcher.webp)（示意图（AI 生成）：轨道卫星上的 AI 芯片向地面站回传信息的示意；文件在 drafts/2026-11-02/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Project Suncatcher](images/google-suncatcher.webp)
 
 ## 核心结论
 

@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-02
 - **收录日期**：2026-11-03
 - **原文链接**：https://dev.to/danielsamfdo/12-of-the-economy-the-benchmark-that-grades-ai-agents-like-employees-5f8g
-- **配图**：![GDPx 基准](images/gdpx-benchmark.webp)（示意图（AI 生成）：智能体坐在堆满文件、芯片图纸与法律文书的办公桌前、完成度进度条很低的示意；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![GDPx 基准](images/gdpx-benchmark.webp)
 
 ## 核心结论
 

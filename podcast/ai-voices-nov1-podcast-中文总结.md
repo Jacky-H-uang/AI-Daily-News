@@ -7,7 +7,7 @@
 - **时长**：未在公开节目页注明，本稿不虚构时长
 - **原文与完整文字稿链接**：https://globaladvisors.biz/2026/11/01/ai-voices-podcast-e61c89aae240769817a683b727a2be5d/
 - **说明**：依据节目页公布的完整文字稿整理，已通读全文；节目页未公布时间戳，以下按文字稿顺序分节；节目中的陈述未作独立核验；延伸思考是归纳，不代表节目或嘉宾原话。节目自述为 AI 辅助简报、由合成主持人播报，观点均注明原始来源。
-- **配图**：![AI Voices](images/ai-voices-nov1-podcast.webp)（示意图（AI 生成）：劳动力数据、实验室机器人与智能体互联网三区世界的主题示意；文件在 drafts/2026-11-02/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![AI Voices](images/ai-voices-nov1-podcast.webp)
 
 ## 一句话总结
 

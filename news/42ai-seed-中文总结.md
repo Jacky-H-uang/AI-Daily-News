@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-02（据 TechCrunch 报道）
 - **收录日期**：2026-11-03
 - **原文链接**：https://www.unite.ai/42ai-secures-62-5m-in-seed-funding-for-behavioral-world-model/
-- **配图**：![42AI 行为世界模型](images/42ai-behavioral.webp)（示意图（AI 生成）：世界模型中不同人群在市场变化下的行为概率分支示意；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![42AI 行为世界模型](images/42ai-behavioral.webp)
 
 ## 核心结论
 

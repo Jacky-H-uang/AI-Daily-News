@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-01
 - **收录日期**：2026-11-02
 - **原文链接**：https://www.securities.io/aramco-closes-49-humain-stake-with-2-6-billion-cash-contribution/
-- **配图**：![HUMAIN](images/aramco-humain.webp)（示意图（AI 生成）：沙漠中的数据中心与 AI 全栈生态示意；文件在 drafts/2026-11-02/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![HUMAIN](images/aramco-humain.webp)
 
 ## 核心结论
 

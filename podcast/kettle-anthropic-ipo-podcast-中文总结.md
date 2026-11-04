@@ -8,7 +8,7 @@
 - **原文链接**：https://www.theregister.com/ai-and-ml/2026/11/02/anthropics-ipo-prospectus-is-big-on-promises-short-on-answers-to-tough-questions/5306811
 - **完整文字稿链接**：同上（页面附“轻微编辑过的文字稿”，本稿依据该文字稿整理）
 - **说明**：依据完整文字稿整理；节目中的陈述未作独立核验；延伸思考是归纳，不代表嘉宾原话。
-- **配图**：![The Kettle 播客](images/kettle-anthropic-podcast.webp)（示意图（AI 生成）：三位播客主持人围着麦克风讨论一份巨大的 IPO 招股书、水壶冒出问号蒸汽的示意；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![The Kettle 播客](images/kettle-anthropic-podcast.webp)
 
 ## 一句话总结
 

@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-01（官方博客；API 于 11 月 2 日上线）
 - **收录日期**：2026-11-03
 - **原文链接**：https://www.aiaffairs.com/technology/meituan-releases-longcat-2-5-long-running-coding-tasks/
-- **配图**：![LongCat-2.5](images/longcat-2-5.webp)（示意图（AI 生成）：机器猫助手在电脑前同时处理代码窗口、图像与 3D 任务的长程工作流示意；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![LongCat-2.5](images/longcat-2-5.webp)
 
 ## 核心结论
 

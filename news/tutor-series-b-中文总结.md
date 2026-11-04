@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-02
 - **收录日期**：2026-11-03
 - **原文链接**：https://theaiinsider.tech/2026/11/02/tutor-intelligence-raises-75m-in-series-b-funding-to-expand-robot-production-and-ai-training/
-- **配图**：![Tutor 机器人](images/tutor-robots.webp)（示意图（AI 生成）：仓库机器人在工厂里搬运货物、边干活边学习的示意；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Tutor 机器人](images/tutor-robots.webp)
 
 ## 核心结论
 

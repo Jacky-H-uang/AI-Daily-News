@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-01（Simon Willison 11 月 1 日转述推荐；报告页面本身未标注发布日期，本稿以转述日期为准）
 - **收录日期**：2026-11-02
 - **原文链接**：https://jepsen.io/analyses/particledb-1.1.4
-- **配图**：![Jepsen 与 LLM](images/jepsen-particledb-llm-tradeoffs.webp)（示意图（AI 生成）：AI 快速生成庞大代码库、而 correctness 裂缝如分形般扩散的示意；文件在 drafts/2026-11-02/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Jepsen 与 LLM](images/jepsen-particledb-llm-tradeoffs.webp)
 
 ## 核心结论
 

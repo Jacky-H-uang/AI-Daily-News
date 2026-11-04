@@ -5,7 +5,7 @@
 - **发布日期**：2026-10-29
 - **收录日期**：2026-11-02
 - **原文链接**：https://www.unite.ai/serval-raises-150m-series-c-at-3b-valuation-to-hire-over-500/
-- **配图**：![Serval](images/serval-series-c.webp)（示意图（AI 生成）：智能体自动处理企业 IT、HR、财务工单的示意；文件在 drafts/2026-11-02/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Serval](images/serval-series-c.webp)
 
 ## 核心结论
 

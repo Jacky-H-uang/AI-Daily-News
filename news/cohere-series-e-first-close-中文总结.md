@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-02
 - **收录日期**：2026-11-03
 - **原文链接**：https://www.finsmes.com/2026/11/cohere-holds-initial-closing-of-cad-7-billion-series-e-funding.html
-- **配图**：![Cohere](images/cohere-series-e.webp)（示意图（AI 生成）：受监管行业的 AI 系统置于保险库中的主权 AI 示意；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Cohere](images/cohere-series-e.webp)
 
 ## 核心结论
 

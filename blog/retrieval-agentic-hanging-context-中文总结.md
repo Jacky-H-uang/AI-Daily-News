@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-02
 - **收录日期**：2026-11-03
 - **原文链接**：https://hangingcontext.com/stories/2026-11-02/retrieval-turns-agentic/
-- **配图**：![智能体检索](images/retrieval-agentic.webp)（示意图（AI 生成）：智能体站在文档与引用链接的岔路口、判断搜寻路径与停止时机的示意；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![智能体检索](images/retrieval-agentic.webp)
 
 ## 核心结论
 

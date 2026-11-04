@@ -5,7 +5,7 @@
 - **发布日期**：2026-10-30
 - **收录日期**：2026-10-31
 - **原文链接**：https://www.binance.com/en/square/post/10-30-2026-ai-architecture-startup-dream-raises-17-million-in-seed-funding-382816464183926
-- **配图**：![Dream](images/dream-architecture.webp)（示意图（AI 生成）：AI 生成建筑施工图；文件在 drafts/2026-10-31/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Dream](images/dream-architecture.webp)
 
 ## 核心结论
 

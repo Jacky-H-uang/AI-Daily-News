@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-01
 - **收录日期**：2026-11-02
 - **原文链接**：https://nairametrics.com/2026/11/01/nigerian-co-founded-ai-startup-minicor-raises-3-8-million-to-bridge-ai-and-legacy-business-software/
-- **配图**：![Minicor](images/minicor-seed.webp)（示意图（AI 生成）：AI 应用与老式桌面软件之间搭建自动化桥梁的示意；文件在 drafts/2026-11-02/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Minicor](images/minicor-seed.webp)
 
 ## 核心结论
 

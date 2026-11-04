@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-02
 - **收录日期**：2026-11-03
 - **原文链接**：https://www.advisorperspectives.com/articles/2026/11/02/anthropic-revenue-17-billion-before-mega-ipo
-- **配图**：![Anthropic IPO](images/anthropic-ipo.webp)（示意图（AI 生成）：大模型公司大楼旁陡峭上升的股价曲线与身后高耸的算力账单；文件在 drafts/2026-11-03/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Anthropic IPO](images/anthropic-ipo.webp)
 
 ## 核心结论
 

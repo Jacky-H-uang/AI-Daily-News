@@ -5,7 +5,7 @@
 - **发布日期**：2026-10-31
 - **收录日期**：2026-11-02
 - **原文链接**：https://www.marktechpost.com/2026/11/01/deepseek-dsh-superagent-router-worker-coding-agent/
-- **配图**：![DeepSeek 超级智能体](images/deepseek-dsh-superagent.webp)（示意图（AI 生成）：一个协调中枢分派任务给多个并行工作智能体的架构示意；文件在 drafts/2026-11-02/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![DeepSeek 超级智能体](images/deepseek-dsh-superagent.webp)
 
 ## 核心结论
 

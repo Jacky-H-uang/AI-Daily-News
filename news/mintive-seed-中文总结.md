@@ -5,7 +5,7 @@
 - **发布日期**：2026-11-01
 - **收录日期**：2026-11-02
 - **原文链接**：https://www.techcompanynews.com/mintive-raises-7m-in-funding-led-by-cowboy-ventures/
-- **配图**：![Mintive](images/mintive-seed.webp)（示意图（AI 生成）：每个 AI 智能体拥有独立身份、权限与审计轨迹的示意；文件在 drafts/2026-11-02/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Mintive](images/mintive-seed.webp)
 
 ## 核心结论
 

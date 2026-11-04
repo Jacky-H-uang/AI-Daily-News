@@ -5,7 +5,7 @@
 - **发布日期**：2026-10-30
 - **收录日期**：2026-10-31
 - **原文链接**：https://aiweekly.co/alerts/openai-google-microsoft-anthropic-back-one-ai-opt-out-token
-- **配图**：![AI 训练退出信号](images/ai-training-opt-out.webp)（示意图（AI 生成）：robots.txt 训练退出信号示意图；文件在 drafts/2026-10-31/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![AI 训练退出信号](images/ai-training-opt-out.webp)
 
 ## 核心结论
 

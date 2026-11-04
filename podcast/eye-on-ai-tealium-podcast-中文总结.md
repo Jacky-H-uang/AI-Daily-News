@@ -7,7 +7,7 @@
 - **时长**：未在公开节目页注明，本稿不虚构时长
 - **原文与完整文字稿链接**：https://allfeeds.ai/podcast/gtfp42gwnz
 - **说明**：未找到完整文字稿，本稿为简介版、内容较薄——依据公开节目简介与节目页整理，未通读/通看完整节目音频；节目中的陈述未作独立核验；延伸思考是归纳，不代表嘉宾原话。找到完整文字稿或音频转录后可扩写为完整版。
-- **配图**：![Eye on A.I. Tealium](images/eye-on-ai-tealium.webp)（示意图（AI 生成）：智能体流量与实时数据层主题示意图；文件在 drafts/2026-10-31/images/ 中，push 时需随本地 git 一并放入仓库 images/ 目录，连接器 push 不含图片文件）
+- **配图**：![Eye on A.I. Tealium](images/eye-on-ai-tealium.webp)
 
 ## 一句话总结
 
