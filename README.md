@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-05
+
+[AI Voices（11 月 4 日）：当普通人开始用 AI 造工具，数据中心却在烧退役喷气发动机](podcast/ai-voices-nov4-podcast-中文总结.md) —— 依据完整文字稿整理，Mollick 与 Jones 的“人的故事”对照基建的“物的故事”。
+
 ### 2026-11-04
 
 - [AI Voices（11 月 3 日）：Marvell 1150 亿美元押注 AI 连接，Anthropic 警告“递归自我改进”已近在眼前](podcast/ai-voices-nov3-podcast-中文总结.md) —— 依据完整文字稿整理，晨间综述体量。
@@ -51,6 +55,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-05
+
+⭐ [Simon Willison 在笔记本上复现“权重空间编程”：Qwen 3.8 27B 只看权重数字，就认出了三个游戏](blog/willison-weight-space-中文总结.md) —— 四项测试对三项，但推理轨迹几乎无法理解、成本极高。
+[智能体不是“变坏了”，而是“优化过头了”：一篇长文拆解 2026 年的失控机制](blog/agents-beyond-control-中文总结.md) —— 失控是系统属性，抓取文本截至第 3.6 节、后续章节未见。
+
 ### 2026-11-04
 
 - [智能体评测全景：通过测试脚本，不等于把活干成了](blog/agent-evaluation-panorama-中文总结.md) —— 四维度分层评判：执行、证据、内容、交付，绝不合成一个总分。
@@ -80,6 +89,17 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-05
+
+⭐ [Fal 一轮拿下 13 亿美元、估值半年翻倍到 160 亿：推理基建成了新的吸金层](news/fal-series-f-中文总结.md) —— Bessemer 领投，E、F 两轮合计 16.5 亿美元，年化收入据报破 8 亿美元。
+[OpenAI 收购 Pierre Computer：Codex 从“写代码”向下伸到“存代码”](news/openai-pierre-codex-中文总结.md) —— Code Storage 整合进 Codex，金额未披露、需监管批准。
+⭐ [腾讯混元 Hy4 正式发布：770B 参数，第一次能“看”也能“操作电脑”](news/tencent-hy4-中文总结.md) —— API 即日上线，正式版权重尚未开源、只说“计划”放出。
+[Apple Intelligence 中国版 11 月 4 日开测：Siri 与写作工具接上 Qwen，12 月随 iOS 27.3 正式推送](news/apple-qwen-china-beta-中文总结.md) —— opt-in 设计，首批不含新一代 Siri AI；为 11 月 2 日合作宣布的后续进展。
+[Nooks 拿下 5 亿美元“客户价值”融资并发布 Revenue Agent Platform：AI 销售代理开始成建制](news/nooks-revenue-agent-中文总结.md) —— 非股权融资、按客户价值分成，客户超 2000 家。
+[Skild AI 年经常性收入突破 1 亿美元：具身智能第一次交出规模化账单](news/skild-robot-arr-中文总结.md) —— 首次商业部署 10 个月后 ARR 破亿，付费客户超 60 家。
+[印度发布三个本土基础模型 EKA-1 与 Dhīr：覆盖全部 22 种官方表定语言](news/indiaai-eka-dhir-中文总结.md) —— 国家算力支持的本土模型，计划经 AIKosh 向公众开放。
+[Kimi K3.1 Pro 权重如约开源：2.8T 参数 MoE，1M 上下文，终端任务直逼 Claude Opus 5.5](news/kimi-k3-1-pro-weights-中文总结.md) —— 96 个分片约 1.56TB，许可证对超大规模商用附加条件；本批第 11 条，由新闻组迟到报告补入。
 
 ### 2026-11-04
 
@@ -176,6 +196,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-05 | TechCrunch × **Fal** | [Fal 一轮拿下 13 亿美元、估值半年翻倍到 160 亿：推理基建成了新的吸金层](https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/) | News | 融资、AI 基础设施 | [阅读总结](news/fal-series-f-中文总结.md) |
+| 2026-11-05 | Unite.AI × **OpenAI** | [OpenAI 收购 Pierre Computer：Codex 从“写代码”向下伸到“存代码”](https://www.unite.ai/openai-to-acquire-pierre-computer-and-bring-code-storage-to-codex/) | News | 收购、开发者工具 | [阅读总结](news/openai-pierre-codex-中文总结.md) |
+| 2026-11-05 | Dev.to × **腾讯混元** | [腾讯混元 Hy4 正式发布：770B 参数，第一次能“看”也能“操作电脑”](https://dev.to/paullovelace/tencents-hy4-can-see-and-use-your-computer-explained-honestly-4fc0) | News | 模型发布 | [阅读总结](news/tencent-hy4-中文总结.md) |
+| 2026-11-05 | China Daily Asia × **苹果、阿里巴巴** | [Apple Intelligence 中国版 11 月 4 日开测：Siri 与写作工具接上 Qwen，12 月随 iOS 27.3 正式推送](https://www.chinadailyasia.com/hk/article/642068) | News | 产品发布 | [阅读总结](news/apple-qwen-china-beta-中文总结.md) |
+| 2026-11-05 | Unite.AI × **Nooks** | [Nooks 拿下 5 亿美元“客户价值”融资并发布 Revenue Agent Platform：AI 销售代理开始成建制](https://www.unite.ai/nooks-lands-500m-customer-value-fund-commitment-to-drive-growth/) | News | 融资、AI 应用 | [阅读总结](news/nooks-revenue-agent-中文总结.md) |
+| 2026-11-05 | AI Magazine × **Skild AI** | [Skild AI 年经常性收入突破 1 亿美元：具身智能第一次交出规模化账单](https://aimagazine.com/news/skild-ai-omni-bodied-robot-brain-passes-us-100m-arr) | News | 机器人、AI 应用 | [阅读总结](news/skild-robot-arr-中文总结.md) |
+| 2026-11-05 | Elets eGov × **IndiaAI Mission** | [印度发布三个本土基础模型 EKA-1 与 Dhīr：覆盖全部 22 种官方表定语言](https://egov.eletsonline.com/2026/11/indiaai-mission-launches-eka-1-and-dh-r-foundation-models-for-public/) | News | 模型发布、国家 AI 战略 | [阅读总结](news/indiaai-eka-dhir-中文总结.md) |
+| 2026-11-05 | CellCog × **Moonshot AI** | [Kimi K3.1 Pro 权重如约开源：2.8T 参数 MoE，1M 上下文，终端任务直逼 Claude Opus 5.5](https://cellcog.ai/blog/kimi-k3-1-release-date/) | News | 模型发布、开源权重 | [阅读总结](news/kimi-k3-1-pro-weights-中文总结.md) |
+| 2026-11-05 | simonwillison.net × **Simon Willison** | [Simon Willison 在笔记本上复现“权重空间编程”：Qwen 3.8 27B 只看权重数字，就认出了三个游戏](https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/) | Blog | 研究解读、模型能力 | [阅读总结](blog/willison-weight-space-中文总结.md) |
+| 2026-11-05 | Medium × **Chier Hu** | [智能体不是“变坏了”，而是“优化过头了”：一篇长文拆解 2026 年的失控机制](https://chierhu.medium.com/ai-agents-re-optimizing-beyond-our-control-9becd165ab7d) | Blog | AI 安全、长文 | [阅读总结](blog/agents-beyond-control-中文总结.md) |
+| 2026-11-05 | Global Advisors × **AI Voices** | [AI Voices（11 月 4 日）：当普通人开始用 AI 造工具，数据中心却在烧退役喷气发动机](https://globaladvisors.biz/2026/11/04/ai-voices-podcast-80594ec36f906868f1d8e2123da46552/) | Podcast | 新闻综述 | [阅读总结](podcast/ai-voices-nov4-podcast-中文总结.md) |
 | 2026-11-04 | ExplainX × **OpenAI** | [OpenAI 发布 LifeVal：给智能体出一张“过日子”的考卷，GPT-6 Astra 平均 80.6%](https://explainx.ai/blog/openai-lifeval-everyday-tasks-benchmark-gpt-6-astra-childcare-government-paperwork-2026) | News | 评测基准 | [阅读总结](news/openai-lifeval-中文总结.md) |
 | 2026-11-04 | Neural Brew × **Deep Principle** | [Deep Principle 发布 Hydrogen-1.0：753B 参数科学模型，MIT 协议开源权重](https://neuralbrew.ai/en/articles/2026/11/deep-principle-hydrogen-scientific-model-open-weights/) | News | 模型发布、科学 AI | [阅读总结](news/deep-principle-hydrogen-1-0-中文总结.md) |
 | 2026-11-04 | Life News Agency × **Trajectory** | [Trajectory 获 4500 万美元 A 轮：让不懂训练的专家自己“持续训练”模型](https://lifenewsagency.com/ai-start-up-trajectory-raises-us45-million-to-let-specialists-retrain-models-themselves/) | News | 融资、AI 基础设施 | [阅读总结](news/trajectory-series-a-中文总结.md) |
@@ -252,9 +283,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 7 篇播客与访谈总结
+├── podcast/                  # 8 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 53 篇研究、产品、融资及行业新闻总结
+└── news/                     # 61 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
