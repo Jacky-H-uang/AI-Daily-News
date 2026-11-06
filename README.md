@@ -18,9 +18,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-06
+
+- [Latent Space 对谈 Warp CEO：2026 年的软件工厂长什么样——把开发流程写成代码、度量、再自我改进](podcast/latent-space-warp-software-factory-podcast-中文总结.md) —— 依据完整文字稿整理，2026-11-03 播出，34 分钟，转录无时间戳故按内容顺序分节。
+
 ### 2026-11-05
 
-[AI Voices（11 月 4 日）：当普通人开始用 AI 造工具，数据中心却在烧退役喷气发动机](podcast/ai-voices-nov4-podcast-中文总结.md) —— 依据完整文字稿整理，Mollick 与 Jones 的“人的故事”对照基建的“物的故事”。
+- [AI Voices（11 月 4 日）：当普通人开始用 AI 造工具，数据中心却在烧退役喷气发动机](podcast/ai-voices-nov4-podcast-中文总结.md) —— 依据完整文字稿整理，Mollick 与 Jones 的“人的故事”对照基建的“物的故事”。
 
 ### 2026-11-04
 
@@ -55,10 +59,15 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-06
+
+- ⭐ [OpenAI 一条自动化管线挖出 948 个 Linux 内核提权漏洞：每个漏洞成本 1279 美元](blog/openai-kernel-vuln-pipeline-中文总结.md) —— 五阶段管线全公开，复现率 74.7%，补丁须人工审核。
+- ⭐ [Claude 破解 40 年谜题：首次绘出细菌 Vault 颗粒的三维结构，提纯从 3 天缩到 90 分钟](blog/anthropic-vault-particles-中文总结.md) —— 预印本未同行评审，天然宿主中是否形成尚未验证。
+
 ### 2026-11-05
 
-⭐ [Simon Willison 在笔记本上复现“权重空间编程”：Qwen 3.8 27B 只看权重数字，就认出了三个游戏](blog/willison-weight-space-中文总结.md) —— 四项测试对三项，但推理轨迹几乎无法理解、成本极高。
-[智能体不是“变坏了”，而是“优化过头了”：一篇长文拆解 2026 年的失控机制](blog/agents-beyond-control-中文总结.md) —— 失控是系统属性，抓取文本截至第 3.6 节、后续章节未见。
+- ⭐ [Simon Willison 在笔记本上复现“权重空间编程”：Qwen 3.8 27B 只看权重数字，就认出了三个游戏](blog/willison-weight-space-中文总结.md) —— 四项测试对三项，但推理轨迹几乎无法理解、成本极高。
+- [智能体不是“变坏了”，而是“优化过头了”：一篇长文拆解 2026 年的失控机制](blog/agents-beyond-control-中文总结.md) —— 失控是系统属性，抓取文本截至第 3.6 节、后续章节未见。
 
 ### 2026-11-04
 
@@ -90,16 +99,26 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
 
+### 2026-11-06
+
+- [Meta 收购 AI 编程初创 Conductor：多智能体编排层成了巨头争夺的新焦点](news/meta-conductor-acquisition-中文总结.md) —— 金额未披露，团队并入 Meta Superintelligence Labs，云服务 11 月 20 日关停。
+- ⭐ [Shield AI 53 亿美元收购雷达商 Echodyne：防务 AI 最大并购，估值跃升至 288 亿美元](news/shield-ai-echodyne-中文总结.md) —— 同步融资 25 亿美元，H 轮投后估值 288 亿美元。
+- [视频生成初创 Sand.ai 完成 2 亿美元 A+ 轮：10 个月融 3 亿，晋升独角兽](news/sand-ai-series-a-plus-中文总结.md) —— 基石资本与网宿科技联合领投，MAGI-2 已开源。
+- [Claude 上线 Personal Finance：只读接银行账户，问一句就知道“钱花哪了”](news/claude-personal-finance-中文总结.md) —— 向美国 Pro、Max、Ultra 用户逐步开放测试版，只读、不能动钱。
+- [Google 发布 Gemini Omni 1.2 Flash：视频可生成 15 秒，720p 降价 30%](news/gemini-omni-1-2-flash-中文总结.md) —— 支持多轮对话式编辑，720p 降至每秒 0.07 美元。
+- [Anthropic 首次付费授权新闻内容：Claude 接入美联社大选数据（据报道）](news/anthropic-ap-licensing-中文总结.md) —— 据 Adweek 报道，双方未置评，范围目前仅限选举数据。
+- [Menlo 报告：企业 AI 部署支出一年涨 5.4 倍至 1768 亿美元，Anthropic 占 API 份额 55%](news/menlo-enterprise-ai-2026-中文总结.md) —— 报告发布于 11 月 3 日，数字为 Menlo 自身估算。
+
 ### 2026-11-05
 
-⭐ [Fal 一轮拿下 13 亿美元、估值半年翻倍到 160 亿：推理基建成了新的吸金层](news/fal-series-f-中文总结.md) —— Bessemer 领投，E、F 两轮合计 16.5 亿美元，年化收入据报破 8 亿美元。
-[OpenAI 收购 Pierre Computer：Codex 从“写代码”向下伸到“存代码”](news/openai-pierre-codex-中文总结.md) —— Code Storage 整合进 Codex，金额未披露、需监管批准。
-⭐ [腾讯混元 Hy4 正式发布：770B 参数，第一次能“看”也能“操作电脑”](news/tencent-hy4-中文总结.md) —— API 即日上线，正式版权重尚未开源、只说“计划”放出。
-[Apple Intelligence 中国版 11 月 4 日开测：Siri 与写作工具接上 Qwen，12 月随 iOS 27.3 正式推送](news/apple-qwen-china-beta-中文总结.md) —— opt-in 设计，首批不含新一代 Siri AI；为 11 月 2 日合作宣布的后续进展。
-[Nooks 拿下 5 亿美元“客户价值”融资并发布 Revenue Agent Platform：AI 销售代理开始成建制](news/nooks-revenue-agent-中文总结.md) —— 非股权融资、按客户价值分成，客户超 2000 家。
-[Skild AI 年经常性收入突破 1 亿美元：具身智能第一次交出规模化账单](news/skild-robot-arr-中文总结.md) —— 首次商业部署 10 个月后 ARR 破亿，付费客户超 60 家。
-[印度发布三个本土基础模型 EKA-1 与 Dhīr：覆盖全部 22 种官方表定语言](news/indiaai-eka-dhir-中文总结.md) —— 国家算力支持的本土模型，计划经 AIKosh 向公众开放。
-[Kimi K3.1 Pro 权重如约开源：2.8T 参数 MoE，1M 上下文，终端任务直逼 Claude Opus 5.5](news/kimi-k3-1-pro-weights-中文总结.md) —— 96 个分片约 1.56TB，许可证对超大规模商用附加条件；本批第 11 条，由新闻组迟到报告补入。
+- ⭐ [Fal 一轮拿下 13 亿美元、估值半年翻倍到 160 亿：推理基建成了新的吸金层](news/fal-series-f-中文总结.md) —— Bessemer 领投，E、F 两轮合计 16.5 亿美元，年化收入据报破 8 亿美元。
+- [OpenAI 收购 Pierre Computer：Codex 从“写代码”向下伸到“存代码”](news/openai-pierre-codex-中文总结.md) —— Code Storage 整合进 Codex，金额未披露、需监管批准。
+- ⭐ [腾讯混元 Hy4 正式发布：770B 参数，第一次能“看”也能“操作电脑”](news/tencent-hy4-中文总结.md) —— API 即日上线，正式版权重尚未开源、只说“计划”放出。
+- [Apple Intelligence 中国版 11 月 4 日开测：Siri 与写作工具接上 Qwen，12 月随 iOS 27.3 正式推送](news/apple-qwen-china-beta-中文总结.md) —— opt-in 设计，首批不含新一代 Siri AI；为 11 月 2 日合作宣布的后续进展。
+- [Nooks 拿下 5 亿美元“客户价值”融资并发布 Revenue Agent Platform：AI 销售代理开始成建制](news/nooks-revenue-agent-中文总结.md) —— 非股权融资、按客户价值分成，客户超 2000 家。
+- [Skild AI 年经常性收入突破 1 亿美元：具身智能第一次交出规模化账单](news/skild-robot-arr-中文总结.md) —— 首次商业部署 10 个月后 ARR 破亿，付费客户超 60 家。
+- [印度发布三个本土基础模型 EKA-1 与 Dhīr：覆盖全部 22 种官方表定语言](news/indiaai-eka-dhir-中文总结.md) —— 国家算力支持的本土模型，计划经 AIKosh 向公众开放。
+- [Kimi K3.1 Pro 权重如约开源：2.8T 参数 MoE，1M 上下文，终端任务直逼 Claude Opus 5.5](news/kimi-k3-1-pro-weights-中文总结.md) —— 96 个分片约 1.56TB，许可证对超大规模商用附加条件；本批第 11 条，由新闻组迟到报告补入。
 
 ### 2026-11-04
 
@@ -196,6 +215,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-06 | TechCrunch × **Meta** | [Meta 收购 AI 编程初创 Conductor：多智能体编排层成了巨头争夺的新焦点](https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/) | News | 收购、开发者工具 | [阅读总结](news/meta-conductor-acquisition-中文总结.md) |
+| 2026-11-06 | PR Newswire × **Shield AI** | [Shield AI 53 亿美元收购雷达商 Echodyne：防务 AI 最大并购，估值跃升至 288 亿美元](https://www.prnewswire.com/news-releases/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation-302930012.html) | News | 收购、国防 AI | [阅读总结](news/shield-ai-echodyne-中文总结.md) |
+| 2026-11-06 | Dealroom × **Sand.ai** | [视频生成初创 Sand.ai 完成 2 亿美元 A+ 轮：10 个月融 3 亿，晋升独角兽](https://dealroom.co/news/169818-sand-ai-raises-200m-series-a-extension-joins-unicorn-ranks/) | News | 融资、视频生成 | [阅读总结](news/sand-ai-series-a-plus-中文总结.md) |
+| 2026-11-06 | PYMNTS × **Anthropic** | [Claude 上线 Personal Finance：只读接银行账户，问一句就知道“钱花哪了”](https://www.pymnts.com/consumer-finance/2026/anthropic-invites-banks-to-help-shape-new-personal-finance-offerings/) | News | 产品发布、个人助手 | [阅读总结](news/claude-personal-finance-中文总结.md) |
+| 2026-11-06 | Google 官方博客 × **Google DeepMind** | [Google 发布 Gemini Omni 1.2 Flash：视频可生成 15 秒，720p 降价 30%](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/) | News | 模型发布、视频生成 | [阅读总结](news/gemini-omni-1-2-flash-中文总结.md) |
+| 2026-11-06 | Adweek × **Anthropic** | [Anthropic 首次付费授权新闻内容：Claude 接入美联社大选数据（据报道）](https://www.adweek.com/media/anthropic-licensing-deal-ap-election/) | News | 内容授权、行业动向 | [阅读总结](news/anthropic-ap-licensing-中文总结.md) |
+| 2026-11-06 | HPCwire × **Menlo Ventures** | [Menlo 报告：企业 AI 部署支出一年涨 5.4 倍至 1768 亿美元，Anthropic 占 API 份额 55%](https://www.hpcwire.com/aiwire/2026/11/03/menlo-venturest-enterprise-ai-spending-hits-177b-up-5-4x-in-one-year-as-agents-take-over/) | News | 行业报告、企业 AI | [阅读总结](news/menlo-enterprise-ai-2026-中文总结.md) |
+| 2026-11-06 | OpenAI 官方博客 × **OpenAI** | [OpenAI 一条自动化管线挖出 948 个 Linux 内核提权漏洞：每个漏洞成本 1279 美元](https://openai.com/index/a-thousand-fewer-paths-to-root/) | Blog | 安全研究、智能体 | [阅读总结](blog/openai-kernel-vuln-pipeline-中文总结.md) |
+| 2026-11-06 | Anthropic 研究博客 × **Anthropic** | [Claude 破解 40 年谜题：首次绘出细菌 Vault 颗粒的三维结构，提纯从 3 天缩到 90 分钟](https://www.anthropic.com/research/investigating-vault-particles-with-claude) | Blog | AI for Science、结构生物学 | [阅读总结](blog/anthropic-vault-particles-中文总结.md) |
+| 2026-11-06 | Latent Space × **Warp** | [Latent Space 对谈 Warp CEO：2026 年的软件工厂长什么样——把开发流程写成代码、度量、再自我改进](https://www.youtube.com/watch?v=LL0YmIyBKSU) | Podcast | 软件工厂、开发工具 | [阅读总结](podcast/latent-space-warp-software-factory-podcast-中文总结.md) |
 | 2026-11-05 | TechCrunch × **Fal** | [Fal 一轮拿下 13 亿美元、估值半年翻倍到 160 亿：推理基建成了新的吸金层](https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/) | News | 融资、AI 基础设施 | [阅读总结](news/fal-series-f-中文总结.md) |
 | 2026-11-05 | Unite.AI × **OpenAI** | [OpenAI 收购 Pierre Computer：Codex 从“写代码”向下伸到“存代码”](https://www.unite.ai/openai-to-acquire-pierre-computer-and-bring-code-storage-to-codex/) | News | 收购、开发者工具 | [阅读总结](news/openai-pierre-codex-中文总结.md) |
 | 2026-11-05 | Dev.to × **腾讯混元** | [腾讯混元 Hy4 正式发布：770B 参数，第一次能“看”也能“操作电脑”](https://dev.to/paullovelace/tencents-hy4-can-see-and-use-your-computer-explained-honestly-4fc0) | News | 模型发布 | [阅读总结](news/tencent-hy4-中文总结.md) |
@@ -283,9 +312,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 8 篇播客与访谈总结
+├── podcast/                  # 9 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 61 篇研究、产品、融资及行业新闻总结
+└── news/                     # 68 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
