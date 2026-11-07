@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-07
+
+- [Latent Space 对谈 Fabian Theis：从绘制细胞图谱，到预测，再到控制生物学](podcast/latent-space-controlling-biology-podcast-中文总结.md) —— 依据完整文字稿整理，2026-11-06 播出，51 分钟；Biohub 18 亿美元计划、Lab Compass 与 lab-in-the-loop。
+
 ### 2026-11-06
 
 - [Latent Space 对谈 Warp CEO：2026 年的软件工厂长什么样——把开发流程写成代码、度量、再自我改进](podcast/latent-space-warp-software-factory-podcast-中文总结.md) —— 依据完整文字稿整理，2026-11-03 播出，34 分钟，转录无时间戳故按内容顺序分节。
@@ -59,6 +63,10 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-07
+
+- ⭐ [Frontier Radar #5：如果 AGI 这么近，为什么大家都在出走？The Decoder 梳理 27 家新实验室的六个赌注](blog/decoder-frontier-radar-5-中文总结.md) —— SSI、Prometheus、Flapping Airplanes 等融资全景，小实验室的领先窗口很短。
+
 ### 2026-11-06
 
 - ⭐ [OpenAI 一条自动化管线挖出 948 个 Linux 内核提权漏洞：每个漏洞成本 1279 美元](blog/openai-kernel-vuln-pipeline-中文总结.md) —— 五阶段管线全公开，复现率 74.7%，补丁须人工审核。
@@ -98,6 +106,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-07
+
+- ⭐ [OpenAI 新融资约 110 亿美元、估值 1.25 万亿美元（据彭博报道）](news/openai-funding-1-25t-中文总结.md) —— 首批资金已到账，整轮或达 200 亿美元，规模与估值均低于最初目标。
+- ⭐ [METR 评估：Anthropic 内部 AI 研发速度约为此前两倍，但关键证据大多被涂黑](news/metr-anthropic-acceleration-中文总结.md) —— AECI 增速 1.9 倍，约 80% 归因于 AI 做研发，完整报告未公开。
+- [Google 170 亿美元建怀俄明首座数据中心，配 702 兆瓦燃料电池](news/google-wyoming-datacenter-中文总结.md) —— 承诺支付 100% 用电费用，投运日期与碳捕集率未披露。
+- [Thinking Machines 发布 Inkling 2 Small：594B 参数、长程自主任务，权重下周开源待定](news/inkling-2-small-中文总结.md) —— 智能指数 31 分，权重计划下周 Apache 2.0 开源，待安全测试。
+- [Chesky 自筹 AI 实验室与 Airbnb 达成 710 万美元 IP 交易：Airbnb 获未来入股权](news/chesky-ai-lab-airbnb-中文总结.md) —— 10-Q 文件披露，实验室未具名、估值未披露。
+- [百度开源 ERNIE 5.5 Flash Base：280B 参数、仅激活 14B，许可证收紧](news/ernie-5-5-flash-base-中文总结.md) —— 30 项基准 24 项第一（官方口径），自定义许可排除欧盟、英国与韩国。
+- [英伟达开源 Cosmos 3 Nano 四款世界模型：驾驶与机器人仿真可商用](news/cosmos-3-nano-中文总结.md) —— 16B 参数，OpenMDW1.1 许可，覆盖驾驶与双臂机器人仿真。
 
 ### 2026-11-06
 
@@ -215,6 +233,15 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-07 | TechCrunch × **OpenAI** | [OpenAI 新融资约 110 亿美元、估值 1.25 万亿美元（据彭博报道）](https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/) | News | 融资、AI 巨头 | [阅读总结](news/openai-funding-1-25t-中文总结.md) |
+| 2026-11-07 | METR × **Anthropic** | [METR 评估：Anthropic 内部 AI 研发速度约为此前两倍，但关键证据大多被涂黑](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | News | 研究评估、AI 安全 | [阅读总结](news/metr-anthropic-acceleration-中文总结.md) |
+| 2026-11-07 | Google 官方博客 × **Google** | [Google 170 亿美元建怀俄明首座数据中心，配 702 兆瓦燃料电池](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/) | News | AI 基建、数据中心 | [阅读总结](news/google-wyoming-datacenter-中文总结.md) |
+| 2026-11-07 | Thinking Machines 官方 × **Thinking Machines Lab** | [Thinking Machines 发布 Inkling 2 Small：594B 参数、长程自主任务，权重下周开源待定](https://thinkingmachines.ai/news/inkling-2-small/) | News | 大模型发布 | [阅读总结](news/inkling-2-small-中文总结.md) |
+| 2026-11-07 | Dealroom × **Airbnb** | [Chesky 自筹 AI 实验室与 Airbnb 达成 710 万美元 IP 交易：Airbnb 获未来入股权](https://dealroom.co/news/133866-airbnb-gets-option-to-invest-in-cheskys-self-funded-ai-lab-after-7-1m-ip/) | News | 创业、AI 实验室 | [阅读总结](news/chesky-ai-lab-airbnb-中文总结.md) |
+| 2026-11-07 | The Decoder × **百度** | [百度开源 ERNIE 5.5 Flash Base：280B 参数、仅激活 14B，许可证收紧](https://the-decoder.com/baidu-releases-ernie-5-5-flash-base-with-280-billion-parameters-as-an-open-source-foundation-model/) | News | 开源模型 | [阅读总结](news/ernie-5-5-flash-base-中文总结.md) |
+| 2026-11-07 | Hugging Face 博客 × **英伟达** | [英伟达开源 Cosmos 3 Nano 四款世界模型：驾驶与机器人仿真可商用](https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation) | News | 开源模型、世界模型 | [阅读总结](news/cosmos-3-nano-中文总结.md) |
+| 2026-11-07 | The Decoder × **The Decoder** | [Frontier Radar #5：如果 AGI 这么近，为什么大家都在出走？The Decoder 梳理 27 家新实验室的六个赌注](https://the-decoder.com/frontier-radar-5-if-agi-is-so-close-why-is-everyone-leaving-the-neolabs-and-their-bets/) | Blog | 行业分析、新实验室 | [阅读总结](blog/decoder-frontier-radar-5-中文总结.md) |
+| 2026-11-07 | Latent Space × **Fabian Theis** | [Latent Space 对谈 Fabian Theis：从绘制细胞图谱，到预测，再到控制生物学](https://latent.space/p/controlling-biology-fabian-theis-helmholtz-munich/) | Podcast | 虚拟细胞、AI for Science | [阅读总结](podcast/latent-space-controlling-biology-podcast-中文总结.md) |
 | 2026-11-06 | TechCrunch × **Meta** | [Meta 收购 AI 编程初创 Conductor：多智能体编排层成了巨头争夺的新焦点](https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/) | News | 收购、开发者工具 | [阅读总结](news/meta-conductor-acquisition-中文总结.md) |
 | 2026-11-06 | PR Newswire × **Shield AI** | [Shield AI 53 亿美元收购雷达商 Echodyne：防务 AI 最大并购，估值跃升至 288 亿美元](https://www.prnewswire.com/news-releases/shield-to-acquire-echodyne-in-a-transaction-valued-at-5-3-billion-and-raise-2-5-billion-at-a-28-8-billion-valuation-302930012.html) | News | 收购、国防 AI | [阅读总结](news/shield-ai-echodyne-中文总结.md) |
 | 2026-11-06 | Dealroom × **Sand.ai** | [视频生成初创 Sand.ai 完成 2 亿美元 A+ 轮：10 个月融 3 亿，晋升独角兽](https://dealroom.co/news/169818-sand-ai-raises-200m-series-a-extension-joins-unicorn-ranks/) | News | 融资、视频生成 | [阅读总结](news/sand-ai-series-a-plus-中文总结.md) |
@@ -312,9 +339,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 9 篇播客与访谈总结
+├── podcast/                  # 10 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 68 篇研究、产品、融资及行业新闻总结
+└── news/                     # 75 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
