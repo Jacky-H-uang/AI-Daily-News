@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-09
+
+- [Latent Space 对谈 Mihail Eric：斯坦福如何教 AI 原生工程](podcast/latent-space-stanford-ai-native-engineering-podcast-中文总结.md) —— 依据完整文字稿整理，2026-11-08 播出，约 2 小时；CS146S 第二年、AI 原生工程师的入行门槛。
+
 ### 2026-11-07
 
 - [Latent Space 对谈 Fabian Theis：从绘制细胞图谱，到预测，再到控制生物学](podcast/latent-space-controlling-biology-podcast-中文总结.md) —— 依据完整文字稿整理，2026-11-06 播出，51 分钟；Biohub 18 亿美元计划、Lab Compass 与 lab-in-the-loop。
@@ -63,6 +67,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-09
+
+- ⭐ [Anthropic 工程博客：智能体记忆的构成，Claude 如何“做梦”整理记忆](blog/anthropic-agent-memory-中文总结.md) —— 四层记忆结构与“做梦”机制，CL-Bench 上 Opus 5.5 从 0.655 升至 0.838。
+- [《Too many real bugs》：AI 找 bug 太快，修 bug 的人跟不上了](blog/bokonon-too-many-real-bugs-中文总结.md) —— PostgreSQL 19 因 AI 找出的真 bug 太多而延期；11 月 2 日长文，稍早。
+
 ### 2026-11-07
 
 - ⭐ [Frontier Radar #5：如果 AGI 这么近，为什么大家都在出走？The Decoder 梳理 27 家新实验室的六个赌注](blog/decoder-frontier-radar-5-中文总结.md) —— SSI、Prometheus、Flapping Airplanes 等融资全景，小实验室的领先窗口很短。
@@ -106,6 +115,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-09
+
+- ⭐ [OpenAI 发布 GPT-5.2：GDPval 首次追平人类专家，同日还推出了 GPT-5.2-Codex](news/openai-gpt-5-2-中文总结.md) —— GDPval 70.9% 首次追平人类专家，SWE-Bench Pro 55.6%，API 涨价约 40%。
+- ⭐ [Thinking Machines Lab 拟完成 50 亿美元融资，投前估值 400 亿美元（据报道）](news/thinking-machines-5b-round-中文总结.md) —— Accel 领投，估值一年翻两番，创始团队流失约三分之一。
+- [封了别人的智能体后，亚马逊让用户直接发短信给 Alexa 购物](news/amazon-alexa-text-shopping-中文总结.md) —— 受邀美国用户可短信购物，9 月刚封了 Meta 的 Muse。
+- [Claude Code 2.1.319：长 MCP 任务扔进后台，无人值守可以“拒绝而不是等”](news/claude-code-2-1-319-中文总结.md) —— MCP 任务默认后台化，新增“拒绝而非提示”设置。
+- [Google ADK 2.14：智能体互联（A2A）与执行环境正式转正](news/google-adk-2-14-中文总结.md) —— 执行环境、A2A、评估等 42 项组件转正，新增 TeamsRunner。
+- [OpenAI 雇佣了入侵过自己的黑客公司，来测第三方连接的安全](news/openai-hacktron-中文总结.md) —— 7 月攻破 OpenAI 的 Hacktron，如今受雇测第三方连接。
+- [Ai2 开源 ToyBlocks：一个能把机器人失败“拆开看”的小世界](news/ai2-toyblocks-中文总结.md) —— 8.5 万段演示开源，动作泛化仍远未解决。
 
 ### 2026-11-07
 
@@ -233,6 +252,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-09 | OpenAI 官方博客 × **OpenAI** | [OpenAI 发布 GPT-5.2：GDPval 首次追平人类专家，同日还推出了 GPT-5.2-Codex](https://openai.com/index/introducing-gpt-5-2/) | News | 大模型发布 | [阅读总结](news/openai-gpt-5-2-中文总结.md) |
+| 2026-11-09 | Business Insider × **Thinking Machines Lab** | [Thinking Machines Lab 拟完成 50 亿美元融资，投前估值 400 亿美元（据报道）](https://zot.news/article/thinking-machines-lab-set-close-5-billion-accel-led-round-40-ifg1f) | News | 融资、AI 实验室 | [阅读总结](news/thinking-machines-5b-round-中文总结.md) |
+| 2026-11-09 | TechCrunch × **Amazon** | [封了别人的智能体后，亚马逊让用户直接发短信给 Alexa 购物](https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/) | News | 消费级智能体 | [阅读总结](news/amazon-alexa-text-shopping-中文总结.md) |
+| 2026-11-09 | GitHub Releases × **Anthropic** | [Claude Code 2.1.319：长 MCP 任务扔进后台，无人值守可以“拒绝而不是等”](https://github.com/anthropics/claude-code/releases/tag/v2.1.319) | News | 开发者工具 | [阅读总结](news/claude-code-2-1-319-中文总结.md) |
+| 2026-11-09 | GitHub Releases × **Google** | [Google ADK 2.14：智能体互联（A2A）与执行环境正式转正](https://github.com/google/adk-python/releases/tag/v2.14.0) | News | 开发者工具 | [阅读总结](news/google-adk-2-14-中文总结.md) |
+| 2026-11-09 | Unite.AI × **OpenAI** | [OpenAI 雇佣了入侵过自己的黑客公司，来测第三方连接的安全](https://www.unite.ai/openai-partners-with-hacktron-to-test-third-party-service-connections/) | News | AI 安全 | [阅读总结](news/openai-hacktron-中文总结.md) |
+| 2026-11-09 | Unite.AI × **Ai2** | [Ai2 开源 ToyBlocks：一个能把机器人失败“拆开看”的小世界](https://www.unite.ai/ai2-releases-toyblocks-to-test-how-robots-learn-and-fail/) | News | 机器人、开源 | [阅读总结](news/ai2-toyblocks-中文总结.md) |
+| 2026-11-09 | Anthropic 工程博客 × **Anthropic** | [Anthropic 工程博客：智能体记忆的构成，Claude 如何“做梦”整理记忆](https://www.anthropic.com/research/components-of-agent-memory) | Blog | 智能体、记忆系统 | [阅读总结](blog/anthropic-agent-memory-中文总结.md) |
+| 2026-11-09 | bokonon.ai | [《Too many real bugs》：AI 找 bug 太快，修 bug 的人跟不上了](https://bokonon.ai/blog/too-many-real-bugs/) | Blog | 开源、AI 辅助开发 | [阅读总结](blog/bokonon-too-many-real-bugs-中文总结.md) |
+| 2026-11-09 | Latent Space × **Mihail Eric** | [Latent Space 对谈 Mihail Eric：斯坦福如何教 AI 原生工程](http://latent.space/p/cs146s/) | Podcast | AI 原生工程、教育 | [阅读总结](podcast/latent-space-stanford-ai-native-engineering-podcast-中文总结.md) |
 | 2026-11-07 | TechCrunch × **OpenAI** | [OpenAI 新融资约 110 亿美元、估值 1.25 万亿美元（据彭博报道）](https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/) | News | 融资、AI 巨头 | [阅读总结](news/openai-funding-1-25t-中文总结.md) |
 | 2026-11-07 | METR × **Anthropic** | [METR 评估：Anthropic 内部 AI 研发速度约为此前两倍，但关键证据大多被涂黑](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) | News | 研究评估、AI 安全 | [阅读总结](news/metr-anthropic-acceleration-中文总结.md) |
 | 2026-11-07 | Google 官方博客 × **Google** | [Google 170 亿美元建怀俄明首座数据中心，配 702 兆瓦燃料电池](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/) | News | AI 基建、数据中心 | [阅读总结](news/google-wyoming-datacenter-中文总结.md) |
@@ -339,9 +368,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 10 篇播客与访谈总结
+├── podcast/                  # 11 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 75 篇研究、产品、融资及行业新闻总结
+└── news/                     # 82 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
