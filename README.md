@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-10
+
+- ⭐ [Latent Space 对谈 Handshake AI：前沿实验室到底在买什么数据](podcast/latent-space-handshake-frontier-labs-buy-podcast-中文总结.md) —— 依据完整文字稿重点段落整理，164 分钟；一年做到近 10 亿美元年化收入的数据生意，三个现场案例。
+
 ### 2026-11-09
 
 - [Latent Space 对谈 Mihail Eric：斯坦福如何教 AI 原生工程](podcast/latent-space-stanford-ai-native-engineering-podcast-中文总结.md) —— 依据完整文字稿整理，2026-11-08 播出，约 2 小时；CS146S 第二年、AI 原生工程师的入行门槛。
@@ -67,6 +71,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-10
+
+- [Google Cloud 开源 MaxText 长上下文训练：四种上下文并行策略，400 万 token 仍有 70% MFU](blog/google-maxtext-long-context-tpu-中文总结.md) —— All-gather、Ulysses、Ring、USP 的取舍与选型指南。
+- [《AI Agents Can’t Talk》：智能体不是在“对话”，只是在做脆弱的状态机交接](blog/acm-ai-agents-cant-talk-中文总结.md) —— LLM 是无状态文本补全函数，“对话”是营销隐喻。
+
 ### 2026-11-09
 
 - ⭐ [Anthropic 工程博客：智能体记忆的构成，Claude 如何“做梦”整理记忆](blog/anthropic-agent-memory-中文总结.md) —— 四层记忆结构与“做梦”机制，CL-Bench 上 Opus 5.5 从 0.655 升至 0.838。
@@ -115,6 +124,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-10
+
+- ⭐ [Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2：同一模型分两路，速度快三成、定价下调](news/anthropic-claude-fable-mythos-5-2-中文总结.md) —— 同一底层模型两个版本，Mythos 仅限审核机构，IPO 前夕与 GPT-5.2 同日对打。
+- [Meta 发布 Muse Ember：最便宜的轻量 Agent 模型，十美分跑一百万 token](news/meta-muse-ember-中文总结.md) —— 专为智能体高频重复工作设计，每任务成本是新的竞争指标。
+- ⭐ [NVIDIA 在 CoRL 发布机器人基础模型 GR00T 2 与 Isaac Lab 3.0：用人类的视频教机器人](news/nvidia-gr00t-2-isaac-lab-3-中文总结.md) —— 10 万小时人类视频联合训练，50 项未见任务 40 项零样本完成。
+- [字节跳动 Seed 发布 Seedream 5.5：同一张图可连续改 100 轮，原生支持透明通道](news/bytedance-seedream-5-5-中文总结.md) —— 未编辑区域像素级稳定，小字严重错字率 0.4%。
+- [硬件智能平台 Nominal 完成 2.4 亿美元 C 轮，8 个月估值翻三倍至 30 亿美元](news/nominal-series-c-240m-中文总结.md) —— AI 进军硬件测试与国防制造，空军 7120 万美元资助在手。
+- [Neo 发布 Neoverse：免费的 AI 软件情报引擎，已分类超 400 万个 AI 应用](news/neo-neoverse-中文总结.md) —— AI 时代的“应用商店安全审查”，MCP 与 skills 的风险地图。
+- [智能体出版平台 Spines 获 6400 万美元增长资金，年收入已达 5000 万美元](news/spines-64m-growth-中文总结.md) —— 智能体重做整条出版链，年收入同比增长 400%。
 
 ### 2026-11-09
 
@@ -252,6 +271,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-10 | Reuters × **Anthropic** | [Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2：同一模型分两路，速度快三成、定价下调](https://www.reuters.com/technology/anthropic-unveils-new-fable-mythos-models-competition-heats-up-ahead-ipo-2026-11-09/) | News | 大模型发布 | [阅读总结](news/anthropic-claude-fable-mythos-5-2-中文总结.md) |
+| 2026-11-10 | TechCrunch × **Meta** | [Meta 发布 Muse Ember：最便宜的轻量 Agent 模型，十美分跑一百万 token](https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/) | News | 大模型发布、智能体 | [阅读总结](news/meta-muse-ember-中文总结.md) |
+| 2026-11-10 | The Robot Report × **NVIDIA** | [NVIDIA 在 CoRL 发布机器人基础模型 GR00T 2 与 Isaac Lab 3.0：用人类的视频教机器人](https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/) | News | 机器人、具身智能 | [阅读总结](news/nvidia-gr00t-2-isaac-lab-3-中文总结.md) |
+| 2026-11-10 | Unite.AI × **字节跳动 Seed** | [字节跳动 Seed 发布 Seedream 5.5：同一张图可连续改 100 轮，原生支持透明通道](https://www.unite.ai/bytedance-seed-introduces-seedream-5-5-for-multi-round-image-editing/) | News | 图像生成 | [阅读总结](news/bytedance-seedream-5-5-中文总结.md) |
+| 2026-11-10 | TechCrunch × **Nominal** | [硬件智能平台 Nominal 完成 2.4 亿美元 C 轮，8 个月估值翻三倍至 30 亿美元](https://techcrunch.com/2026/11/09/ai-hardware-startup-nominal-triples-valuation-to-3b-in-8-months/) | News | 融资、AI 实验室 | [阅读总结](news/nominal-series-c-240m-中文总结.md) |
+| 2026-11-10 | GlobeNewswire × **Neo** | [Neo 发布 Neoverse：免费的 AI 软件情报引擎，已分类超 400 万个 AI 应用](https://www.globenewswire.com/news-release/2026/11/09/3398454/0/en/neo-launches-neoverse-free-ai-software-intelligence-engine-for-millions-of-ai-apps.html) | News | AI 安全、产品发布 | [阅读总结](news/neo-neoverse-中文总结.md) |
+| 2026-11-10 | PR Newswire × **Spines** | [智能体出版平台 Spines 获 6400 万美元增长资金，年收入已达 5000 万美元](https://www.morningstar.com/news/pr-newswire/20261109ln92454/spines-secures-64m-to-help-more-authors-publish-and-reach-readers-worldwide) | News | 融资、智能体应用 | [阅读总结](news/spines-64m-growth-中文总结.md) |
+| 2026-11-10 | Google Cloud 博客 × **Google** | [Google Cloud 开源 MaxText 长上下文训练：四种上下文并行策略，400 万 token 仍有 70% MFU](https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/) | Blog | 训练系统 | [阅读总结](blog/google-maxtext-long-context-tpu-中文总结.md) |
+| 2026-11-10 | Communications of the ACM × **Abhilash Pakalapati** | [《AI Agents Can’t Talk》：智能体不是在“对话”，只是在做脆弱的状态机交接](https://cacm.acm.org/blogcacm/ai-agents-cant-talk/) | Blog | 多智能体架构 | [阅读总结](blog/acm-ai-agents-cant-talk-中文总结.md) |
+| 2026-11-10 | Latent Space × **Handshake AI** | [Latent Space 对谈 Handshake AI：前沿实验室到底在买什么数据](https://latent.space/p/what_frontier_labs_buy_a_data_deep_dive_with_handshake_ai_garrett_lord_team/) | Podcast | 训练数据、评测 | [阅读总结](podcast/latent-space-handshake-frontier-labs-buy-podcast-中文总结.md) |
+| --- | --- | --- | --- | --- | --- |
 | 2026-11-09 | OpenAI 官方博客 × **OpenAI** | [OpenAI 发布 GPT-5.2：GDPval 首次追平人类专家，同日还推出了 GPT-5.2-Codex](https://openai.com/index/introducing-gpt-5-2/) | News | 大模型发布 | [阅读总结](news/openai-gpt-5-2-中文总结.md) |
 | 2026-11-09 | Business Insider × **Thinking Machines Lab** | [Thinking Machines Lab 拟完成 50 亿美元融资，投前估值 400 亿美元（据报道）](https://zot.news/article/thinking-machines-lab-set-close-5-billion-accel-led-round-40-ifg1f) | News | 融资、AI 实验室 | [阅读总结](news/thinking-machines-5b-round-中文总结.md) |
 | 2026-11-09 | TechCrunch × **Amazon** | [封了别人的智能体后，亚马逊让用户直接发短信给 Alexa 购物](https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/) | News | 消费级智能体 | [阅读总结](news/amazon-alexa-text-shopping-中文总结.md) |
@@ -297,7 +327,7 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 | 2026-11-04 | Life News Agency × **Trajectory** | [Trajectory 获 4500 万美元 A 轮：让不懂训练的专家自己“持续训练”模型](https://lifenewsagency.com/ai-start-up-trajectory-raises-us45-million-to-let-specialists-retrain-models-themselves/) | News | 融资、AI 基础设施 | [阅读总结](news/trajectory-series-a-中文总结.md) |
 | 2026-11-04 | Venture Capital Access Online × **Clark** | [Clark 推出审计 AI 员工 Clerks 并获 1100 万美元种子轮：审计从“年审快照”走向“实时核验”](https://www.vcaonline.com/news/2026110204/clark-launches-autonomous-ai-employees-for-audit-and-raises-11m-seed-round-bringing-total-funding-to-16m/) | News | 融资、AI 应用 | [阅读总结](news/clark-seed-中文总结.md) |
 | 2026-11-04 | Hg × **Hg、Anthropic** | [Hg 与 Anthropic 合投一家欧洲 AI 落地公司：模型厂商开始亲自“进场做服务”](https://www.webdisclosure.com/press-release/hg-etr-new-ai-transformation-company-raises-funding-to-advance-ai-adoption-in-europe-iuIMBeReb2v) | News | 行业动向 | [阅读总结](news/hg-anthropic-europe-venture-中文总结.md) |
-| 2026-11-04 | Kuwait Media × **OpenAI、阿布扎比** | [阿布扎比一日签下四个 OpenAI 协议：能源、政府与投资全线接入前沿 AI](https://kuwaitimedia.com/abu-dhabi-four-openai-deals-sheikh-khaled-altman/) | News | 行业动向 | [阅读总结](news/abu-dhabi-openai-deals-中文总结.md) |
+| 2026-11-04 | Kuwait Media × **OpenAI、阿布扎比** | [阿布扎比一日签下四个 OpenAI 协议：能源、政府与投资全线接入前沿 AI](https://kuwaitimedia.com/abu-dhabi-four-openai-deals-sheikh-khaled-altman/) | News | 行业动向 | [阅���总结](news/abu-dhabi-openai-deals-中文总结.md) |
 | 2026-11-04 | MLLLM × **Google、OpenAI、Anthropic、微软** | [四大模型厂商联手推统一 AI 抓取退出信号：robots.txt 里写一次，全网通用](https://www.mlllm.io/articles/3667-openai-google-microsoft-and-anthropic-back-unified-ai-scraping-opt-out-signal-in-robots-txt/) | News | 行业标准 | [阅读总结](news/ai-scraping-optout-standard-中文总结.md) |
 | 2026-11-04 | Medium × **Tidianestano** | [智能体评测全景：通过测试脚本，不等于把活干成了](https://medium.com/@tidianestano/ai-agent-evaluation-why-passing-tests-isnt-enough-fc2f8ce8a6c3) | Blog | 长文、工程实践 | [阅读总结](blog/agent-evaluation-panorama-中文总结.md) |
 | 2026-11-04 | Medium × **Nijeesh .N.J** | [智能体写的 PR，大多根本没人审：代码生成的瓶颈已经移到评审席上](https://medium.com/@nijeesh10th/ai-agents-write-the-pull-requests-now-a-new-study-says-most-get-no-review-89331634e201) | Blog | 研究解读、工程实践 | [阅读总结](blog/agent-pr-review-study-中文总结.md) |
@@ -323,7 +353,7 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 | 2026-11-02 | Jepsen × **Kyle Kingsbury** | [Jepsen 测 ParticleDB：当 LLM 写出一个“没人能解释”的数据库](https://jepsen.io/analyses/particledb-1.1.4) | Blog | 长文、数据库实证 | [阅读总结](blog/jepsen-particledb-llm-tradeoffs-中文总结.md) |
 | 2026-11-02 | AI Voices | [AI Voices（11 月 1 日）：劳动力数据、实验室里的智能体与“智能体经济”的三区世界](https://globaladvisors.biz/2026/11/01/ai-voices-podcast-e61c89aae240769817a683b727a2be5d/) | Podcast | 智能体经济 | [阅读总结](podcast/ai-voices-nov1-podcast-中文总结.md) |
 | 2026-10-31 | TechNode × **01.AI** | [01.AI 获杭州国资数亿元投资、总部落户临平](https://technode.com/2026/10/30/kai-fu-lees-01-ai-secures-hangzhou-state-investment-worth-hundreds-of-millions-of-rmb/) | News | 企业 AI、融资 | [阅读总结](news/01ai-hangzhou-中文总结.md) |
-| 2026-10-31 | AI Weekly × **OpenAI／Google／Microsoft／Anthropic** | [四大实验室统一 AI 训练退出信号](https://aiweekly.co/alerts/openai-google-microsoft-anthropic-back-one-ai-opt-out-token) | News | 行业规则、训练数据 | [阅读总结](news/ai-training-opt-out-中文总结.md) |
+| 2026-10-31 | AI Weekly × **OpenAI／Google／Microsoft／Anthropic** | [四大实验室统��� AI 训练退出信号](https://aiweekly.co/alerts/openai-google-microsoft-anthropic-back-one-ai-opt-out-token) | News | 行业规则、训练数据 | [阅读总结](news/ai-training-opt-out-中文总结.md) |
 | 2026-10-31 | Pulse2 × **Cohere** | [Cohere E 轮目标 70 亿加元、加拿大政府拟投 16 亿](https://pulse2.com/cohere-announces-series-e-initial-close-targeting-up-to-c7-billion-at-c35-7-billion-valuation/) | News | 主权 AI、融资 | [阅读总结](news/cohere-series-e-中文总结.md) |
 | 2026-10-31 | Binance Square × **Dream** | [建筑 AI 创业公司 Dream 拿 1700 万美元种子轮](https://www.binance.com/en/square/post/10-30-2026-ai-architecture-startup-dream-raises-17-million-in-seed-funding-382816464183926) | News | 建筑 AI、世界模型、融资 | [阅读总结](news/dream-architecture-中文总结.md) |
 | 2026-10-31 | SiliconANGLE × **Dulo** | [Thrun 的 Dulo 拿下 1.3 亿美元种子轮（据报道）](https://siliconangle.com/2026/10/30/google-x-co-founder-sebastian-thrun-raises-130m-for-ai-engineering-startup-dulo/) | News | 硬件设计、基础模型、融资 | [阅读总结](news/dulo-seed-中文总结.md) |
@@ -368,9 +398,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 11 篇播客与访谈总结
+├── podcast/                  # 12 篇播客与访谈总结├── podcast/                  # 11 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 82 篇研究、产品、融资及行业新闻总结
+└── news/                     # 89 篇研究、产品、融资及行业新闻总结└── news/                     # 82 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
