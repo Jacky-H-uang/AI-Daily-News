@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-11
+
+- [TechTank 对谈 Vilas Dhar：AI 的未来该由谁决定？](podcast/techtank-who-decides-future-ai-podcast-中文总结.md) —— 依据完整文字稿整理，约 40 分钟；公共投资与治理必须让普通人对 AI 有发言权。
+
 ### 2026-11-10
 
 - ⭐ [Latent Space 对谈 Handshake AI：前沿实验室到底在买什么数据](podcast/latent-space-handshake-frontier-labs-buy-podcast-中文总结.md) —— 依据完整文字稿重点段落整理，164 分钟；一年做到近 10 亿美元年化收入的数据生意，三个现场案例。
@@ -70,6 +74,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-11
+
+- [Simon Willison：把 Agent 写的啰嗦 PR 描述藏进 <details> 折叠块](blog/willison-details-summary-pr-中文总结.md) —— 零成本 Markdown 技巧，化解“AI 写得多、人读得少”的矛盾。
+- [Google DeepMind 发布多模态知识智能体基准 MKA：测 Agent 干视觉复杂活的能力](blog/google-deepmind-mka-benchmark-中文总结.md) —— 200 个专家任务、10 个行业，视觉感知是必需能力而非加分项。
 
 ### 2026-11-10
 
@@ -124,6 +133,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-11
+
+- ⭐ [Google Gemini 4 Carbon 全面开放：最强模型下放开发者，API 优惠价只剩 20 天](news/google-gemini-4-carbon-中文总结.md) —— 从 Fairwind 定向试点到全面商用，优惠价 11 月 30 日到期；本仓库 10 月 29 日已收录其首次发布，本次为全面开放的重大后续。
+- ⭐ [Anthropic 把 Claude 变成工作空间：Meetings、Whiteboards、Sheets 上线](news/anthropic-claude-meetings-whiteboards-sheets-中文总结.md) —— Claude 当参会者、开白板、做表格，Claude Data 正式 GA，Fable 5.2 次日连续出牌。
+- [OpenAI 把 ChatGPT 变成企业名录：Business Hub 与 Business Agents 上线](news/openai-business-hub-agents-中文总结.md) —— 商家可在 ChatGPT 内认领资料、做 AI 客服，12 亿周活用户的新流量入口。
+- [Google 发布 TPU 8tx 与 8i Max：一年推出四款第八代 TPU](news/google-tpu-8tx-8i-max-中文总结.md) —— 机密推理与超大上下文各一款，算力竞争转向按工作负载分化。
+- ⭐ [Mercor 完成 7.5 亿美元 D 轮，估值 200 亿美元：训练数据成前沿竞赛瓶颈赛道](news/mercor-series-d-750m-中文总结.md) —— 估值一年翻倍，年化收入超 20 亿美元，NVIDIA 既是投资方又是客户。
+- [Path Robotics 完成 3 亿美元 E 轮，估值 24.5 亿美元：物理 AI 走进工厂](news/path-robotics-series-e-300m-中文总结.md) —— Obsidian 焊接模型走向更多制造环节，18 个月 ARR 增长 17 倍。
+- [以色列 AI 安全初创 Bay 结束隐身，融资 5000 万美元：给企业智能体装刹车](news/bay-ai-security-50m-中文总结.md) —— 前 8200 部队军官创立，监控智能体、拦截合法权限下的危险操作。
 
 ### 2026-11-10
 
@@ -271,6 +290,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-11 | Google 官方博客 × **Google** | [Google Gemini 4 Carbon 全面开放：最强模型下放开发者，API 优惠价只剩 20 天](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/) | News | 大模型发布 | [阅读总结](news/google-gemini-4-carbon-中文总结.md) |
+| 2026-11-11 | TechCrunch × **Anthropic** | [Anthropic 把 Claude 变成工作空间：Meetings、Whiteboards、Sheets 上线](https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/) | News | 产品发布、企业协作 | [阅读总结](news/anthropic-claude-meetings-whiteboards-sheets-中文总结.md) |
+| 2026-11-11 | TechCrunch × **OpenAI** | [OpenAI 把 ChatGPT 变成企业名录：Business Hub 与 Business Agents 上线](https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/) | News | 产品发布、电商 | [阅读总结](news/openai-business-hub-agents-中文总结.md) |
+| 2026-11-11 | Google 官方博客 × **Google** | [Google 发布 TPU 8tx 与 8i Max：一年推出四款第八代 TPU](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/) | News | AI 芯片 | [阅读总结](news/google-tpu-8tx-8i-max-中文总结.md) |
+| 2026-11-11 | Mercor 官方博客 × **Mercor** | [Mercor 完成 7.5 亿美元 D 轮，估值 200 亿美元：训练数据成前沿竞赛瓶颈赛道](https://www.mercor.com/blog/series-d/) | News | 融资、训练数据 | [阅读总结](news/mercor-series-d-750m-中文总结.md) |
+| 2026-11-11 | Path Robotics 官网 × **Path Robotics** | [Path Robotics 完成 3 亿美元 E 轮，估值 24.5 亿美元：物理 AI 走进工厂](https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian) | News | 融资、具身智能 | [阅读总结](news/path-robotics-series-e-300m-中文总结.md) |
+| 2026-11-11 | Reuters × **Bay** | [以色列 AI 安全初创 Bay 结束隐身，融资 5000 万美元：给企业智能体装刹车](https://www.reuters.com/technology/israeli-ai-security-startup-bay-raises-50-million-2026-11-10/) | News | 融资、AI 安全 | [阅读总结](news/bay-ai-security-50m-中文总结.md) |
+| 2026-11-11 | Simon Willison × **Simon Willison** | [Simon Willison：把 Agent 写的啰嗦 PR 描述藏进 <details> 折叠块](https://simonwillison.net/2026/Nov/9/details-summary/) | Blog | Agent 协作 | [阅读总结](blog/willison-details-summary-pr-中文总结.md) |
+| 2026-11-11 | Google DeepMind 博客 × **Google DeepMind** | [Google DeepMind 发布多模态知识智能体基准 MKA：测 Agent 干视觉复杂活的能力](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/) | Blog | 评测基准、智能体 | [阅读总结](blog/google-deepmind-mka-benchmark-中文总结.md) |
+| 2026-11-11 | Brookings × **Vilas Dhar** | [TechTank 对谈 Vilas Dhar：AI 的未来该由谁决定？](https://www.brookings.edu/articles/who-decides-the-future-of-ai-the-techtank-podcast/) | Podcast | AI 治理 | [阅读总结](podcast/techtank-who-decides-future-ai-podcast-中文总结.md) |
 | 2026-11-10 | Reuters × **Anthropic** | [Anthropic 发布 Claude Fable 5.2 与 Mythos 5.2：同一模型分两路，速度快三成、定价下调](https://www.reuters.com/technology/anthropic-unveils-new-fable-mythos-models-competition-heats-up-ahead-ipo-2026-11-09/) | News | 大模型发布 | [阅读总结](news/anthropic-claude-fable-mythos-5-2-中文总结.md) |
 | 2026-11-10 | TechCrunch × **Meta** | [Meta 发布 Muse Ember：最便宜的轻量 Agent 模型，十美分跑一百万 token](https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/) | News | 大模型发布、智能体 | [阅读总结](news/meta-muse-ember-中文总结.md) |
 | 2026-11-10 | The Robot Report × **NVIDIA** | [NVIDIA 在 CoRL 发布机器人基础模型 GR00T 2 与 Isaac Lab 3.0：用人类的视频教机器人](https://www.therobotreport.com/nvidia-launches-gr00t-2-isaac-lab-3-0-corl/) | News | 机器人、具身智能 | [阅读总结](news/nvidia-gr00t-2-isaac-lab-3-中文总结.md) |
@@ -398,9 +427,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 12 篇播客与访谈总结
+├── podcast/                  # 13 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 89 篇研究、产品、融资及行业新闻总结
+└── news/                     # 96 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
