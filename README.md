@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-12
+
+- [The a16z Show 对谈 Mike Volpi：互联网泡沫教给 AI 基建的课](podcast/a16z-volpi-ai-buildout-podcast-中文总结.md) —— 依据第三方完整文字稿整理，56 分钟；资产保值、主人换人，AI 基建的经济价值可能超过互联网本身。
+
 ### 2026-11-11
 
 - [TechTank 对谈 Vilas Dhar：AI 的未来该由谁决定？](podcast/techtank-who-decides-future-ai-podcast-中文总结.md) —— 依据完整文字稿整理，约 40 分钟；公共投资与治理必须让普通人对 AI 有发言权。
@@ -74,6 +78,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-12
+
+- [PARIS：让 15 个 AI Agent 跑系统综述，再审计出 21 种失效模式](blog/paris-15-agents-systematic-review-中文总结.md) —— 15 个 agent 分 4 组跑完 PRISMA 综述，数字漂移与只写进 prompt 的规则是主要教训。
+- [Agent 在生产环境的第一课：30 步任务的失败率算术与幂等性](blog/muratov-ai-agents-in-production-中文总结.md) —— 30 步×1% 失败=四分之一任务失败，幂等键、重试与人工审批是生产化的分水岭。
 
 ### 2026-11-11
 
@@ -133,6 +142,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-12
+
+- ⭐ [Google 发布 Gemini Decision 1：只给答案不写字的决策模型](news/google-gemini-decision-1-中文总结.md) —— 单次回答 1000 个问题、输入 0.10 美元/百万 token，决策模型从聊天模型里独立出来。
+- ⭐ [DeepMind 发布 AlphaGenome 2：按细胞类型预测 DNA 变异效应](news/google-deepmind-alphagenome-2-中文总结.md) —— 1.07 亿细胞图谱训练，TenK10K 召回率翻倍，1.5 年实验 30 分钟复现。
+- [MiniMax 开源 H3-Image 权重：4K 出图约 10 秒，但许可证把美欧英韩排除在外](news/minimax-h3-image-中文总结.md) —— 33.1B 参数、4096×4096 直出，开源权重不等于无条件使用。
+- [AWS 发布本地云模拟器：代码全部由 Agent 写成，团队一行没审](news/aws-emulator-agent-built-中文总结.md) —— 438 个 API 模型、CC0 公共领域，三支 agent 队伍每天修数千个 issue。
+- ⭐ [Anthropic IPO 认购数倍超额，投行据称酝酿提价至 1.5 万亿美元估值](news/anthropic-ipo-oversubscribed-中文总结.md) —— 彭博社、金融时报据知情人士报道，定价预计 11 月 18 日，11 月 19 日纳斯达克挂牌。
+- [Plurai 获 1300 万美元种子轮：给 AI Agent 建数字孪生，先模拟再上线](news/plurai-seed-13m-中文总结.md) —— Team8 领投，数字孪生里跑数千模拟用户找茬，再用小模型替前沿模型上岗。
+- [CoreWeave 三季度营收 36.6 亿美元增 168%，股价单日大涨近 25%](news/coreweave-q3-2026-中文总结.md) —— 积压订单 1325 亿美元，全年指引上调，信用担忧暂被财报压过。
 
 ### 2026-11-11
 
@@ -290,6 +309,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-12 | Google 官方博客 × **Google** | [Google 发布 Gemini Decision 1：只给答案不写字的决策模型](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) | News | 大模型发布 | [阅读总结](news/google-gemini-decision-1-中文总结.md) |
+| 2026-11-12 | Google DeepMind 博客 × **Google DeepMind** | [DeepMind 发布 AlphaGenome 2：按细胞类型预测 DNA 变异效应](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) | News | 研究、生命科学 | [阅读总结](news/google-deepmind-alphagenome-2-中文总结.md) |
+| 2026-11-12 | MiniMax 官方博客 × **MiniMax** | [MiniMax 开源 H3-Image 权重：4K 出图约 10 秒，但许可证把美欧英韩排除在外](https://www.minimax.io/blog/minimax-h3-image) | News | 开源模型、图像生成 | [阅读总结](news/minimax-h3-image-中文总结.md) |
+| 2026-11-12 | About Amazon × **AWS** | [AWS 发布本地云模拟器：代码全部由 Agent 写成，团队一行没审](https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator) | News | 开发者工具、智能体 | [阅读总结](news/aws-emulator-agent-built-中文总结.md) |
+| 2026-11-12 | StockAnalysis × **Anthropic** | [Anthropic IPO 认购数倍超额，投行据称酝酿提价至 1.5 万亿美元估值](https://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/) | News | IPO、融资 | [阅读总结](news/anthropic-ipo-oversubscribed-中文总结.md) |
+| 2026-11-12 | PR Newswire × **Plurai** | [Plurai 获 1300 万美元种子轮：给 AI Agent 建数字孪生，先模拟再上线](https://www.prnewswire.com/news-releases/plurai-raises-13m-to-build-the-simulation-infrastructure-for-trustworthy-self-improving-ai-agents-302936422.html) | News | 融资、智能体评测 | [阅读总结](news/plurai-seed-13m-中文总结.md) |
+| 2026-11-12 | Business Wire × **CoreWeave** | [CoreWeave 三季度营收 36.6 亿美元增 168%，股价单日大涨近 25%](https://www.businesswire.com/news/home/20261110351463/en/CoreWeave-Reports-Strong-Third-Quarter-2026-Results) | News | 财报、AI 基建 | [阅读总结](news/coreweave-q3-2026-中文总结.md) |
+| 2026-11-12 | Christophe Cruz × **Christophe Cruz** | [PARIS：让 15 个 AI Agent 跑系统综述，再审计出 21 种失效模式](https://medium.com/@ccruz.le2i/paris-we-let-15-ai-agents-run-a-systematic-review-then-audited-everything-that-broke-2538dacf6d87) | Blog | 智能体、系统综述 | [阅读总结](blog/paris-15-agents-systematic-review-中文总结.md) |
+| 2026-11-12 | Eldar Muratov × **Eldar Muratov** | [Agent 在生产环境的第一课：30 步任务的失败率算术与幂等性](https://muratover.medium.com/ai-agents-in-production-for-newbies-tools-rag-reliability-and-evals-58c7cd17a348) | Blog | Agent 工程 | [阅读总结](blog/muratov-ai-agents-in-production-中文总结.md) |
+| 2026-11-12 | The a16z Show × **Mike Volpi** | [The a16z Show 对谈 Mike Volpi：互联网泡沫教给 AI 基建的课](https://b-e-t-t-e-r.com/podcasts/mike-volpi-why-ai-infrastructure-will/) | Podcast | AI 基建 | [阅读总结](podcast/a16z-volpi-ai-buildout-podcast-中文总结.md) |
 | 2026-11-11 | Google 官方博客 × **Google** | [Google Gemini 4 Carbon 全面开放：最强模型下放开发者，API 优惠价只剩 20 天](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/) | News | 大模型发布 | [阅读总结](news/google-gemini-4-carbon-中文总结.md) |
 | 2026-11-11 | TechCrunch × **Anthropic** | [Anthropic 把 Claude 变成工作空间：Meetings、Whiteboards、Sheets 上线](https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/) | News | 产品发布、企业协作 | [阅读总结](news/anthropic-claude-meetings-whiteboards-sheets-中文总结.md) |
 | 2026-11-11 | TechCrunch × **OpenAI** | [OpenAI 把 ChatGPT 变成企业名录：Business Hub 与 Business Agents 上线](https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/) | News | 产品发布、电商 | [阅读总结](news/openai-business-hub-agents-中文总结.md) |
@@ -427,9 +456,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 13 篇播客与访谈总结
+├── podcast/                  # 14 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 96 篇研究、产品、融资及行业新闻总结
+└── news/                     # 103 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
