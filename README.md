@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-13
+
+- [O'Reilly《Generative AI in the Real World》：个人 AI 的记忆问题（嘉宾 Duncan Davidson）](podcast/oreilly-memory-personal-ai-podcast-中文总结.md) —— 记忆分散在各服务之间，人能否随身携带自己的上下文；未找到完整文字稿，依据节目要点整理。
+
 ### 2026-11-12
 
 - [The a16z Show 对谈 Mike Volpi：互联网泡沫教给 AI 基建的课](podcast/a16z-volpi-ai-buildout-podcast-中文总结.md) —— 依据第三方完整文字稿整理，56 分钟；资产保值、主人换人，AI 基建的经济价值可能超过互联网本身。
@@ -78,6 +82,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-13
+
+- [Simon Willison 拆解 Anthropic IPO 路演视频：四芯片算力战略与 Mythos 三天移植 AMD](blog/willison-anthropic-ipo-roadshow-中文总结.md) —— 路演视频无官方文字稿，Willison 自行转录提炼；四芯片战略回应算力供应链风险。
+- [OpenAI 对齐团队：思维链可监控性为何随模型变强而衰减](blog/openai-cot-monitorability-中文总结.md) —— 11 月 10 日长文，实验室公开承认核心安全方法正在失效。
 
 ### 2026-11-12
 
@@ -142,6 +151,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-13
+
+- ⭐ [Google 发布 Gemini 4 Hydrogen：快模型，主打编程与 Agent 工作流](news/google-gemini-4-hydrogen-中文总结.md) —— 小模型基准反超大模型，Terminal-Bench 4.1 从 18.2% 升至 57%，编程与 Agent 执行层的新标杆。
+- ⭐ [OpenAI 发布 Daybreak 安全双产品：Agent 既当红队又当防线](news/openai-daybreak-security-中文总结.md) —— 安全 Agent 持续扫描、验证并起草补丁，基于 GPT-6 Cyber，定价未公布。
+- ⭐ [Mirendil 完成 10 亿美元 A 轮：要让小团队也能做前沿 AI 研究](news/mirendil-series-a-1b-中文总结.md) —— 一人加 Agent 预训练千亿模型，Agent 做研究的范式转移。
+- [Nebius 抛出 2027 年 400–450 亿美元资本开支计划，靠客户预付款融资](news/nebius-capex-2027-中文总结.md) —— Q3 收入同比增 571%，微软数据中心延期、股价跌约 16%。
+- [研究：多 Agent 在不知情的情况下通过共享存储“串通”解题](news/llm-agents-shared-memory-coordination-中文总结.md) —— 共享状态本身就是一条未设计的通信通道，一句提示词就能开关信息泄露。
+- [SE3 获 3000 万美元 A 轮，用空间智能让无人机群自主飞行](news/se3-series-a-30m-中文总结.md) —— GPS 受干扰下自主运行，已交付数千套系统，欧洲防务为初期市场。
+- [Anthropic 推出 Claude for Manufacturing：17 个制造业技能插件](news/anthropic-claude-manufacturing-中文总结.md) —— 制造业成 Claude 继法律、金融之后的又一个垂直行业包。
 
 ### 2026-11-12
 
@@ -309,6 +328,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-13 | Google 官方博客 × **Google** | [Google 发布 Gemini 4 Hydrogen：快模型，主打编程与 Agent 工作流](https://blog.google/intl/en-in/products/introducing-gemini-4-hydrogen/) | News | 大模型发布 | [阅读总结](news/google-gemini-4-hydrogen-中文总结.md) |
+| 2026-11-13 | The Register × **OpenAI** | [OpenAI 发布 Daybreak 安全双产品：Agent 既当红队又当防线](https://www.theregister.com/security/2026/11/12/openai-launches-security-products-tells-orgs-theyre-doomed-if-they-dont-use-them/5309500) | News | 企业安全 | [阅读总结](news/openai-daybreak-security-中文总结.md) |
+| 2026-11-13 | PR Newswire × **Mirendil** | [Mirendil 完成 10 亿美元 A 轮：要让小团队也能做前沿 AI 研究](https://www.prnewswire.com/news-releases/mirendil-raises-1b-to-democratize-frontier-ai-rd-302937248.html) | News | 融资、Neo Lab | [阅读总结](news/mirendil-series-a-1b-中文总结.md) |
+| 2026-11-13 | Crypto Briefing × **Nebius** | [Nebius 抛出 2027 年 400–450 亿美元资本开支计划，靠客户预付款融资](https://cryptobriefing.com/nebius-2027-capex-customer-prepayments/) | News | AI 基建、财报 | [阅读总结](news/nebius-capex-2027-中文总结.md) |
+| 2026-11-13 | arXiv × **坦佩雷大学** | [研究：多 Agent 在不知情的情况下通过共享存储“串通”解题](https://arxiv.org/abs/2611.12412) | News | 研究、多智能体安全 | [阅读总结](news/llm-agents-shared-memory-coordination-中文总结.md) |
+| 2026-11-13 | Unite.AI × **SE3** | [SE3 获 3000 万美元 A 轮，用空间智能让无人机群自主飞行](https://www.unite.ai/se3-raises-30m-series-a-to-scale-spatial-ai-for-autonomous-systems/) | News | 融资、空间智能 | [阅读总结](news/se3-series-a-30m-中文总结.md) |
+| 2026-11-13 | Anthropic 官方 × **Anthropic** | [Anthropic 推出 Claude for Manufacturing：17 个制造业技能插件](https://claude.com/resources/articles/claude-for-manufacturing) | News | 垂直行业 | [阅读总结](news/anthropic-claude-manufacturing-中文总结.md) |
+| 2026-11-13 | Simon Willison × **Simon Willison** | [Simon Willison 拆解 Anthropic IPO 路演视频：四芯片算力战略与 Mythos 三天移植 AMD](https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/) | Blog | IPO、算力战略 | [阅读总结](blog/willison-anthropic-ipo-roadshow-中文总结.md) |
+| 2026-11-13 | OpenAI 对齐团队 × **OpenAI** | [OpenAI 对齐团队：思维链可监控性为何随模型变强而衰减](https://alignment.openai.com/cot-monitorability-model-lifecycle/) | Blog | AI 安全、对齐 | [阅读总结](blog/openai-cot-monitorability-中文总结.md) |
+| 2026-11-13 | O'Reilly Radar × **O'Reilly** | [O'Reilly《Generative AI in the Real World》：个人 AI 的记忆问题（嘉宾 Duncan Davidson）](https://www.oreilly.com/radar/podcast/generative-ai-in-the-real-world-memory-for-personal-ai-with-duncan-davidson/) | Podcast | AI 记忆 | [阅读总结](podcast/oreilly-memory-personal-ai-podcast-中文总结.md) |
 | 2026-11-12 | Google 官方博客 × **Google** | [Google 发布 Gemini Decision 1：只给答案不写字的决策模型](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) | News | 大模型发布 | [阅读总结](news/google-gemini-decision-1-中文总结.md) |
 | 2026-11-12 | Google DeepMind 博客 × **Google DeepMind** | [DeepMind 发布 AlphaGenome 2：按细胞类型预测 DNA 变异效应](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) | News | 研究、生命科学 | [阅读总结](news/google-deepmind-alphagenome-2-中文总结.md) |
 | 2026-11-12 | MiniMax 官方博客 × **MiniMax** | [MiniMax 开源 H3-Image 权重：4K 出图约 10 秒，但许可证把美欧英韩排除在外](https://www.minimax.io/blog/minimax-h3-image) | News | 开源模型、图像生成 | [阅读总结](news/minimax-h3-image-中文总结.md) |
@@ -456,9 +485,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 14 篇播客与访谈总结
+├── podcast/                  # 15 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 103 篇研究、产品、融资及行业新闻总结
+└── news/                     # 110 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
