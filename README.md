@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-14
+
+- [Eye on A.I.：企业 AI 为什么没有 ROI（嘉宾 DevRev CTO Ahmed Bashir）](podcast/eye-on-ai-enterprise-roi-devrev-podcast-中文总结.md) —— 问题不在模型，在记忆、治理与编排那一层；未找到完整文字稿，简介版。
+
 ### 2026-11-13
 
 - [O'Reilly《Generative AI in the Real World》：个人 AI 的记忆问题（嘉宾 Duncan Davidson）](podcast/oreilly-memory-personal-ai-podcast-中文总结.md) —— 记忆分散在各服务之间，人能否随身携带自己的上下文；未找到完整文字稿，依据节目要点整理。
@@ -82,6 +86,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-14
+
+- [Anthropic：如何建出可信的安全评测——从心理学“复制危机”里借来的十条建议](blog/anthropic-building-strong-safety-evaluations-中文总结.md) —— 拒绝率是坏指标，系统提示词能让分数移动 34 个百分点。
+- [Simon Willison：Gemini 4 定价之乱，与三只鹈鹕的对照实验](blog/willison-llm-gemini-037-中文总结.md) —— Carbon 与 Argon 同价，Hydrogen 要等 12 月涨价后才真便宜。
 
 ### 2026-11-13
 
@@ -151,6 +160,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-14
+
+- ⭐ [LangChain 完成 3 亿美元 C 轮融资，估值 30 亿美元](news/langchain-series-c-300m-中文总结.md) —— CapitalG 领投，LangSmith 已有 7,000 家组织，Agent 治理正在成为独立生意。
+- ⭐ [Anthropic 推出自托管 Claude Managed Agents 私有测试版](news/anthropic-self-hosted-managed-agents-中文总结.md) —— Agent 控制平面进企业内网，模型调用仍发往客户选定的提供方。
+- ⭐ [Thinking Machines 开放 Inkling 2 Small 权重：594B 参数，Apache 2.0](news/inkling-2-small-open-weights-中文总结.md) —— 11 月 7 日已报发布的后续进展：权重正式上线，指数 31 分。
+- [Agile Robots 获 5 亿美元 F 轮融资，估值 85 亿美元](news/agile-robots-series-f-500m-中文总结.md) —— 软银领投，欧洲机器人最大融资，累计融资 20 亿美元。
+- [百度世界大会：推出大模型交易所“词元所”与两款 Ernie 应用模型](news/baidu-world-ciyuansuo-ernie-中文总结.md) —— 模型变成可采购的资源，闪电主打深度推理、一境能读微表情。
+- [DeepSeek 把整套 App 能力开放为 API：搜索、读文件、语音一次给齐](news/deepseek-full-app-api-中文总结.md) —— deepseek-flash 承载，三种接口形态，公开应用须开安全检查。
+- [腾讯混元发布实时语音模型 Hy Realtime：会说话、会唱歌、能调工具](news/tencent-hy-realtime-中文总结.md) —— 已用于元宝语音通话与客服系统，开发者 API 将上腾讯云。
 
 ### 2026-11-13
 
@@ -328,6 +347,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-14 | LangChain 官方博客 × **LangChain** | [LangChain 完成 3 亿美元 C 轮融资，估值 30 亿美元](https://www.langchain.com/blog/series-c) | News | 融资、Agent 基建 | [阅读总结](news/langchain-series-c-300m-中文总结.md) |
+| 2026-11-14 | Anthropic 官方 × **Anthropic** | [Anthropic 推出自托管 Claude Managed Agents 私有测试版](https://claude.com/resources/articles/self-hosted-claude-managed-agents) | News | 企业 Agent | [阅读总结](news/anthropic-self-hosted-managed-agents-中文总结.md) |
+| 2026-11-14 | Thinking Machines 官方 × **Thinking Machines Lab** | [Thinking Machines 开放 Inkling 2 Small 权重：594B 参数，Apache 2.0](https://thinkingmachines.ai/news/inkling-2-small/) | News | 开源权重 | [阅读总结](news/inkling-2-small-open-weights-中文总结.md) |
+| 2026-11-14 | Agile Robots 官方 × **Agile Robots** | [Agile Robots 获 5 亿美元 F 轮融资，估值 85 亿美元](https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/) | News | 融资、具身智能 | [阅读总结](news/agile-robots-series-f-500m-中文总结.md) |
+| 2026-11-14 | KIMKJ 简报 × **百度** | [百度世界大会：推出大模型交易所“词元所”与两款 Ernie 应用模型](https://kimkj.com/en/ai-board-en/?mod=document&uid=21553) | News | 大模型、百度世界 | [阅读总结](news/baidu-world-ciyuansuo-ernie-中文总结.md) |
+| 2026-11-14 | DeepSeek API 文档 × **DeepSeek** | [DeepSeek 把整套 App 能力开放为 API：搜索、读文件、语音一次给齐](https://api-docs.deepseek.com/updates/?release=deepseek-v4) | News | API、开发者 | [阅读总结](news/deepseek-full-app-api-中文总结.md) |
+| 2026-11-14 | iyooo × **腾讯** | [腾讯混元发布实时语音模型 Hy Realtime：会说话、会唱歌、能调工具](https://iyooo.com/en/news/3141/) | News | 语音模型 | [阅读总结](news/tencent-hy-realtime-中文总结.md) |
+| 2026-11-14 | Anthropic 官方 × **Anthropic** | [Anthropic：如何建出可信的安全评测——从心理学“复制危机”里借来的十条建议](https://www.anthropic.com/research/building-strong-safety-evaluations) | Blog | AI 安全、评测 | [阅读总结](blog/anthropic-building-strong-safety-evaluations-中文总结.md) |
+| 2026-11-14 | Simon Willison × **Simon Willison** | [Simon Willison：Gemini 4 定价之乱，与三只鹈鹕的对照实验](https://simonwillison.net/2026/Nov/12/llm-gemini/) | Blog | 定价、模型对比 | [阅读总结](blog/willison-llm-gemini-037-中文总结.md) |
+| 2026-11-14 | Eye on A.I. × **DevRev** | [Eye on A.I.：企业 AI 为什么没有 ROI（嘉宾 DevRev CTO Ahmed Bashir）](https://allfeeds.ai/podcast/gtfp42gwnz) | Podcast | 企业 AI、ROI | [阅读总结](podcast/eye-on-ai-enterprise-roi-devrev-podcast-中文总结.md) |
 | 2026-11-13 | Google 官方博客 × **Google** | [Google 发布 Gemini 4 Hydrogen：快模型，主打编程与 Agent 工作流](https://blog.google/intl/en-in/products/introducing-gemini-4-hydrogen/) | News | 大模型发布 | [阅读总结](news/google-gemini-4-hydrogen-中文总结.md) |
 | 2026-11-13 | The Register × **OpenAI** | [OpenAI 发布 Daybreak 安全双产品：Agent 既当红队又当防线](https://www.theregister.com/security/2026/11/12/openai-launches-security-products-tells-orgs-theyre-doomed-if-they-dont-use-them/5309500) | News | 企业安全 | [阅读总结](news/openai-daybreak-security-中文总结.md) |
 | 2026-11-13 | PR Newswire × **Mirendil** | [Mirendil 完成 10 亿美元 A 轮：要让小团队也能做前沿 AI 研究](https://www.prnewswire.com/news-releases/mirendil-raises-1b-to-democratize-frontier-ai-rd-302937248.html) | News | 融资、Neo Lab | [阅读总结](news/mirendil-series-a-1b-中文总结.md) |
@@ -485,9 +514,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 15 篇播客与访谈总结
+├── podcast/                  # 16 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 110 篇研究、产品、融资及行业新闻总结
+└── news/                     # 117 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
