@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-16
+
+- [Dwarkesh Patel：数学雪崩将至，AI 研究自动化中位数 2028 年](podcast/dwarkesh-avalanche-math-ai-development-podcast-中文总结.md) —— 依据完整长文整理，44 分钟；火花与纯软件奇点各 50%。
+
 ### 2026-11-14
 
 - [Eye on A.I.：企业 AI 为什么没有 ROI（嘉宾 DevRev CTO Ahmed Bashir）](podcast/eye-on-ai-enterprise-roi-devrev-podcast-中文总结.md) —— 问题不在模型，在记忆、治理与编排那一层；未找到完整文字稿，简介版。
@@ -86,6 +90,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-16
+
+- [Anthropic：Opus 5.5 提示词指南——别再让它“使劲想”了](blog/anthropic-opus-5-5-prompting-guide-中文总结.md) —— 删掉旧式推理提示词，从 Medium 档起步，四段式交办单。
+- [Google DeepMind：Gemini Robotics 2.5，梅赛德斯产线 96% 成功率](blog/deepmind-gemini-robotics-2-5-中文总结.md) —— 200 多项任务评测，ASIMOV-Jailbreak 基准开源，Argon 当模拟工厂。
 
 ### 2026-11-14
 
@@ -160,6 +169,17 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-16
+
+- ⭐ [黄仁勋辞任英伟达 CEO：33 年掌舵落幕，董事会调查与间谍疑云之后](news/nvidia-huang-resigns-ceo-中文总结.md) —— 11 月 11 日生效，CFO Kress 任临时 CEO，11 月 17 日 Q3 财报成关键考验。
+- ⭐ [OpenAI 解散独立机器人团队：通用模型就是机器人，Runway 同日开源 Praxis-1 唱反调](news/openai-robotics-team-disbanded-中文总结.md) —— 六年里第二次解散，GPT-6 Astra 模拟 74.8% 对专用模型 51.0%，但每次调用 18.56 秒。
+- ⭐ [OpenAI 完成 150 亿美元融资：估值 1.25 万亿美元，三季度收入 100 亿、亏损 109 亿](news/openai-15b-round-q3-中文总结.md) —— 只有最初目标的一半，估值被压低 1,500 亿美元，收入首次单季破百亿。
+- [OpenAI 推出 ChatGPT Wallet：Agent 替你下单，卡号不交给商家](news/openai-chatgpt-wallet-中文总结.md) —— 与 Amex、Mastercard、Visa 合作，首批只向美国成年 Pro 用户开放，每单生物识别确认。
+- [四家非营利组织起诉五大 AI 公司：要求把前沿 AI 能力冻结在 11 月 12 日](news/lawsuit-freeze-frontier-ai-中文总结.md) —— 与 9 月指控“合谋放慢”的诉讼立场完全相反，AI 发展速度成法庭辩论。
+- [美团 LongCat-2.5 权重开源：1.6 万亿参数、MIT 协议、国产芯片训练](news/longcat-2-5-open-weights-中文总结.md) —— 11 月 3 日已报发布的后续进展：权重正式上线，Terminal-Bench 88.4 分为公司自述。
+- [DeepMind AlphaProof Code：AI 形式化验证 Signal 协议，600 万行 Lean 证明](news/deepmind-alphaproof-code-signal-中文总结.md) —— 四周完成过去需数年的工作，首次验证到编译后的设备代码层。
+- [Mount Thor 获 4500 万美元：给 AI Agent 建苹果芯片云](news/mount-thor-45m-中文总结.md) —— CRV 与 Conviction 领投，macOS 与苹果芯片做成数据中心规模的弹性云。
 
 ### 2026-11-14
 
@@ -347,6 +367,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-16 | The Register × **英伟达** | [黄仁勋辞任英伟达 CEO：33 年掌舵落幕，董事会调查与间谍疑云之后](https://www.theregister.com/systems/2026/11/12/jensen-huang-resigns-as-nvidia-chief-executive/5309411) | News | 芯片、AI 基建 | [阅读总结](news/nvidia-huang-resigns-ceo-中文总结.md) |
+| 2026-11-16 | Fortune 经 Dev.to × **OpenAI** | [OpenAI 解散独立机器人团队：通用模型就是机器人，Runway 同日开源 Praxis-1 唱反调](https://dev.to/paullovelace/openai-disbanded-its-robotics-team-gpt-6-astra-is-the-robot-now-3678) | News | 机器人、具身智能 | [阅读总结](news/openai-robotics-team-disbanded-中文总结.md) |
+| 2026-11-16 | CNBC 经 MadRobot × **OpenAI** | [OpenAI 完成 150 亿美元融资：估值 1.25 万亿美元，三季度收入 100 亿、亏损 109 亿](https://madrobot.blog/2026/10/22/openai-30-billion-funding-round-1-25-trillion-valuation-uae-coatue/) | News | 融资、财报 | [阅读总结](news/openai-15b-round-q3-中文总结.md) |
+| 2026-11-16 | Unite.AI × **OpenAI** | [OpenAI 推出 ChatGPT Wallet：Agent 替你下单，卡号不交给商家](https://www.unite.ai/openai-launches-chatgpt-wallet-for-agent-assisted-purchases/) | News | 产品、Agent 商业 | [阅读总结](news/openai-chatgpt-wallet-中文总结.md) |
+| 2026-11-16 | HokaNews × **Public Citizen 等** | [四家非营利组织起诉五大 AI 公司：要求把前沿 AI 能力冻结在 11 月 12 日](https://www.hokanews.com/2026/11/openai-anthropic-google-and-spacex-face.html) | News | 行业监管、AI 治理 | [阅读总结](news/lawsuit-freeze-frontier-ai-中文总结.md) |
+| 2026-11-16 | TechiesJournal × **美团** | [美团 LongCat-2.5 权重开源：1.6 万亿参数、MIT 协议、国产芯片训练](https://www.techiesjournal.com/meituan-longcat-2-5-open-model-chinese-accelerators/11672/) | News | 开源模型 | [阅读总结](news/longcat-2-5-open-weights-中文总结.md) |
+| 2026-11-16 | Google DeepMind 官方博客 × **Google DeepMind** | [DeepMind AlphaProof Code：AI 形式化验证 Signal 协议，600 万行 Lean 证明](https://deepmind.google/blog/introducing-alphaproof-code/) | News | AI 安全、形式化验证 | [阅读总结](news/deepmind-alphaproof-code-signal-中文总结.md) |
+| 2026-11-16 | Business Wire × **Mount Thor** | [Mount Thor 获 4500 万美元：给 AI Agent 建苹果芯片云](https://www.businesswire.com/news/home/20261112125652/en/Mount-Thor-Raises-%2445-Million-to-Build-Cloud-Infrastructure-for-Agentic-AI-on-Apple-Hardware) | News | 融资、AI 基建 | [阅读总结](news/mount-thor-45m-中文总结.md) |
+| 2026-11-16 | Anthropic 官方 × **Anthropic** | [Anthropic：Opus 5.5 提示词指南——别再让它“使劲想”了](https://techtoheart.com/anthropic-says-your-old-claude-prompts-are-slowing-opus-5-5-down/) | Blog | 模型使用、提示词 | [阅读总结](blog/anthropic-opus-5-5-prompting-guide-中文总结.md) |
+| 2026-11-16 | Google DeepMind 官方博客 × **Google DeepMind** | [Google DeepMind：Gemini Robotics 2.5，梅赛德斯产线 96% 成功率](https://explainx.ai/blog/gemini-robotics-2-5-mercedes-kitting-asimov-jailbreak-2026) | Blog | 机器人、具身智能 | [阅读总结](blog/deepmind-gemini-robotics-2-5-中文总结.md) |
+| 2026-11-16 | Dwarkesh Podcast × Dwarkesh Patel（**Dwarkesh Podcast**） | [Dwarkesh Patel：数学雪崩将至，AI 研究自动化中位数 2028 年](https://www.dwarkesh.com/p/rsi) | Podcast | RSI、AI 研究自动化 | [阅读总结](podcast/dwarkesh-avalanche-math-ai-development-podcast-中文总结.md) |
 | 2026-11-14 | LangChain 官方博客 × **LangChain** | [LangChain 完成 3 亿美元 C 轮融资，估值 30 亿美元](https://www.langchain.com/blog/series-c) | News | 融资、Agent 基建 | [阅读总结](news/langchain-series-c-300m-中文总结.md) |
 | 2026-11-14 | Anthropic 官方 × **Anthropic** | [Anthropic 推出自托管 Claude Managed Agents 私有测试版](https://claude.com/resources/articles/self-hosted-claude-managed-agents) | News | 企业 Agent | [阅读总结](news/anthropic-self-hosted-managed-agents-中文总结.md) |
 | 2026-11-14 | Thinking Machines 官方 × **Thinking Machines Lab** | [Thinking Machines 开放 Inkling 2 Small 权重：594B 参数，Apache 2.0](https://thinkingmachines.ai/news/inkling-2-small/) | News | 开源权重 | [阅读总结](news/inkling-2-small-open-weights-中文总结.md) |
@@ -514,9 +545,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 16 篇播客与访谈总结
+├── podcast/                  # 17 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 117 篇研究、产品、融资及行业新闻总结
+└── news/                     # 125 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
