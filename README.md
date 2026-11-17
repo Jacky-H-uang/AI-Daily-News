@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-17
+
+- [Latent Space 对谈 Black Forest Labs：FLUX 3 为什么要同时学图像、视频和声音](podcast/latent-space-bfl-flux3-podcast-中文总结.md) —— 未找到完整文字稿，依据节目要点整理，简介版，1 小时 38 分钟。
+
 ### 2026-11-16
 
 - [Dwarkesh Patel：数学雪崩将至，AI 研究自动化中位数 2028 年](podcast/dwarkesh-avalanche-math-ai-development-podcast-中文总结.md) —— 依据完整长文整理，44 分钟；火花与纯软件奇点各 50%。
@@ -90,6 +94,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-17
+
+- [Anthropic IPO 的 260 亿美元“买家也是卖家”：算力供应商正在买下它要供货的公司](blog/anthropic-ipo-26b-private-placement-中文总结.md) —— Medium 独立分析，S-1 披露 8,954 亿美元算力承诺。
+- [Google Research：Antigravity /teamwork 让多智能体攻克数学猜想，50 万行 Lean 证明背后](blog/google-teamwork-中文总结.md) —— 11 月 13 日长文，稍早，补录；5,000 万行里 99.5% 是证书数据，Weil 猜想形式化未公开代码。
 
 ### 2026-11-16
 
@@ -169,6 +178,17 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-17
+
+- ⭐ [阿里巴巴发布 Qwen4-Max：2.4 万亿参数旗舰，第一次不开源权重](news/qwen4-max-中文总结.md) —— 2.4 万亿参数、710 亿激活，定价比上一代低 25%，小模型承诺继续开源。
+- ⭐ [Anthropic IPO 定价在即：认购近 7 倍，11 月 18 日定价、19 日纳斯达克挂牌](news/anthropic-ipo-pricing-中文总结.md) —— 11 月 12 日已报认购超额的后续进展，估值最高约 1.4 万亿美元，另有 260 亿美元私募配售。
+- ⭐ [Noeri 带着 1.1 亿美元出道：两位斯坦福教授要造“会自我改进的 AI”](news/noeri-110m-中文总结.md) —— Menlo 领投，英伟达、Snowflake、思科参投，“AI 工程师”路线。
+- [Corma 获 1.25 亿美元 A 轮：做 AI 网络防御，三个月冲到 10 亿美元估值](news/corma-series-a-125m-中文总结.md) —— NEA 领投，种子轮 6,000 万美元仅三个月前，累计融资 1.85 亿美元。
+- [Flagship 在伦敦建 AI 原生生物科技孵化实验室，首期投 1 亿英镑](news/flagship-london-lab-中文总结.md) —— Moderna 孵化模式第一次出海；5 亿英镑为预期吸引、未承诺。
+- [腾讯混元 Hy4 flash：224B 参数的“便宜版 Hy4”，办公任务只要旗舰二十分之一成本](news/tencent-hy4-flash-中文总结.md) —— 11 月 5 日已报 Hy4 正式发布的同家族新 SKU，满意度与 Haiku 5.5 持平、成本约十八分之一。
+- [OpenAI 开科学博客：GPT-6 Astra 领衔证明，标准模型 50 年难题有了“候选定义”](news/openai-science-blog-astra-中文总结.md) —— 论文 10 月 6 日已挂 arXiv，博客是 AI 角色的首次公开叙述，未同行评审。
+- [Gemini 接入 Google Wallet：能读你的银行流水了，但只能看、不能动钱](news/gemini-wallet-中文总结.md) —— 11 月 13 日消息，稍早，补录；只读、默认关闭，仅限美国。
 
 ### 2026-11-16
 
@@ -367,6 +387,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-17 | 阿里巴巴云 × **阿里巴巴** | [阿里巴巴发布 Qwen4-Max：2.4 万亿参数旗舰，第一次不开源权重](https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783) | News | 模型发布 | [阅读总结](news/qwen4-max-中文总结.md) |
+| 2026-11-17 | Gulf News 经彭博社 × **Anthropic** | [Anthropic IPO 定价在即：认购近 7 倍，11 月 18 日定价、19 日纳斯达克挂牌](https://gulfnews.com/business/anthropic-ipo-orders-hit-nearly-7-times-shares-on-offer-1.500748696) | News | 融资、IPO | [阅读总结](news/anthropic-ipo-pricing-中文总结.md) |
+| 2026-11-17 | Citybiz × **Noeri** | [Noeri 带着 1.1 亿美元出道：两位斯坦福教授要造“会自我改进的 AI”](https://www.citybiz.co/article/934195/noeri-launches-with-110-million-to-develop-self-improving-enterprise-ai/) | News | 创业公司、融资 | [阅读总结](news/noeri-110m-中文总结.md) |
+| 2026-11-17 | TechCrunch × **Corma** | [Corma 获 1.25 亿美元 A 轮：做 AI 网络防御，三个月冲到 10 亿美元估值](https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/) | News | 创业公司、融资 | [阅读总结](news/corma-series-a-125m-中文总结.md) |
+| 2026-11-17 | PR Newswire × **Flagship Pioneering** | [Flagship 在伦敦建 AI 原生生物科技孵化实验室，首期投 1 亿英镑](https://www.morningstar.com/news/pr-newswire/20261116ne97685/flagship-pioneering-launches-flagship-origination-lab-in-london-to-create-ai-native-platform-companies-in-the-uk) | News | Neo Lab、孵化 | [阅读总结](news/flagship-london-lab-中文总结.md) |
+| 2026-11-17 | AI Frontier Post × **腾讯混元** | [腾讯混元 Hy4 flash：224B 参数的“便宜版 Hy4”，办公任务只要旗舰二十分之一成本](https://aifrontierpost.com/articles/tencent-hy4-flash-launch/) | News | 模型发布 | [阅读总结](news/tencent-hy4-flash-中文总结.md) |
+| 2026-11-17 | OpenAI 官方 × **OpenAI** | [OpenAI 开科学博客：GPT-6 Astra 领衔证明，标准模型 50 年难题有了“候选定义”](https://openai.com/index/our-new-blog-for-science) | News | 研究、科学发现 | [阅读总结](news/openai-science-blog-astra-中文总结.md) |
+| 2026-11-17 | TalkAndroid × **Google** | [Gemini 接入 Google Wallet：能读你的银行流水了，但只能看、不能动钱](https://www.talkandroid.com/535020-google-wallet-gemini-personal-finance/) | News | 产品、个人 AI | [阅读总结](news/gemini-wallet-中文总结.md) |
+| 2026-11-17 | Medium / Prince Jain × **Anthropic** | [Anthropic IPO 的 260 亿美元“买家也是卖家”：算力供应商正在买下它要供货的公司](https://medium.com/@prince.sh/anthropics-ipo-has-26-billion-of-buyers-who-also-sell-it-the-compute-f33f1b2d9866) | Blog | 融资分析、AI 产业 | [阅读总结](blog/anthropic-ipo-26b-private-placement-中文总结.md) |
+| 2026-11-17 | Google Research × **Google** | [Google Research：Antigravity /teamwork 让多智能体攻克数学猜想，50 万行 Lean 证明背后](https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/) | Blog | 研究、Agent 系统 | [阅读总结](blog/google-teamwork-中文总结.md) |
+| 2026-11-17 | Latent Space × Black Forest Labs（**Latent Space**） | [Latent Space 对谈 Black Forest Labs：FLUX 3 为什么要同时学图像、视频和声音](https://latent.space/p/bfl/) | Podcast | 视觉智能、多模态 | [阅读总结](podcast/latent-space-bfl-flux3-podcast-中文总结.md) |
 | 2026-11-16 | The Register × **英伟达** | [黄仁勋辞任英伟达 CEO：33 年掌舵落幕，董事会调查与间谍疑云之后](https://www.theregister.com/systems/2026/11/12/jensen-huang-resigns-as-nvidia-chief-executive/5309411) | News | 芯片、AI 基建 | [阅读总结](news/nvidia-huang-resigns-ceo-中文总结.md) |
 | 2026-11-16 | Fortune 经 Dev.to × **OpenAI** | [OpenAI 解散独立机器人团队：通用模型就是机器人，Runway 同日开源 Praxis-1 唱反调](https://dev.to/paullovelace/openai-disbanded-its-robotics-team-gpt-6-astra-is-the-robot-now-3678) | News | 机器人、具身智能 | [阅读总结](news/openai-robotics-team-disbanded-中文总结.md) |
 | 2026-11-16 | CNBC 经 MadRobot × **OpenAI** | [OpenAI 完成 150 亿美元融资：估值 1.25 万亿美元，三季度收入 100 亿、亏损 109 亿](https://madrobot.blog/2026/10/22/openai-30-billion-funding-round-1-25-trillion-valuation-uae-coatue/) | News | 融资、财报 | [阅读总结](news/openai-15b-round-q3-中文总结.md) |
@@ -545,9 +576,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 17 篇播客与访谈总结
+├── podcast/                  # 18 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 125 篇研究、产品、融资及行业新闻总结
+└── news/                     # 133 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
