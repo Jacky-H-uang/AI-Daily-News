@@ -18,6 +18,9 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-18
+
+- [Practical AI 对谈 Flower Labs：联邦学习如何让 Agent 在私有数据上变强](podcast/practical-ai-federated-learning-agentic-podcast-中文总结.md) —— 11 月 13 日第 380 期，稍早，补录；依据完整文字稿整理，43 分 33 秒。
 ### 2026-11-17
 
 - [Latent Space 对谈 Black Forest Labs：FLUX 3 为什么要同时学图像、视频和声音](podcast/latent-space-bfl-flux3-podcast-中文总结.md) —— 未找到完整文字稿，依据节目要点整理，简介版，1 小时 38 分钟。
@@ -95,6 +98,10 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-18
+
+- [Simon Willison：给编程 Agent 套上“外部沙箱”，但 Claude Code 的读写还在沙箱外](blog/willison-external-sandboxes-中文总结.md) —— Prime Radiant 11 月 17 日长文；三款原型，未经审计。
+- [OpenAI 请“检查员”住进来：Apollo、METR、Transluce、Goodfire 拿内部权限查对齐](blog/openai-embedded-assessments-中文总结.md) —— 机制与协议的宣布，不是评估结果的发布。
 ### 2026-11-17
 
 - [Anthropic IPO 的 260 亿美元“买家也是卖家”：算力供应商正在买下它要供货的公司](blog/anthropic-ipo-26b-private-placement-中文总结.md) —— Medium 独立分析，S-1 披露 8,954 亿美元算力承诺。
@@ -179,6 +186,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
 
+### 2026-11-18
+
+- ⭐ [微软 Ignite 发布七款 MAI 模型：Code 2 号称以 5% 成本达到 Opus 5.5 的 96% 水平](news/microsoft-mai-seven-models-中文总结.md) —— 七款覆盖编程、安全、图像、语音与转录，Code 2 已进 GitHub Copilot；性能数字均为微软自述、成本按 50% 促销价计算。
+- ⭐ [OpenAI 发布 GPT-6.2 Astra 与 Sol：旗舰降价 20%，但不在普通 ChatGPT 里](news/openai-gpt-6-2-astra-sol-中文总结.md) —— Astra 8/40 美元、Sol 维持 2/10 美元，进 ChatGPT Work 与 Codex；与昨日科学博客事件不同。
+- ⭐ [Isomorphic Labs 再融 50 亿美元：生物科技史上最大一笔风投](news/isomorphic-labs-series-c-5b-中文总结.md) —— Greenoaks 与 Sequoia 领投，估值未披露（彭博此前报道约 500 亿美元）。
+- [Anthropic IPO 定价前夜：认购近 7 倍，传定价或高于 78 美元区间上限](news/anthropic-ipo-pricing-above-range-中文总结.md) —— 昨日“定价在即”条目的后续进展，最终定价今晚揭晓。
+- [K2-Horizon 134 页技术报告出炉：六模型开源舰队，但最大两个的训练数据仍待兑现](news/k2-horizon-open-models-中文总结.md) —— 11 月 16 日 arXiv 技术报告，舰队本身 9 月 3 日已上线。
+- [快手 Kling Image 4.0：原生 8K 生图，一次提示可出 10 张连贯图](news/kling-image-4-0-中文总结.md) —— 发布方称业内首个原生 8K 生图模型。
+- [Gemini Tasks 六国免费开放：不用订阅也能让 AI 帮你打电话、办事](news/google-gemini-tasks-free-中文总结.md) —— 原名 Spark，跑在 Gemini 4 Hydrogen 上；美国率先上线电话、短信与邮件渠道。
 ### 2026-11-17
 
 - ⭐ [阿里巴巴发布 Qwen4-Max：2.4 万亿参数旗舰，第一次不开源权重](news/qwen4-max-中文总结.md) —— 2.4 万亿参数、710 亿激活，定价比上一代低 25%，小模型承诺继续开源。
@@ -387,6 +403,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-18 | Microsoft AI 官方 × **微软** | [微软 Ignite 发布七款 MAI 模型：Code 2 号称以 5% 成本达到 Opus 5.5 的 96% 水平](https://microsoft.ai/news/microsoft-ignite-2026/) | News | 模型发布 | [阅读总结](news/microsoft-mai-seven-models-中文总结.md) |
+| 2026-11-18 | OpenAI 官方 × **OpenAI** | [OpenAI 发布 GPT-6.2 Astra 与 Sol：旗舰降价 20%，但不在普通 ChatGPT 里](https://openai.com/index/introducing-gpt-6-2-astra-sol/) | News | 模型发布 | [阅读总结](news/openai-gpt-6-2-astra-sol-中文总结.md) |
+| 2026-11-18 | TechCrunch × **Isomorphic Labs** | [Isomorphic Labs 再融 50 亿美元：生物科技史上最大一笔风投](https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/) | News | 创业公司、融资 | [阅读总结](news/isomorphic-labs-series-c-5b-中文总结.md) |
+| 2026-11-18 | PYMNTS × **Anthropic** | [Anthropic IPO 定价前夜：认购近 7 倍，传定价或高于 78 美元区间上限](https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-eyes-higher-ipo-price-as-investors-scramble-for-shares/) | News | 融资、IPO | [阅读总结](news/anthropic-ipo-pricing-above-range-中文总结.md) |
+| 2026-11-18 | arXiv × **IFM / MBZUAI** | [K2-Horizon 134 页技术报告出炉：六模型开源舰队，但最大两个的训练数据仍待兑现](https://arxiv.org/abs/2611.21003) | News | 开源模型、研究 | [阅读总结](news/k2-horizon-open-models-中文总结.md) |
+| 2026-11-18 | Manila Times × **Kling AI** | [快手 Kling Image 4.0：原生 8K 生图，一次提示可出 10 张连贯图](https://www.manilatimes.net/2026/11/18/tmt-newswire/media-outreach-newswire/kling-ai-launches-kling-image-40-with-photographic-realism-and-native-8k-generation/2472379/amp) | News | 模型发布 | [阅读总结](news/kling-image-4-0-中文总结.md) |
+| 2026-11-18 | Google 官方博客 × **Google** | [Gemini Tasks 六国免费开放：不用订阅也能让 AI 帮你打电话、办事](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/) | News | 产品、Agent | [阅读总结](news/google-gemini-tasks-free-中文总结.md) |
+| 2026-11-18 | Prime Radiant × **Prime Radiant** | [Simon Willison：给编程 Agent 套上“外部沙箱”，但 Claude Code 的读写还在沙箱外](https://blog.primeradiant.com/external-sandboxes-for-coding-agents/) | Blog | Agent 安全、沙箱 | [阅读总结](blog/willison-external-sandboxes-中文总结.md) |
+| 2026-11-18 | OpenAI 官方 × **OpenAI** | [OpenAI 请“检查员”住进来：Apollo、METR、Transluce、Goodfire 拿内部权限查对齐](https://openai.com/index/our-first-phase-of-embedded-assessments/) | Blog | AI 安全、对齐评估 | [阅读总结](blog/openai-embedded-assessments-中文总结.md) |
+| 2026-11-18 | Practical AI × Flower Labs（**Practical AI**） | [Practical AI 对谈 Flower Labs：联邦学习如何让 Agent 在私有数据上变强](https://share.transistor.fm/s/58a69653) | Podcast | 联邦学习、Agent | [阅读总结](podcast/practical-ai-federated-learning-agentic-podcast-中文总结.md) |
 | 2026-11-17 | 阿里巴巴云 × **阿里巴巴** | [阿里巴巴发布 Qwen4-Max：2.4 万亿参数旗舰，第一次不开源权重](https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783) | News | 模型发布 | [阅读总结](news/qwen4-max-中文总结.md) |
 | 2026-11-17 | Gulf News 经彭博社 × **Anthropic** | [Anthropic IPO 定价在即：认购近 7 倍，11 月 18 日定价、19 日纳斯达克挂牌](https://gulfnews.com/business/anthropic-ipo-orders-hit-nearly-7-times-shares-on-offer-1.500748696) | News | 融资、IPO | [阅读总结](news/anthropic-ipo-pricing-中文总结.md) |
 | 2026-11-17 | Citybiz × **Noeri** | [Noeri 带着 1.1 亿美元出道：两位斯坦福教授要造“会自我改进的 AI”](https://www.citybiz.co/article/934195/noeri-launches-with-110-million-to-develop-self-improving-enterprise-ai/) | News | 创业公司、融资 | [阅读总结](news/noeri-110m-中文总结.md) |
@@ -576,9 +602,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 18 篇播客与访谈总结
+├── podcast/                  # 19 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 133 篇研究、产品、融资及行业新闻总结
+└── news/                     # 140 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
