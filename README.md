@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-19
+
+- [Dwarkesh Patel 对谈 Paul Christiano：超智能可能 12 个月内到来，实验室该先停下来补安全吗](podcast/dwarkesh-paul-christiano-podcast-中文总结.md) —— 依据完整文字稿整理，11 月 16 日播出，1 小时 38 分钟；一年内出现超智能的概率约三分之一，接管风险更接近 10% 而非 1%。
+
 ### 2026-11-18
 
 - [Practical AI 对谈 Flower Labs：联邦学习如何让 Agent 在私有数据上变强](podcast/practical-ai-federated-learning-agentic-podcast-中文总结.md) —— 11 月 13 日第 380 期，稍早，补录；依据完整文字稿整理，43 分 33 秒。
@@ -97,6 +101,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-19
+
+- [Daniel Stenberg：Agent 用三周把 curl 重写成 Rust，但真正的 curl 在此期间修了 200 多个 bug](blog/stenberg-curl-rust-rewrites-中文总结.md) —— 11 月 17 日长文；写代码从来不是难点，维护才是。
+- [OpenAI：模型把 AMD 旗舰 GPU 电路改出最高 14% 的提升，约等于一年的优化进度](blog/openai-chip-design-amd-中文总结.md) —— 11 月 18 日官方博客；Jalapeño 与 AMD GPU 的真实芯片成果，另有 GPT-Synopsys 合作。
 
 ### 2026-11-18
 
@@ -185,6 +194,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-19
+
+- ⭐ [Anthropic IPO 定价 83 美元：高于区间上限，9.8 亿股扩容，今日纳斯达克挂牌](news/anthropic-ipo-83-pricing-中文总结.md) —— 公开募股约 813 亿美元，完全稀释估值约 1.5 万亿美元；昨日“定价前夜”的最终结果。
+- ⭐ [Genesis AI 再融 5 亿美元：欧洲机器人史上最大 A 轮之一，Eno 要进工厂了](news/genesis-ai-series-a-500m-中文总结.md) —— 投后估值 35 亿美元；Eno 已造 30–40 台，计划 2027 年量产。
+- ⭐ [英伟达 Q3 财报：营收 1158 亿美元翻倍，Vera Rubin 首季近 200 亿美元，董事会确认黄仁勋不回归](news/nvidia-q3-fy27-earnings-中文总结.md) —— Q4 指引 1300 亿美元；黄仁勋辞任后的首份财报。
+- [Google 发布 Gemini 4 Neon：补上 Gemini 4 的“中间档”，同步进 GitHub Copilot](news/google-gemini-4-neon-中文总结.md) —— 3/15 美元每百万 token；Artificial Analysis 第 3 名。
+- [OpenAI 公布前沿 AI 风险管理框架：模型发布要过三道安全评审，Control Room 可在 35 秒内叫停](news/openai-frontier-ai-risk-framework-中文总结.md) —— 9 月 20 日至 10 月 1 日曾暂停最强模型训练。
+- [Reson8 开源 Rumble-2-Flash：5 亿参数语音转录模型，40 多种语言免费下载](news/reson8-rumble-2-flash-中文总结.md) —— Apache 2.0 许可证；阿姆斯特丹语音创业公司。
+- [Soket AI 获 400 万美元：印度主权 AI 创业公司，EKA-1 之后要给银行造 Agent](news/soket-ai-4m-funding-中文总结.md) —— Bajaj Finance 与 Pennant 各出资约 200 万美元；EKA-1 发布本身 11 月 5 日已收录。
 
 ### 2026-11-18
 
@@ -403,6 +422,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-19 | The Desk × **Anthropic** | [Anthropic prices its IPO at $83 a share, above its range, in an enlarged 980 million share offering](https://www.thedeskresearch.com/publications/anthropic-prices-its-ipo-at-83-a-share-adef317e) | News | 融资、IPO | [阅读总结](news/anthropic-ipo-83-pricing-中文总结.md) |
+| 2026-11-19 | AI Affairs × **Genesis AI** | [Genesis AI raises $500 million at $3.5 billion valuation to scale Eno](https://www.aiaffairs.com/markets/genesis-ai-raises-500-million-series-a-3-5-billion-valuation/) | News | 创业公司、融资、机器人 | [阅读总结](news/genesis-ai-series-a-500m-中文总结.md) |
+| 2026-11-19 | Jon Peddie Research × **英伟达** | [Nvidia third-quarter revenue doubles to $115.8 billion](https://www.jonpeddie.com/news/nvidia-third-quarter-revenue-doubles-to-115-8-billion/) | News | 财报、芯片 | [阅读总结](news/nvidia-q3-fy27-earnings-中文总结.md) |
+| 2026-11-19 | Google 官方博客 × **Google** | [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) | News | 模型发布 | [阅读总结](news/google-gemini-4-neon-中文总结.md) |
+| 2026-11-19 | EconoTimes × **OpenAI** | [OpenAI tightens model safeguards after security incident](https://econotimes.com/OpenAI-tightens-model-safeguards-after-security-incident-1779159) | News | AI 安全、治理 | [阅读总结](news/openai-frontier-ai-risk-framework-中文总结.md) |
+| 2026-11-19 | SiliconANGLE × **Reson8** | [Reson8 releases Rumble-2-Flash speech model as a free open-weights download](https://siliconangle.com/2026/11/18/reson8-releases-rumble-2-flash-speech-model-as-a-free-open-weights-download/) | News | 开源模型、语音 | [阅读总结](news/reson8-rumble-2-flash-中文总结.md) |
+| 2026-11-19 | Inc42 × **Soket AI** | [Soket AI Raises $4 Mn From Bajaj Finserv To Expand Its AI Model Horizon](https://inc42.com/buzz/soket-ai-raises-4-mn-from-bajaj-finserv-to-expand-its-ai-model-horizon/) | News | 创业公司、融资 | [阅读总结](news/soket-ai-4m-funding-中文总结.md) |
+| 2026-11-19 | daniel.haxx.se × **Daniel Stenberg** | [Actual curl rewrites in rust](https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/) | Blog | 编程 Agent、开源 | [阅读总结](blog/stenberg-curl-rust-rewrites-中文总结.md) |
+| 2026-11-19 | OpenAI 官方 × **OpenAI** | [Advancing chip design with OpenAI models](https://openai.com/index/advancing-chip-design-with-our-models/) | Blog | 芯片设计 | [阅读总结](blog/openai-chip-design-amd-中文总结.md) |
+| 2026-11-19 | Dwarkesh Podcast × **Dwarkesh Patel** | [Paul Christiano – We could be 12 months away from AIs that can overthrow the government](https://www.dwarkesh.com/p/paul-christiano-2) | Podcast | AI 安全、对齐 | [阅读总结](podcast/dwarkesh-paul-christiano-podcast-中文总结.md) |
 | 2026-11-18 | Microsoft AI 官方 × **微软** | [微软 Ignite 发布七款 MAI 模型：Code 2 号称以 5% 成本达到 Opus 5.5 的 96% 水平](https://microsoft.ai/news/microsoft-ignite-2026/) | News | 模型发布 | [阅读总结](news/microsoft-mai-seven-models-中文总结.md) |
 | 2026-11-18 | OpenAI 官方 × **OpenAI** | [OpenAI 发布 GPT-6.2 Astra 与 Sol：旗舰降价 20%，但不在普通 ChatGPT 里](https://openai.com/index/introducing-gpt-6-2-astra-sol/) | News | 模型发布 | [阅读总结](news/openai-gpt-6-2-astra-sol-中文总结.md) |
 | 2026-11-18 | TechCrunch × **Isomorphic Labs** | [Isomorphic Labs 再融 50 亿美元：生物科技史上最大一笔风投](https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/) | News | 创业公司、融资 | [阅读总结](news/isomorphic-labs-series-c-5b-中文总结.md) |
@@ -602,9 +631,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 19 篇播客与访谈总结
+├── podcast/                  # 20 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 140 篇研究、产品、融资及行业新闻总结
+└── news/                     # 147 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
