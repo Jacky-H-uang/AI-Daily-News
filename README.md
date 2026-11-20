@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-20
+
+- [Latent Space 对谈 Tanay Jaipuria：Anthropic 上市前夜，S-1 里藏着一家“烧钱不到 100 亿”的公司](podcast/latent-space-anthropic-ipo-tanay-jaipuria-podcast-中文总结.md) —— 依据 YouTube 自动生成文字稿整理，11 月 18 日播出，约 54 分钟；swyx 预测的首日涨幅与实际收盘基本吻合。
+
 ### 2026-11-19
 
 - [Dwarkesh Patel 对谈 Paul Christiano：超智能可能 12 个月内到来，实验室该先停下来补安全吗](podcast/dwarkesh-paul-christiano-podcast-中文总结.md) —— 依据完整文字稿整理，11 月 16 日播出，1 小时 38 分钟；一年内出现超智能的概率约三分之一，接管风险更接近 10% 而非 1%。
@@ -101,6 +105,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-20
+
+- ⭐ [Meta：AI Agent 已接手六成以上的广告排序模型“技术扩散”，工程师人效翻 3 倍](blog/meta-ai-agents-ads-ranking-中文总结.md) —— 11 月 18 日工程博客；预计年底节省算力成本 4500 万美元以上。
+- [OpenAI 战略未来负责人 Dean Ball：拒绝“人类必然让位给 AI”的沉默共识](blog/openai-silent-consensus-dean-ball-中文总结.md) —— 11 月 18 日长文，改编自哈佛 Vik-Bailey 讲座；人类主导地位的根基是历史而非智力。
 
 ### 2026-11-19
 
@@ -194,6 +203,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-20
+
+- ⭐ [Anthropic 首日挂牌：开盘冲 111.5 美元、收盘 97.17 美元，首日涨 17%](news/anthropic-ant-first-day-trading-中文总结.md) —— 公开募股约 813 亿美元加 260 亿美元私募配售，美股史上最大 IPO；昨日“定价 83 美元”条目的后续。
+- ⭐ [OpenAI 第二份研究加速报告：Agent 独立完成近半数 2–4 小时研究任务，但前沿是“参差不齐”的](news/openai-jagged-frontier-research-acceleration-中文总结.md) —— 2–4 小时任务零干预成功率 23% 升至 46%，监控训练 79%、写服务代码仅 25%。
+- [Google 把 Genie 4 放进 Gemini API：世界模型按秒计费，约 0.1 美元一秒](news/google-genie-4-gemini-api-中文总结.md) —— 720p、24fps 实时世界加原生音频，单次会话上限 120 秒；10 月 28 日模型发布条目的后续。
+- [Cloudflare 把文档抽取模型 Clairic 开源：27B 与 9B 双版本，Apache-2.0 协议上架 Hugging Face](news/cloudflare-clairic-open-weight-中文总结.md) —— 图片读取错误自测从 207 降至 0；Cloudflare 自称已成为一家 neo lab。
+- [Mistral 发布 Vibe Desktop：本地与云端 Agent 同进一个桌面应用，欧洲开发者三个月 Pro 免费](news/mistral-vibe-desktop-中文总结.md) —— macOS 与 Windows，Git worktree 并行任务；CEO 称正筹备欧洲 IPO，但不在今年。
+- [印度 Humyn Labs 拿下 4700 万美元 A 轮：给美国机器人公司拍“人类干活”的训练数据](news/humyn-labs-series-a-47m-中文总结.md) —— Accel 领投 2600 万美元股权，另有 2100 万美元风险债；2026 年 2 月成立，12 家付费客户。
+- [Google 订下 Blue Origin 的 New Glenn：2029 年把装 TPU 的卫星送上天，算力上轨道](news/google-suncatcher-blue-origin-中文总结.md) —— 首次专用重型发射，2029 年第一季度；11 月 2 日原型星入轨条目的后续。
 
 ### 2026-11-19
 
@@ -422,6 +441,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-20 | The Desk × **Anthropic** | [Anthropic ends its first trading day at $97.17, up 17% from its $83 IPO price, after opening at $111.50](https://www.thedeskresearch.com/publications/anthropic-ends-its-first-trading-day-at-97-6ca31e62) | News | 融资、IPO | [阅读总结](news/anthropic-ant-first-day-trading-中文总结.md) |
+| 2026-11-20 | OpenAI 官方 × **OpenAI** | [Research acceleration: The jagged frontier](https://openai.com/index/research-acceleration-jagged-frontier/) | News | 研究、Agent | [阅读总结](news/openai-jagged-frontier-research-acceleration-中文总结.md) |
+| 2026-11-20 | Google 官方博客 × **Google** | [Genie 4 now available through the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/) | News | 模型发布、世界模型 | [阅读总结](news/google-genie-4-gemini-api-中文总结.md) |
+| 2026-11-20 | Cloudflare 官方博客 × **Cloudflare** | [An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team](https://blog.cloudflare.com/open-clairic/) | News | 开源模型、文档抽取 | [阅读总结](news/cloudflare-clairic-open-weight-中文总结.md) |
+| 2026-11-20 | AlphaSignal × **Mistral AI** | [Mistral Ships Vibe Desktop to Challenge Anthropic and OpenAI on macOS](https://alphasignal.ai/news/mistral-ships-vibe-desktop-to-challenge-anthropic-and-openai-on-macos) | News | 产品发布、编程 Agent | [阅读总结](news/mistral-vibe-desktop-中文总结.md) |
+| 2026-11-20 | TechCrunch × **Humyn Labs** | [India's Humyn Labs raises $47M to feed US robotics companies the data they need](https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/) | News | 创业公司、融资、物理 AI | [阅读总结](news/humyn-labs-series-a-47m-中文总结.md) |
+| 2026-11-20 | Reuters × **Google** | [Google picks Bezos' Blue Origin to launch AI computing satellites in 2029](https://www.reuters.com/business/media-telecom/google-picks-bezos-blue-origin-launch-ai-computing-satellites-2029-2026-11-19/) | News | 算力基础设施、航天 | [阅读总结](news/google-suncatcher-blue-origin-中文总结.md) |
+| 2026-11-20 | Engineering at Meta × **Meta** | [How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models](https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/) | Blog | Agent 工程、推荐系统 | [阅读总结](blog/meta-ai-agents-ads-ranking-中文总结.md) |
+| 2026-11-20 | OpenAI 官方 × **OpenAI** | [The Silent Consensus](https://openai.com/index/the-silent-consensus/) | Blog | AI 治理、机构未来 | [阅读总结](blog/openai-silent-consensus-dean-ball-中文总结.md) |
+| 2026-11-20 | Latent Space × **Tanay Jaipuria** | [Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC](https://www.youtube.com/watch?v=wX8nDtGIfYA) | Podcast | IPO、S-1、推理经济 | [阅读总结](podcast/latent-space-anthropic-ipo-tanay-jaipuria-podcast-中文总结.md) |
 | 2026-11-19 | The Desk × **Anthropic** | [Anthropic prices its IPO at $83 a share, above its range, in an enlarged 980 million share offering](https://www.thedeskresearch.com/publications/anthropic-prices-its-ipo-at-83-a-share-adef317e) | News | 融资、IPO | [阅读总结](news/anthropic-ipo-83-pricing-中文总结.md) |
 | 2026-11-19 | AI Affairs × **Genesis AI** | [Genesis AI raises $500 million at $3.5 billion valuation to scale Eno](https://www.aiaffairs.com/markets/genesis-ai-raises-500-million-series-a-3-5-billion-valuation/) | News | 创业公司、融资、机器人 | [阅读总结](news/genesis-ai-series-a-500m-中文总结.md) |
 | 2026-11-19 | Jon Peddie Research × **英伟达** | [Nvidia third-quarter revenue doubles to $115.8 billion](https://www.jonpeddie.com/news/nvidia-third-quarter-revenue-doubles-to-115-8-billion/) | News | 财报、芯片 | [阅读总结](news/nvidia-q3-fy27-earnings-中文总结.md) |
@@ -631,9 +660,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 20 篇播客与访谈总结
+├── podcast/                  # 21 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 147 篇研究、产品、融资及行业新闻总结
+└── news/                     # 154 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
