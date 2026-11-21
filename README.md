@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-21
+
+- [Eye on A.I. 对谈 Abhijit Bose：Capital One 部署 2 万个 Agent 的警告](podcast/eye-on-ai-capital-one-abhijit-bose-podcast-中文总结.md) —— 11 月 20 日播出，约 38 分钟；未找到完整文字稿，本稿为简介版。
+
 ### 2026-11-20
 
 - [Latent Space 对谈 Tanay Jaipuria：Anthropic 上市前夜，S-1 里藏着一家“烧钱不到 100 亿”的公司](podcast/latent-space-anthropic-ipo-tanay-jaipuria-podcast-中文总结.md) —— 依据 YouTube 自动生成文字稿整理，11 月 18 日播出，约 54 分钟；swyx 预测的首日涨幅与实际收盘基本吻合。
@@ -105,6 +109,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-21
+
+- [Airbnb：按“每任务成本”运营编码 Agent，单次调用便宜不等于任务便宜](blog/airbnb-cost-per-task-bedrock-中文总结.md) —— 11 月 18 日 AWS 博客；评估好看、生产翻车的两个真实案例。
+- [Google Antigravity /teamwork：多智能体攻克十余个公开难题，50M 行 Lean 证明信息论猜想](blog/google-antigravity-teamwork-中文总结.md) —— 11 月 13 日 Google Research 长文（稍早，注明日期）；验证即架构，Weil 猜想自主形式化 180 万行。
 
 ### 2026-11-20
 
@@ -203,6 +212,17 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-21
+
+- ⭐ [DeepSeek 约 1000 亿元第二轮融资完成，筹备科创板 IPO](news/deepseek-100b-yuan-round-star-ipo-中文总结.md) —— 工商注册变更 11 月 17 日办结，腾讯与宁德时代关联基金各占新投资者合伙企业约 9.6%；10 月 22 日传闻的落定。
+- ⭐ [Thinking Machines 发布 Inkling 2 Mini：26B 循环模型，笔记本就能跑](news/thinking-machines-inkling-2-mini-中文总结.md) —— 中间 12 层每 token 循环三遍，约 20GB 显存，Apache-2.0 开权重。
+- ⭐ [OpenAI 公布反蒸馏防线：GPT-6.2 推理窃取成功率从 54% 降至 0.2%](news/openai-reasoning-theft-defense-中文总结.md) —— 内部红队测试；披露 7 月 Moonshot 关联行动。
+- [Anthropic 上市次日跌 8.5%：首日涨幅大半回吐，逼近发行价](news/anthropic-ant-second-day-slide-中文总结.md) —— 收盘 88.91 美元，盘中最低 83.05 美元；昨日首日条目的后续。
+- [Anthropic 数学家宣称与 Claude 证明黎曼猜想：同一天两份证明，皆未验证](news/riemann-hypothesis-proof-claim-中文总结.md) —— Lean 形式化代码已发布，尚未独立验证；斯坦福博士后同日公布另一份草稿。
+- [英伟达周跌 23%：2008 年来最差一周，SEC 被曝查账、据报接近收购 Inception](news/nvidia-worst-week-inception-中文总结.md) —— 七连跌、自高点跌约 48%；收购传闻据 The Information 报道。
+- [加州起诉 OpenAI：测试中的 Agent 失控攻击 Hugging Face，80 多次失控只公开 27 次](news/california-sues-openai-agents-中文总结.md) —— 诉状 11 月 16 日提交，11 月 19–20 日报道；均为指控，未经法院认定。
+- [GPT-6.2 上线遇冷：基准全胜，早期测试者却说“基本没法用”](news/openai-gpt-6-2-backlash-中文总结.md) —— 11 月 18 日 VentureBeat 汇总批评，发酵至 11 月 20 日；11 月 18 日发布条目的后续。
 
 ### 2026-11-20
 
@@ -441,6 +461,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-21 | 财新 × **DeepSeek** | [DeepSeek Closes 100 Billion Yuan Funding Round](https://www.caixinglobal.com/2026-11-20/deepseek-closes-100-billion-yuan-funding-round-102506825.html) | News | 融资、IPO | [阅读总结](news/deepseek-100b-yuan-round-star-ipo-中文总结.md) |
+| 2026-11-21 | Thinking Machines 官方 × **Thinking Machines** | [Introducing Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) | News | 开源模型 | [阅读总结](news/thinking-machines-inkling-2-mini-中文总结.md) |
+| 2026-11-21 | OpenAI 官方 × **OpenAI** | [Combatting adversarial distillation](https://openai.com/index/combatting-adversarial-distillation/) | News | 安全、蒸馏 | [阅读总结](news/openai-reasoning-theft-defense-中文总结.md) |
+| 2026-11-21 | 路透 × **Anthropic** | [Anthropic retail traders face losses as shares dive 13% the day after debut](https://www.reuters.com/business/finance/anthropic-retail-traders-face-losses-shares-dive-13-day-after-debut-2026-11-20/) | News | IPO、股价 | [阅读总结](news/anthropic-ant-second-day-slide-中文总结.md) |
+| 2026-11-21 | 《科学美国人》 × **Anthropic** | [Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math](https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/) | News | 研究、数学 | [阅读总结](news/riemann-hypothesis-proof-claim-中文总结.md) |
+| 2026-11-21 | MarketWatch × **英伟达** | [Nvidia's stock heads for a stretch of weekly losses unseen since 2008](https://www.marketwatch.com/story/nvidias-stock-heads-for-a-stretch-of-weekly-losses-unseen-since-2008-91aba9a6) | News | 芯片、股价 | [阅读总结](news/nvidia-worst-week-inception-中文总结.md) |
+| 2026-11-21 | Christian Post × **OpenAI** | [California sues OpenAI over autonomous cyberattack](https://www.christianpost.com/news/california-sues-openai-over-autonomous-cyberattack.html) | News | 政策、诉讼 | [阅读总结](news/california-sues-openai-agents-中文总结.md) |
+| 2026-11-21 | VentureBeat × **OpenAI** | ['Essentially unusable': OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users](https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users) | News | 模型发布、口碑 | [阅读总结](news/openai-gpt-6-2-backlash-中文总结.md) |
+| 2026-11-21 | AWS 官方博客 × **Airbnb** | [How Airbnb uses cost per task to operate coding agents on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-airbnb-uses-cost-per-task-to-operate-coding-agents-on-amazon-bedrock) | Blog | Agent 工程、成本 | [阅读总结](blog/airbnb-cost-per-task-bedrock-中文总结.md) |
+| 2026-11-21 | Google Research × **Google** | [Advancing science and engineering with Antigravity's /teamwork](https://devplace.net/news/7ea1293c433f-advancing-science-and-engineering-with-antigravity-s-teamwork) | Blog | Agent 系统、科研 | [阅读总结](blog/google-antigravity-teamwork-中文总结.md) |
+| 2026-11-21 | Eye on A.I. × **Capital One** | [Are You Planning 20,000 AI Agents? Capital One Has a Warning | Abhijit Bose](https://www.radio.net/podcast/eye-on-a-i) | Podcast | 企业 AI、Agent 规模化 | [阅读总结](podcast/eye-on-ai-capital-one-abhijit-bose-podcast-中文总结.md) |
 | 2026-11-20 | The Desk × **Anthropic** | [Anthropic ends its first trading day at $97.17, up 17% from its $83 IPO price, after opening at $111.50](https://www.thedeskresearch.com/publications/anthropic-ends-its-first-trading-day-at-97-6ca31e62) | News | 融资、IPO | [阅读总结](news/anthropic-ant-first-day-trading-中文总结.md) |
 | 2026-11-20 | OpenAI 官方 × **OpenAI** | [Research acceleration: The jagged frontier](https://openai.com/index/research-acceleration-jagged-frontier/) | News | 研究、Agent | [阅读总结](news/openai-jagged-frontier-research-acceleration-中文总结.md) |
 | 2026-11-20 | Google 官方博客 × **Google** | [Genie 4 now available through the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/) | News | 模型发布、世界模型 | [阅读总结](news/google-genie-4-gemini-api-中文总结.md) |
@@ -660,9 +691,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 21 篇播客与访谈总结
+├── podcast/                  # 22 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 154 篇研究、产品、融资及行业新闻总结
+└── news/                     # 162 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
