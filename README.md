@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-23
+
+- [Latent Space 对谈 Linear COO Cristina Cordova：Agent 生成的 issue 从 3% 涨到 50% 以上，一家不招 SDR 的公司怎么冲到 1 亿美元 ARR](podcast/latent-space-linear-cordova-podcast-中文总结.md) —— 11 月 19 日播出，约 70 分钟；依据节目页完整文字稿整理。
+
 ### 2026-11-21
 
 - [Eye on A.I. 对谈 Abhijit Bose：Capital One 部署 2 万个 Agent 的警告](podcast/eye-on-ai-capital-one-abhijit-bose-podcast-中文总结.md) —— 11 月 20 日播出，约 38 分钟；未找到完整文字稿，本稿为简介版。
@@ -109,6 +113,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-23
+
+- [Anthropic：搭建常驻 Agent，五个原语就够了——事件、定时器、记忆、权限与发件箱](blog/anthropic-always-on-agents-中文总结.md) —— 11 月 13 日官方博客（稍早，注明日期）；Opus 5.5 长时程任务成本比 Opus 5 低 78%。
+- [Lovable 创始人复盘：从 GPT Engineer 到 7000 万个项目，为什么 Agent 自由度要与模型能力匹配](blog/lovable-how-we-built-中文总结.md) —— 11 月 4 日创始人长文（稍早，注明日期）；删掉几乎全部 Agent 代码、知识文件优于微调。
 
 ### 2026-11-21
 
@@ -212,6 +221,17 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-23
+
+- ⭐ [提示词泄露连环案：Dragos 金丝雀钓出三家推理服务商，Together AI 承认编码 Agent 提交了密钥](news/together-dragos-prompt-theft-中文总结.md) —— Dragos 约 200 万条金丝雀提示词钓出泄露；Together AI 11 月 21 日披露、OpenRouter 11 月 22 日下架三家供应商。
+- ⭐ [OpenAI 宕机 3.5 小时：一次常规数据库维护让 75% 的请求失败](news/openai-outage-211min-中文总结.md) —— 11 月 21 日 13:48–17:21（太平洋时间），持续 211 分钟；Postgres 维护导致认证网关双副本同时故障。
+- ⭐ [黎曼猜想证明后续：Lean 与 Mathlib 社区宣布独立验证通过，“完全确信证明正确”](news/riemann-proof-verified-中文总结.md) —— 11 月 21 日联合声明，175,187 个模块零错误编译；11 月 20 日宣称条目的后续。
+- [腾讯 Hy4 权重终于放出：770B 模型上架 Hugging Face，许可却是腾讯自有条款](news/tencent-hy4-weights-中文总结.md) —— 11 月 20 日权重上架，约 774B 参数、文件 1.55TB；11 月 4 日正式发布条目的后续。
+- [前 Qwen 负责人林俊旸的 Pragmatik Labs：据报新一轮融资估值 50 亿美元，三个月涨 2.5 倍](news/pragmatik-labs-5b-valuation-中文总结.md) —— 据报道，11 月 20 日；8 月首轮估值 20 亿美元。
+- [Cognition 据报洽谈以 750 亿美元估值再融 20 亿美元，两个月估值涨近六成](news/cognition-75b-funding-talks-中文总结.md) —— 据报道，11 月 20 日；9 月 E 轮估值 480 亿美元。
+- [美国众议院报告点名中国开源权重模型：Cursor 称将考虑逐步弃用，Kimi K2.5 首当其冲](news/house-report-chinese-open-weight-cursor-中文总结.md) —— 11 月 20 日《Beijing's AI Playbook》，12 项政策建议；中国模型占 Hugging Face 下载量 41%。
+- [英伟达据报洽购扩散式大模型初创 Inception，价格 5 亿美元以上](news/nvidia-inception-acquisition-talks-中文总结.md) —— 据报道，11 月 19 日首报；Mercury API 将于 12 月 28 日后关闭。
 
 ### 2026-11-21
 
@@ -461,6 +481,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-23 | Together AI 官方 × **Together AI** | [Security event: Prompt leakage for requests in June and July of 2026](https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026) | News | 安全、推理服务 | [阅读总结](news/together-dragos-prompt-theft-中文总结.md) |
+| 2026-11-23 | OpenAI 状态页 × **OpenAI** | [Elevated Errors on API and ChatGPT](https://status.openai.com/incidents/01JMYB602A6H2E04Y1497J434X/write-up) | News | 基础设施、宕机 | [阅读总结](news/openai-outage-211min-中文总结.md) |
+| 2026-11-23 | 《科学美国人》 × **Anthropic** | [The AI Riemann hypothesis proof is true, independent mathematicians confirm](https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/) | News | 研究、数学 | [阅读总结](news/riemann-proof-verified-中文总结.md) |
+| 2026-11-23 | TechNode × **腾讯混元** | [Tencent releases Hy4 model weights with million-token context](https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/) | News | 开源模型 | [阅读总结](news/tencent-hy4-weights-中文总结.md) |
+| 2026-11-23 | TechNode × **Pragmatik Labs** | [Ex-Qwen chief's Pragmatik Labs raises funding at $5 billion valuation](https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/) | News | 融资、Neo Lab | [阅读总结](news/pragmatik-labs-5b-valuation-中文总结.md) |
+| 2026-11-23 | Channel News Asia × **Cognition** | [Cognition in talks for new funding at $75 billion valuation, Bloomberg News reports](https://www.channelnewsasia.com/business/cognition-in-talks-new-funding-75-billion-valuation-bloomberg-news-reports-6570606) | News | 融资、编程 Agent | [阅读总结](news/cognition-75b-funding-talks-中文总结.md) |
+| 2026-11-23 | CASRAI × **美国众议院** | [House Flags Chinese AI Models: Cursor Weighs Shift](https://casrai.org/news/house-committees-cursor-chinese-open-weight-ai-models-report-2026) | News | 政策、地缘 | [阅读总结](news/house-report-chinese-open-weight-cursor-中文总结.md) |
+| 2026-11-23 | The Decoder × **英伟达** | [Nvidia bets at least $500 million on Inception's diffusion models to strengthen its open-source Nemotron lineup](https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup/) | News | 收购、开源模型 | [阅读总结](news/nvidia-inception-acquisition-talks-中文总结.md) |
+| 2026-11-23 | Anthropic 官方博客 × **Anthropic** | [Building always-on agents](https://claude.com/resources/articles/building-always-on-agents) | Blog | Agent 架构 | [阅读总结](blog/anthropic-always-on-agents-中文总结.md) |
+| 2026-11-23 | Lovable 官方博客 × **Lovable** | [How we built Lovable, and why we keep rebuilding it](https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it) | Blog | 产品工程、Agent 架构 | [阅读总结](blog/lovable-how-we-built-中文总结.md) |
+| 2026-11-23 | Latent Space × **Linear** | [Scaling Linear's GTM to $100M ARR — Cristina Cordova, COO](https://latent.space/p/linear-scaling/) | Podcast | SaaS、Agent 工作流 | [阅读总结](podcast/latent-space-linear-cordova-podcast-中文总结.md) |
 | 2026-11-21 | 财新 × **DeepSeek** | [DeepSeek Closes 100 Billion Yuan Funding Round](https://www.caixinglobal.com/2026-11-20/deepseek-closes-100-billion-yuan-funding-round-102506825.html) | News | 融资、IPO | [阅读总结](news/deepseek-100b-yuan-round-star-ipo-中文总结.md) |
 | 2026-11-21 | Thinking Machines 官方 × **Thinking Machines** | [Introducing Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) | News | 开源模型 | [阅读总结](news/thinking-machines-inkling-2-mini-中文总结.md) |
 | 2026-11-21 | OpenAI 官方 × **OpenAI** | [Combatting adversarial distillation](https://openai.com/index/combatting-adversarial-distillation/) | News | 安全、蒸馏 | [阅读总结](news/openai-reasoning-theft-defense-中文总结.md) |
@@ -691,9 +722,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 22 篇播客与访谈总结
+├── podcast/                  # 23 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 162 篇研究、产品、融资及行业新闻总结
+└── news/                     # 170 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
