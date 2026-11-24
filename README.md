@@ -18,6 +18,10 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-24
+
+- [No Priors 对谈 Arda CEO Bob McGrew：没有物理世界的变化，就没有超级智能](podcast/no-priors-bob-mcgrew-arda-podcast-中文总结.md) —— 11 月 19 日播出，59 分钟；依据完整文字稿整理。
+
 ### 2026-11-23
 
 - [Latent Space 对谈 Linear COO Cristina Cordova：Agent 生成的 issue 从 3% 涨到 50% 以上，一家不招 SDR 的公司怎么冲到 1 亿美元 ARR](podcast/latent-space-linear-cordova-podcast-中文总结.md) —— 11 月 19 日播出，约 70 分钟；依据节目页完整文字稿整理。
@@ -113,6 +117,11 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-24
+
+- [Hugging Face：给模型穿上“Harness 适配器”，Agent 在自己的 harness 里用 RL 微调](blog/huggingface-harness-adapters-中文总结.md) —— 11 月 20 日长文（稍早，注明日期）；Qwen3.8-27B 配 pi，Terminal-Bench 2.1 从约 39% 升至约 55%，token 减半。
+- [DeepMind：Gemini 4 智能体团队发现经 Lean 形式化验证的更快量子算法](blog/deepmind-quantum-agents-lean-中文总结.md) —— 11 月 23 日官方博客；聚变模拟便宜 11.8 倍，arcsin 提速 290 倍，Lean 内核机器验证。
 
 ### 2026-11-23
 
@@ -221,6 +230,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-24
+
+- ⭐ [Anthropic 推出 Claude Ship：Agent 审 PR、修 CI，还能按团队策略批合并](news/anthropic-claude-ship-中文总结.md) —— 11 月 23 日推出，三个 Agent 接力审 PR、修 CI、批合并；Code Review 已 GA，PR Steward 与 Claude Approvals 为 beta。
+- ⭐ [弗吉尼亚与俄勒冈起诉 SpaceX：Grok 被指生成儿童性虐待图像，首批州级诉讼](news/spacex-grok-lawsuit-中文总结.md) —— 11 月 23 日，两州总检察长分别起诉，指控 Grok“spicy mode”在防护不足的情况下生成儿童性虐待材料与非自愿性图像。
+- ⭐ [OpenAI 首席科学家公开内部困惑度曲线，提议全行业设“能力上限”](news/openai-pachocki-perplexity-cap-中文总结.md) —— 11 月 22 日，Pachocki 公开 GPT-3.5 约 0.99、GPT-4 约 0.91 的内部曲线，提议以困惑度为共享度量、设定共同开发上限。
+- [智谱 GLM-5.4：首个 Loop Transformer 旗舰，750B 参数对标 2–3T 模型](news/zai-glm-5-4-loop-transformer-中文总结.md) —— 11 月 23 日发布，28 层循环两遍，1M 上下文，新增视觉能力；“媲美 2–3T 模型”为厂商自述、无基准佐证。
+- [OpenAI 与思科开源 Shirudo：让 Agent 给运行中的 Linux 系统打“补丁盾”](news/openai-cisco-shirudo-中文总结.md) —— 11 月 23 日联合开源，基于 eBPF 的安全运行时，智能体编写带签名的防护程序，不重启服务拦截攻击。
+- [欧洲国防 AI 实验室 Agon 获 7000 万美元 A 轮，估值 4.5 亿美元](news/agon-series-a-defence-ai-中文总结.md) —— 11 月 23 日宣布，Northzone 领投，英国主权 AI 基金与 NSSIF 参投，累计融资 1 亿美元。
+- [印度 Sarvam 开源 Sarvam-105B-1711：105B 模型可单卡运行](news/sarvam-105b-1711-中文总结.md) —— 11 月 22 日发布，105B MoE、Apache 2.0 开源，65GB NVFP4 版可单块 96GB 工作站显卡运行。
 
 ### 2026-11-23
 
@@ -481,6 +500,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-24 | TechCrunch × **Anthropic** | [Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/) | News | Agent、代码审查 | [阅读总结](news/anthropic-claude-ship-中文总结.md) |
+| 2026-11-24 | Reuters × **SpaceX** | [Virginia, Oregon sue Musk's SpaceX over Grok AI's creation of child sexual abuse images and videos](https://www.reuters.com/legal/government/virginia-oregon-sue-musks-spacex-over-grok-ais-creation-child-sexual-abuse-2026-11-23/) | News | 安全、诉讼 | [阅读总结](news/spacex-grok-lawsuit-中文总结.md) |
+| 2026-11-24 | OpenAI 官方博客 × **OpenAI** | [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/) | News | 研究、治理 | [阅读总结](news/openai-pachocki-perplexity-cap-中文总结.md) |
+| 2026-11-24 | Z.ai 官方博客 × **智谱 Z.ai** | [Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4) | News | 大模型、架构 | [阅读总结](news/zai-glm-5-4-loop-transformer-中文总结.md) |
+| 2026-11-24 | PR Newswire × **OpenAI 与思科** | [Cisco and OpenAI Launch Shirudo, a New Project to Safeguard Agentic AI](https://www.prnewswire.com/news-releases/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai-302948685.html) | News | 安全、开源 | [阅读总结](news/openai-cisco-shirudo-中文总结.md) |
+| 2026-11-24 | Sesamers × **Agon** | [Agon raises $70M Series A for Europe's defence AI lab](https://www.sesamers.com/funding/agon-raises-70m-series-a-europe-defence-ai-lab/) | News | 融资、国防 AI | [阅读总结](news/agon-series-a-defence-ai-中文总结.md) |
+| 2026-11-24 | Sarvam 官方博客 × **Sarvam AI** | [Sarvam-105B-1711: a new Sarvam 105B checkpoint](https://www.sarvam.ai/blogs/sarvam-105b-1711) | News | 开源模型 | [阅读总结](news/sarvam-105b-1711-中文总结.md) |
+| 2026-11-24 | Hugging Face 官方博客 × **Hugging Face** | [Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost](https://huggingface.co/blog/harness-adapters-at-scale) | Blog | Agent 训练、RL | [阅读总结](blog/huggingface-harness-adapters-中文总结.md) |
+| 2026-11-24 | Google DeepMind 官方博客 × **Google DeepMind** | [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/) | Blog | 研究、量子计算 | [阅读总结](blog/deepmind-quantum-agents-lean-中文总结.md) |
+| 2026-11-24 | No Priors × **Arda** | [Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew](https://podcasts.whipscribe.com/no-priors-artificial-intelligence-technology-startups/superintelligence-needs-the-physical-world-with-ceo-and-co-founder-of-arda-bob) | Podcast | 制造、超级智能 | [阅读总结](podcast/no-priors-bob-mcgrew-arda-podcast-中文总结.md) |
 | 2026-11-23 | Together AI 官方 × **Together AI** | [Security event: Prompt leakage for requests in June and July of 2026](https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026) | News | 安全、推理服务 | [阅读总结](news/together-dragos-prompt-theft-中文总结.md) |
 | 2026-11-23 | OpenAI 状态页 × **OpenAI** | [Elevated Errors on API and ChatGPT](https://status.openai.com/incidents/01JMYB602A6H2E04Y1497J434X/write-up) | News | 基础设施、宕机 | [阅读总结](news/openai-outage-211min-中文总结.md) |
 | 2026-11-23 | 《科学美国人》 × **Anthropic** | [The AI Riemann hypothesis proof is true, independent mathematicians confirm](https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/) | News | 研究、数学 | [阅读总结](news/riemann-proof-verified-中文总结.md) |
@@ -722,9 +751,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 23 篇播客与访谈总结
+├── podcast/                  # 24 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 170 篇研究、产品、融资及行业新闻总结
+└── news/                     # 177 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
