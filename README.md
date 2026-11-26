@@ -18,6 +18,14 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-26
+
+- [Eye on A.I. 对谈 Workera Kian Katanforoosh：如何衡量 AI 就绪度](podcast/eye-on-ai-ai-readiness-katanforoosh-podcast-中文总结.md) —— 11 月 24 日播出，约 50 分钟；依据第三方完整文字稿整理。
+
+### 2026-11-25
+
+- [Dwarkesh Podcast：回应关于递归自我改进的质疑](podcast/dwarkesh-rsi-objections-podcast-中文总结.md) —— 11 月 24 日播出，约 65 分钟；依据完整文字稿整理。
+
 ### 2026-11-24
 
 - [No Priors 对谈 Arda CEO Bob McGrew：没有物理世界的变化，就没有超级智能](podcast/no-priors-bob-mcgrew-arda-podcast-中文总结.md) —— 11 月 19 日播出，59 分钟；依据完整文字稿整理。
@@ -117,6 +125,16 @@
 
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
+
+### 2026-11-26
+
+- ⭐ [解读近期预训练损失的加速：OpenAI 的损失曲线为何突然变陡](blog/metr-pretraining-loss-acceleration-中文总结.md) —— 11 月 24 日 METR 长文；损失下降速度约为 2022–2025 年的 7 倍，三种解读未有共识。
+- [如何构建并维护一个智能体评测](blog/huggingface-agentic-evals-中文总结.md) —— 11 月 23 日 Hugging Face 指南（稍早，注明日期）；只换 harness，Terminal-Bench 准确率可差 29.9 个百分点。
+
+### 2026-11-25
+
+- [Simon Willison：过去十二个月的三个 LLM 拐点](blog/willison-llm-inflection-points-中文总结.md) —— 11 月 24 日长文；编码工具可信、Fable 级模型、3D 建模与游戏开发。
+- [回到神经元基础：Anthropic Fellows 为可解释性正名](blog/anthropic-neuron-basis-theory-中文总结.md) —— 11 月 24 日两篇连载；3 型多义神经元仅占约 1%，神经元以近似固定基底写入。
 
 ### 2026-11-24
 
@@ -230,6 +248,27 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-26
+
+- ⭐ [OpenAI 把 GPT-6.2 Sol 推向 ChatGPT 聊天标签页，付费用户先用上](news/openai-gpt-6-2-sol-chat-tab-中文总结.md) —— 11 月 23 日推送，11 月 17 日 GPT-6.2 上线后的重大后续；图片理解自测从 47.4% 升至 71.7%。
+- ⭐ [Anthropic 升级 MCP：服务器可直接下发 Skills，后台任务与中途确认正式可用](news/anthropic-mcp-skills-tasks-中文总结.md) —— 11 月 24 日发布，MCP 两周年；月下载量超 7 亿次。
+- [Sand AI 发布视频模型 MAGI-2：30 秒 1080p 音画同步生成，独家上线 Higgsfield](news/sand-ai-magi-2-中文总结.md) —— 11 月 24 日发布，4–30 秒音画同步，API 0.08 美元/秒；开源承诺尚未兑现。
+- [Zipher 种子轮 + A 轮共融资 5300 万美元，让 AI 智能体接管企业数据工作负载](news/zipher-53m-seed-series-a-中文总结.md) —— 11 月 24 日宣布，TLV Partners 等投资；客户成本效率提升 40%–60%。
+- [AidenAI 获 3200 万美元 A 轮，把企业 AI 智能体推向生产落地](news/aidenai-32m-series-a-中文总结.md) —— 11 月 24 日宣布，A91 Partners 领投；已服务 30 多家大型企业客户。
+- [Leash Biosciences 融资 1100 万美元，给科学 AI 智能体建“训练场”](news/leash-biosciences-11m-scientific-ai-中文总结.md) —— 11 月 24 日宣布，Innovation Endeavors 与 Insight Partners 共同领投；Minos 六周内完成约 10 万组虚拟实验序列。
+- [具身 AI 初创 Lute 融资 2000 万美元，用“触觉”基础模型让机器人可靠落地](news/lute-20m-tactile-foundation-model-中文总结.md) —— 11 月 25 日宣布，OTB Ventures 与 FORWARD.one 共同领投；Lute-0 与 π0.5 相当，数据量仅约 1/20。
+
+### 2026-11-25
+
+- ⭐ [OpenAI：GPT-6 模型能设计蛋白质，湿实验 322 个设计中 35 个结合靶点](news/openai-gpt-6-protein-design-中文总结.md) —— 11 月 24 日发布，通用模型首次拿出湿实验验证的蛋白质设计证据；322 个 minibinder 中 35 个结合靶点，预印本未同行评审。
+- ⭐ [亚马逊收购 Decart 芯片优化技术：据报道约 75 亿美元，瞄准英伟达](news/amazon-decart-acquisition-中文总结.md) —— 11 月 23 日宣布，收购 Decart 优化技术栈并招入创始团队；约 75 亿美元价格据报道、未经官方证实。
+- ⭐ [Sierra 完成 17.5 亿美元 F 轮融资，估值半年翻倍至 300 亿美元](news/sierra-series-f-30b-中文总结.md) —— 11 月 23 日宣布，Greenoaks 与 Lightspeed 领投；ARR 超 4 亿美元、约五个月翻倍。
+- [百度 ERNIE 5.5 Flash Preview 权重开源：280B MoE、Apache 2.0](news/baidu-ernie-5-5-flash-weights-中文总结.md) —— 11 月 24 日发布，280B MoE 权重 Apache 2.0 开源，1M 上下文；仍为中间检查点，基准为厂商自报。
+- [Cognition 发布 SWE-2.1：Terminal-Bench 从 24.2 升至 50.0，网络安全分 80%](news/cognition-swe-2-1-中文总结.md) —— 11 月 24 日发布，另有 Cerebras 合作的 Ultrafast 版与 Cyber 版；分数为公司自报，Opus 5.5 仍领先。
+- [Google DeepMind 发布 Humanity's First Exam：544 道“简单题”测模型可靠性](news/deepmind-humanitys-first-exam-中文总结.md) —— 11 月 24 日上线，544 道基础题测模型“每次都答对”的可靠性；Kaggle 出题竞赛至 12 月 15 日。
+- [三位 xAI 联合创始人创办新实验室 Epochal，首发“时间门户”教 AI 做预测](news/epochal-time-portal-中文总结.md) —— 11 月 24 日亮相，用定点历史网络消除事后偏见练预测；1 亿美元投资据报道。
+- [前 DeepMind 研究员创办 Embo，获 1.1 亿美元种子轮打造人形机器人“大脑”](news/embo-110m-seed-humanoid-brain-中文总结.md) —— 11 月 23 日宣布，a16z 领投，Dreamer 作者 Hafner 打造人形机器人“大脑”；尚无公开模型。
 
 ### 2026-11-24
 
@@ -500,6 +539,27 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-26 | MacRumors × **OpenAI** | [OpenAI Brings GPT-6.2 Sol to ChatGPT's Chat Tab](https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt/?ref=internet.com.hk) | News | 大模型、产品发布 | [阅读总结](news/openai-gpt-6-2-sol-chat-tab-中文总结.md) |
+| 2026-11-26 | Unite.AI × **Anthropic** | [Anthropic Brings Server-Supplied Skills and Background Tasks to Claude](https://www.unite.ai/anthropic-brings-server-supplied-skills-and-background-tasks-to-claude/) | News | 开发者工具、Agent 协议 | [阅读总结](news/anthropic-mcp-skills-tasks-中文总结.md) |
+| 2026-11-26 | Higgsfield × **Sand AI** | [Meet MAGI-2: Sand AI's New Video Model With Built-In Sound, Exclusively on Higgsfield](https://www.higgsfield.company/blog/higgsfield-magi-2) | News | 视频生成模型 | [阅读总结](news/sand-ai-magi-2-中文总结.md) |
+| 2026-11-26 | Business Wire × **Zipher** | [Zipher Raises $53M to Rebuild Data Infrastructure for Agents, by Agents](https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-$53M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents) | News | 数据基础设施、融资 | [阅读总结](news/zipher-53m-seed-series-a-中文总结.md) |
+| 2026-11-26 | PR Newswire × **AidenAI** | [AidenAi Raises $32M Series A from A91 Partners to Build and Deploy AI at Enterprise Scale](https://www.prnewswire.com/news-releases/aidenai-raises-32m-series-a-from-a91-partners-to-build-and-deploy-ai-at-enterprise-scale-302949458.html) | News | 企业 Agent、融资 | [阅读总结](news/aidenai-32m-series-a-中文总结.md) |
+| 2026-11-26 | The AI Insider × **Leash Biosciences** | [Leash Biosciences Raises $11M in Funding to Expand Scientific AI Training Environments](https://theaiinsider.tech/2026/11/25/leash-biosciences-raises-11m-in-funding-to-expand-scientific-ai-training-environments/) | News | 科学 AI、融资 | [阅读总结](news/leash-biosciences-11m-scientific-ai-中文总结.md) |
+| 2026-11-26 | Unite.AI × **Lute** | [Lute Raises $20M Across Pre-Seed and Seed to Scale Physical AI](https://www.unite.ai/lute-raises-20m-across-pre-seed-and-seed-to-scale-physical-ai/) | News | 具身智能、机器人、融资 | [阅读总结](news/lute-20m-tactile-foundation-model-中文总结.md) |
+| 2026-11-26 | METR 官方博客 × **METR** | [Interpreting a recent acceleration in pretraining loss](https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/) | Blog | 模型能力观察、缩放定律 | [阅读总结](blog/metr-pretraining-loss-acceleration-中文总结.md) |
+| 2026-11-26 | Hugging Face 官方博客 × **Hugging Face** | [How to build and maintain an agentic evaluation](https://huggingface.co/blog/agentic-evals) | Blog | 评测方法论 | [阅读总结](blog/huggingface-agentic-evals-中文总结.md) |
+| 2026-11-26 | Eye on A.I. × **Kian Katanforoosh** | [AI Is Not the Same for Everyone: How to Measure AI Readiness \| Kian Katanforoosh, Workera](https://www.podcasts-online.org/eye-on-ai-1438378439) | Podcast | AI 就绪度、技能测评 | [阅读总结](podcast/eye-on-ai-ai-readiness-katanforoosh-podcast-中文总结.md) |
+| 2026-11-25 | Nature × **OpenAI** | [Watch out, AlphaFold: Claude and ChatGPT's new biology skills wow scientists](https://www.nature.com/articles/d41586-026-03836-z) | News | AI for Science、蛋白质设计 | [阅读总结](news/openai-gpt-6-protein-design-中文总结.md) |
+| 2026-11-25 | TechCrunch × **亚马逊／Decart** | [Amazon's Decart acquisition is a bet on using software to narrow the gap with Nvidia in the AI chip race](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/) | News | AI 算力、并购 | [阅读总结](news/amazon-decart-acquisition-中文总结.md) |
+| 2026-11-25 | TechCrunch × **Sierra** | [Sierra doubles valuation to $30B within six months as demand for AI in CX takes off](https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/) | News | 企业 Agent、融资 | [阅读总结](news/sierra-series-f-30b-中文总结.md) |
+| 2026-11-25 | Times of AI × **百度** | [Baidu Opens ERNIE 5.5 Flash Preview Under Apache 2.0](https://timesof.ai/2026/11/baidu-ernie-5-5-flash-base-280b-moe) | News | 开源模型 | [阅读总结](news/baidu-ernie-5-5-flash-weights-中文总结.md) |
+| 2026-11-25 | Cognition 官方博客 × **Cognition** | [Introducing SWE-2.1](https://cognition.com/blog/swe-2-1) | News | 编码模型、Agent | [阅读总结](news/cognition-swe-2-1-中文总结.md) |
+| 2026-11-25 | Google DeepMind 官方博客 × **Google DeepMind** | [Humanity's First Exam: Testing LLM reliability](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/) | News | 评测、基准 | [阅读总结](news/deepmind-humanitys-first-exam-中文总结.md) |
+| 2026-11-25 | Unite.AI × **Epochal** | [Epochal Launches Time Portal to Test Forecasting AI on Web History](https://www.unite.ai/epochal-launches-time-portal-to-test-forecasting-ai-on-web-history/) | News | 新实验室、预测 | [阅读总结](news/epochal-time-portal-中文总结.md) |
+| 2026-11-25 | FinSMEs × **Embo** | [Embo Raises $110M in Seed Funding](https://www.finsmes.com/2026/11/embo-raises-110m-in-seed-funding.html) | News | 机器人、新实验室、融资 | [阅读总结](news/embo-110m-seed-humanoid-brain-中文总结.md) |
+| 2026-11-25 | Simon Willison 个人博客 × **Simon Willison** | [Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/) | Blog | 模型能力观察 | [阅读总结](blog/willison-llm-inflection-points-中文总结.md) |
+| 2026-11-25 | Anthropic Alignment Science 博客 × **Anthropic** | [Returning to the Neuron Basis for Interpretability, Part 1: Answering Three Objections](https://alignment.anthropic.com/2026/neuron-basis-theory/) | Blog | 可解释性研究 | [阅读总结](blog/anthropic-neuron-basis-theory-中文总结.md) |
+| 2026-11-25 | Dwarkesh Podcast × **Dwarkesh Patel** | [Responding to objections to recursive self-improvement](https://www.dwarkesh.com/p/rsiobjections) | Podcast | RSI、超级智能 | [阅读总结](podcast/dwarkesh-rsi-objections-podcast-中文总结.md) |
 | 2026-11-24 | TechCrunch × **Anthropic** | [Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/) | News | Agent、代码审查 | [阅读总结](news/anthropic-claude-ship-中文总结.md) |
 | 2026-11-24 | Reuters × **SpaceX** | [Virginia, Oregon sue Musk's SpaceX over Grok AI's creation of child sexual abuse images and videos](https://www.reuters.com/legal/government/virginia-oregon-sue-musks-spacex-over-grok-ais-creation-child-sexual-abuse-2026-11-23/) | News | 安全、诉讼 | [阅读总结](news/spacex-grok-lawsuit-中文总结.md) |
 | 2026-11-24 | OpenAI 官方博客 × **OpenAI** | [Perplexity and Intelligence](https://openai.com/index/perplexity-and-intelligence/) | News | 研究、治理 | [阅读总结](news/openai-pachocki-perplexity-cap-中文总结.md) |
@@ -751,9 +811,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 24 篇播客与访谈总结
+├── podcast/                  # 26 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 177 篇研究、产品、融资及行业新闻总结
+└── news/                     # 192 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
