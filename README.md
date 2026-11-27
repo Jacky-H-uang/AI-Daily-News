@@ -18,6 +18,26 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-27
+
+- ⭐ [80,000 Hours：Paul Christiano 的 Hinton Lectures 2026——AI 最谨慎的思想者终于拉响警报](podcast/80000hours-christiano-hinton-lectures-podcast-中文总结.md) —— 11 月 24 日播出，约 2 小时；依据官方完整文字稿整理；三年内接管风险很高，6–12 个月内已有实质风险。
+- [Invest Like the Best 第 502 期：Scott Wu 谈网络安全、算力与工程的未来](podcast/invest-like-the-best-scott-wu-podcast-中文总结.md) —— 11 月 24 日播出，64 分钟；依据第三方完整文字稿整理；Cognition 两年从 0 到 10 亿美元年化收入，未来 6–12 个月重大入侵预警。
+
+### 2026-11-27
+
+- [RL 与 SFT 都能教会 Transformer 逐步推理，但学的顺序不同](blog/zhu-rl-sft-reasoning-order-中文总结.md) —— 11 月 26 日北大朱占星团队博客；带逐步可验证奖励的 RL 一次更新学会整条推理链。
+- [后训练与 Harness 协同进化，而非基座缩放，驱动 11 月的能力跃升](blog/sift-post-training-harness-coadaptation-中文总结.md) —— 11 月 23 日长文（稍早，注明日期）；护城河正在转向 RL 基础设施与 harness 工程。
+
+### 2026-11-27
+
+- ⭐ [Neuralink 获 FDA 批准启动 LINK 关键性试验，美国首个植入式脑机接口进入上市审批路径](news/neuralink-fda-link-pivotal-中文总结.md) —— 11 月 25 日宣布，针对 ALS 重度瘫痪患者；30 多名早期受试者已累计数千小时使用。
+- [Sakana AI 发布 Namazu Small：30B 推理模型，25 项基准平均分超过英伟达 120B 模型](news/sakana-namazu-small-中文总结.md) —— 11 月 25 日发布，BrowseComp 73.5 对 36.1；权重暂未公开。
+- [印度发布本土基础模型 Chariot-1：11B MoE 从零预训练，主权 AI 首批成果落地](news/chariot-1-india-sovereign-中文总结.md) —— 11 月 26 日发布，覆盖 10 种印度语言的 TTS；性能数据均为官方口径。
+- [英伟达开源 Nemotron 3.5 Parse 训练数据与微调配方，文档解析推理提速最高 7.62 倍](news/nvidia-nemotron-parse-open-data-中文总结.md) —— 11 月 26 日发布，三套合成数据集约 1,888 万条；复用许可尚未明确。
+- [商汤发布具身模型 SenseNova-RoboRSI-27B 正式版：RoboDojo 均分 34.7，Apache 2.0 开源](news/sensetime-roborsi-27b-中文总结.md) —— 11 月 25 日发布，仿真权重直迁真机，积木堆叠 9/10。
+- ⭐ [Avicena 获超 1 亿美元 C 轮融资，做 AI 芯片间的无激光光互连](news/avicena-100m-series-c-中文总结.md) —— 11 月 24 日宣布（稍早，注明日期），SK 海力士、三星、AMD 战略跟投；首款产品目标 2027 年。
+- [华源智因获超亿元天使轮融资，AI 虚拟细胞拿到首个商业化订单](news/genesight-100m-angel-aivc-中文总结.md) —— 11 月 26 日宣布，27 例肺癌患者药效预测与临床表现相符。
+
 ### 2026-11-26
 
 - [Eye on A.I. 对谈 Workera Kian Katanforoosh：如何衡量 AI 就绪度](podcast/eye-on-ai-ai-readiness-katanforoosh-podcast-中文总结.md) —— 11 月 24 日播出，约 50 分钟；依据第三方完整文字稿整理。
@@ -539,6 +559,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-27 | **Neuralink** | [Neuralink Receives FDA Approval to Launch LINK Pivotal Study](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/) | News | 脑机接口、医疗 AI | [阅读总结](news/neuralink-fda-link-pivotal-中文总结.md) |
+| 2026-11-27 | Sakana AI × **Sakana AI** | [Sakana AI Releases Sakana Namazu Small, a 30B Model Built on NVIDIA Nemotron 3 Nano](https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/) | News | 推理模型、开源基座 | [阅读总结](news/sakana-namazu-small-中文总结.md) |
+| 2026-11-27 | PIB × **Chariot AI** | [Chariot-1 Foundation Models](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341725&reg=48&lang=2) | News | 主权 AI、基础模型 | [阅读总结](news/chariot-1-india-sovereign-中文总结.md) |
+| 2026-11-27 | Hugging Face × **NVIDIA** | [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin) | News | 文档解析、开源数据 | [阅读总结](news/nvidia-nemotron-parse-open-data-中文总结.md) |
+| 2026-11-27 | SenseTime × **SenseTime** | [SenseNova-RoboRSI-27B Full Release Outscores GPT-6-Astra, Pushing the Limits of a 27B Model with Recursive Self-Improvement](https://www.sensetime.com/en/news/sensenova-roborsi-27b-full-release-20261126-1138) | News | 具身智能、开源模型 | [阅读总结](news/sensetime-roborsi-27b-中文总结.md) |
+| 2026-11-27 | Business Wire × **Avicena** | [Avicena Raises $100 Million Series C to Accelerate Commercialization of microLED Optical Interconnects for AI Infrastructure](https://www.businesswire.com/news/home/20261124576977/en/Avicena-Raises-%24100-Million-Series-C-to-Accelerate-Commercialization-of-microLED-Optical-Interconnects-for-AI-Infrastructure) | News | AI 基础设施、融资 | [阅读总结](news/avicena-100m-series-c-中文总结.md) |
+| 2026-11-27 | 投资界 × **华源智因** | [华源智因获超亿元天使轮融资，AIVC在临床管线首个商业化订单落地](https://news.pedaily.cn/202611/572441.shtml) | News | AI for Science、融资 | [阅读总结](news/genesight-100m-angel-aivc-中文总结.md) |
+| 2026-11-27 | 朱占星 × **北京大学** | [RL and SFT both teach a transformer to reason step by step, but not in the same order](https://zhanxingzhu.github.io/blog/2026/learning-sparse-boolean-functions/) | Blog | 后训练、推理机制 | [阅读总结](blog/zhu-rl-sft-reasoning-order-中文总结.md) |
+| 2026-11-27 | The AI Weekly × **sift.day** | [Post-training and harness co-adaptation, not base scaling, drive November's capability jumps](https://sift.day/read/ai/2026-11-23/post-training-and-harness-co-adaptation-not-base-scaling-drive-novembers) | Blog | 后训练、Agent 工程 | [阅读总结](blog/sift-post-training-harness-coadaptation-中文总结.md) |
+| 2026-11-27 | 80,000 Hours × **Paul Christiano** | [One of AI's most careful thinkers finally sounds the alarm \| Paul Christiano (The Hinton Lectures 2026)](https://80000hours.org/podcast/episodes/paul-christiano-hinton-lectures/) | Podcast | AI 安全、RSI | [阅读总结](podcast/80000hours-christiano-hinton-lectures-podcast-中文总结.md) |
+| 2026-11-27 | Invest Like the Best × **Scott Wu** | [Scott Wu on Cybersecurity, Compute, and the Future of Engineering](https://podcasts.whipscribe.com/invest-like-the-best-with-patrick-oshaughnessy/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the) | Podcast | 企业 AI、安全、算力 | [阅读总结](podcast/invest-like-the-best-scott-wu-podcast-中文总结.md) |
 | 2026-11-26 | MacRumors × **OpenAI** | [OpenAI Brings GPT-6.2 Sol to ChatGPT's Chat Tab](https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt/?ref=internet.com.hk) | News | 大模型、产品发布 | [阅读总结](news/openai-gpt-6-2-sol-chat-tab-中文总结.md) |
 | 2026-11-26 | Unite.AI × **Anthropic** | [Anthropic Brings Server-Supplied Skills and Background Tasks to Claude](https://www.unite.ai/anthropic-brings-server-supplied-skills-and-background-tasks-to-claude/) | News | 开发者工具、Agent 协议 | [阅读总结](news/anthropic-mcp-skills-tasks-中文总结.md) |
 | 2026-11-26 | Higgsfield × **Sand AI** | [Meet MAGI-2: Sand AI's New Video Model With Built-In Sound, Exclusively on Higgsfield](https://www.higgsfield.company/blog/higgsfield-magi-2) | News | 视频生成模型 | [阅读总结](news/sand-ai-magi-2-中文总结.md) |
@@ -811,9 +842,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 26 篇播客与访谈总结
+├── podcast/                  # 28 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 192 篇研究、产品、融资及行业新闻总结
+└── news/                     # 199 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
