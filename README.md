@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-28
+
+- ⭐ [Dwarkesh Podcast：Daniel Kokotajlo 与 Ege Erdil 激辩——2029 年前会有超级智能吗？](podcast/dwarkesh-kokotajlo-erdil-podcast-中文总结.md) —— 11 月 27 日播出，1 小时 36 分钟；依据官方完整文字稿整理；Kokotajlo 认为 2029 年前超级智能概率超 50%，Erdil 只给约 20%。
+- [Hard Fork：陶哲轩谈 AI 如何改变数学——答案有了，理解去哪了？](podcast/hard-fork-terence-tao-podcast-中文总结.md) —— 11 月 27 日播出，41 分 45 秒；未取得 NYT 官方文字稿，依据完整视频与第三方带时间戳文字稿整理；数学证明正成为 AI 训练的副产品。
+
 ### 2026-11-27
 
 - ⭐ [80,000 Hours：Paul Christiano 的 Hinton Lectures 2026——AI 最谨慎的思想者终于拉响警报](podcast/80000hours-christiano-hinton-lectures-podcast-中文总结.md) —— 11 月 24 日播出，约 2 小时；依据官方完整文字稿整理；三年内接管风险很高，6–12 个月内已有实质风险。
@@ -146,6 +151,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-28
+
+- ⭐ [Anthropic 用 Claude 把 Messages API 从 Python 迁移到 Rust：CPU 降约 70%，验证才是新瓶颈](blog/anthropic-rust-migration-中文总结.md) —— 11 月 25 日官方工程博客；影子流量比对 + 三层验证循环，零停机完成生产迁移。
+- [拒绝把宇宙交给“仁慈 AI 神”：Jack Despain Zhou《Spitting in the Face of Glaude》](blog/zhou-spitting-glaude-中文总结.md) —— 11 月 25 日长文（稍早，注明日期）；反对“Claude 化”的去个性化，质疑“仁慈 AI 神”叙事。
+
 ### 2026-11-26
 
 - ⭐ [解读近期预训练损失的加速：OpenAI 的损失曲线为何突然变陡](blog/metr-pretraining-loss-acceleration-中文总结.md) —— 11 月 24 日 METR 长文；损失下降速度约为 2022–2025 年的 7 倍，三种解读未有共识。
@@ -268,6 +278,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-28
+
+- ⭐ [英伟达叫停向东南亚四国发货 AI 服务器，堵截芯片转口中国](news/nvidia-se-asia-chip-halt-中文总结.md) —— 11 月 26 日，据《华尔街日报》报道；出口管制从“禁售硬件”升级为“禁远程访问算力”。
+- [DeepL 发布 Aure v2：语音直译语音，中位延迟减半](news/deepl-aure-v2-中文总结.md) —— 11 月 26 日发布，端到端语音到语音架构；英日翻译错误比 Gemini 3.5 Live Translate 少 32%（内部基准）。
+- [Liquid AI 发布决策模型 d1.3-ultra，登顶决策模型榜首](news/liquid-d1-3-ultra-中文总结.md) —— 11 月 27 日发布，Artificial Analysis 决策指数 76.4 分，27 个模型中第一。
+- [DeepMind 让 AI 智能体自主支配部分算力，做 Gemini 下一代实验](news/deepmind-agents-compute-中文总结.md) —— 11 月 25 日公司播客披露；完全递归自我改进“仍很遥远”。
+- ⭐ [上海 AI 实验室开源医疗多模态模型 Sage-Med-Preview，14 家医院未见数据上超过 GPT-6.2-Sol](news/sage-med-preview-中文总结.md) —— 11 月 27 日报道；31 项公开基准平均 58.26 分，权重已开源。
+- [鸿海研究院发布 FoxBrain v2.1，台湾主权 AI 评测综合成绩全球第二](news/foxconn-foxbrain-v2-1-中文总结.md) —— 11 月 27 日宣布；面向企业本地部署的工厂与供应链场景。
 
 ### 2026-11-26
 
@@ -559,6 +578,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | TechCrunch × **NVIDIA** | [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/) | News | AI 芯片、出口管制 | [阅读总结](news/nvidia-se-asia-chip-halt-中文总结.md) |
+| 2026-11-28 | DeepL 官方 × **DeepL** | [DeepL introduces Aure v2, its fastest Voice AI translation model](https://www.deepl.com/en/press-release/aure-v2) | News | 语音翻译、实时翻译 | [阅读总结](news/deepl-aure-v2-中文总结.md) |
+| 2026-11-28 | Sulat × **Liquid AI** | [Liquid AI releases d1.3-ultra decision model](https://news.sulat.com/2026/11/28/liquid-ai-decision-model-ultra/) | News | 决策模型、Agent 工具 | [阅读总结](news/liquid-d1-3-ultra-中文总结.md) |
+| 2026-11-28 | The Decoder × **Google DeepMind** | [AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant](https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/) | News | Agent、AI 研究自动化 | [阅读总结](news/deepmind-agents-compute-中文总结.md) |
+| 2026-11-28 | NeuroHive × **上海 AI 实验室** | [Sage-Med-Preview: Medical Multimodal Model and Its Benchmarks](https://neurohive.io/en/state-of-the-art/sage-med-preview-medical-multimodal-model/) | News | 医疗多模态、开源模型 | [阅读总结](news/sage-med-preview-中文总结.md) |
+| 2026-11-28 | The Taiwan Times × **鸿海研究院** | [FoxBrain v2.1 Large Language Model Ranks Second Globally in Taiwan Sovereign AI Evaluation](https://thetaiwantimes.com/en/finance/foxbrain-v2-1-large-language-model-ranks-second-globally-in--987990) | News | 主权 AI、企业模型 | [阅读总结](news/foxconn-foxbrain-v2-1-中文总结.md) |
+| 2026-11-28 | Anthropic × **Anthropic** | [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) | Blog | Agent 工程、生产迁移 | [阅读总结](blog/anthropic-rust-migration-中文总结.md) |
+| 2026-11-28 | Tracing Woodgrains × **Jack Despain Zhou** | [Spitting in the Face of Glaude](https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude) | Blog | AI 哲学、AI 安全 | [阅读总结](blog/zhou-spitting-glaude-中文总结.md) |
+| 2026-11-28 | Dwarkesh Podcast × Daniel Kokotajlo、Ege Erdil | [AI researchers debate what we should do next](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil) | Podcast | 超级智能、AI 治理 | [阅读总结](podcast/dwarkesh-kokotajlo-erdil-podcast-中文总结.md) |
+| 2026-11-28 | Hard Fork × **Terence Tao** | [How A.I. Is Transforming Mathematics](https://podcasts.apple.com/us/podcast/how-a-i-is-transforming-mathematics/id1528594034?i=1000804370450) | Podcast | 数学、AI 与科学 | [阅读总结](podcast/hard-fork-terence-tao-podcast-中文总结.md) |
 | 2026-11-27 | **Neuralink** | [Neuralink Receives FDA Approval to Launch LINK Pivotal Study](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/) | News | 脑机接口、医疗 AI | [阅读总结](news/neuralink-fda-link-pivotal-中文总结.md) |
 | 2026-11-27 | Sakana AI × **Sakana AI** | [Sakana AI Releases Sakana Namazu Small, a 30B Model Built on NVIDIA Nemotron 3 Nano](https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/) | News | 推理模型、开源基座 | [阅读总结](news/sakana-namazu-small-中文总结.md) |
 | 2026-11-27 | PIB × **Chariot AI** | [Chariot-1 Foundation Models](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341725&reg=48&lang=2) | News | 主权 AI、基础模型 | [阅读总结](news/chariot-1-india-sovereign-中文总结.md) |
@@ -842,9 +871,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 28 篇播客与访谈总结
+├── podcast/                  # 30 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 199 篇研究、产品、融资及行业新闻总结
+└── news/                     # 205 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
