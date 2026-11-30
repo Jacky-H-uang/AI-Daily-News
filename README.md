@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-11-30
+
+- [The Cognitive Revolution：Lovable CTO 谈 600M ARR 与每周百万项目——软件正在变得百倍便宜](podcast/cogrev-lovable-hedin-podcast-中文总结.md) —— 11 月 28 日播出，1 小时 32 分钟；依据节目页完整文字稿整理；Lovable 从 900 万美元 ARR 冲到 6 亿美元，安全与企业治理是增长的另一半。
+- [Latent Space：训练数据市场内幕——前沿实验室如何买数据、定价与争夺独家](podcast/latent-space-g2i-training-data-podcast-中文总结.md) —— 11 月 27 日播出，32 分 22 秒；未找到完整文字稿，依据节目简介、章节与第三方摘要整理的简介版；G2i 从 1500 万美元做到预计约 1 亿美元，靠资深工程师设计的任务、种子数据与验证器。
+
 ### 2026-11-28
 
 - ⭐ [Dwarkesh Podcast：Daniel Kokotajlo 与 Ege Erdil 激辩——2029 年前会有超级智能吗？](podcast/dwarkesh-kokotajlo-erdil-podcast-中文总结.md) —— 11 月 27 日播出，1 小时 36 分钟；依据官方完整文字稿整理；Kokotajlo 认为 2029 年前超级智能概率超 50%，Erdil 只给约 20%。
@@ -151,6 +156,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-11-30
+
+- ⭐ [任务表述会改变 Claude Code 的行为吗？Xinya Du 的初步研究给出谨慎答案](blog/xinya-du-claude-code-framing-中文总结.md) —— 11 月 28 日发表；针对 Claude Code 的实证研究，任务表述方式会系统性地影响 Agent 行为。
+- [OS-Omni 跨平台评测：最强 Agent 仍落后人类近 9 个点](blog/os-omni-benchmark-中文总结.md) —— 11 月 29 日发表（论文 11 月 25 日上 arXiv）；第三方评测解读，最强 Agent 在跨平台工作流上仍明显落后人类。
+
 ### 2026-11-28
 
 - ⭐ [Anthropic 用 Claude 把 Messages API 从 Python 迁移到 Rust：CPU 降约 70%，验证才是新瓶颈](blog/anthropic-rust-migration-中文总结.md) —— 11 月 25 日官方工程博客；影子流量比对 + 三层验证循环，零停机完成生产迁移。
@@ -278,6 +288,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-11-30
+
+- ⭐ [Sber 发布 708B 开源模型 GigaChat 4，MIT 许可、百万 token 上下文](news/gigachat-4-708b-中文总结.md) —— 11 月 26 日发布（稍早，注明日期）；708B MoE、41B 激活、MIT 许可；基准为厂商自报，Sber 为受制裁的俄罗斯国有银行。
+- ⭐ [DeepMind 高管谈递归自我改进如何推动 Gemini 4 四连发](news/deepmind-kavukcuoglu-rsi-ft-中文总结.md) —— 11 月 29 日《金融时报》访谈；RSI 驱动 Gemini 4 四模型同发，Neon 日活创纪录（未给具体数字）。
+- ⭐ [瑞士确认首批 AI 智能体网络攻击：5 起 4 起得手，3 起针对关键基础设施](news/switzerland-ai-agent-cyberattacks-中文总结.md) —— 11 月 26 日确认（稍早，注明日期）；瑞士联邦网络安全办公室确认的首批 AI Agent 网络攻击。
+- [蚂蚁 Robbyant 开源 LingBot-Map 2.0 与 LingBot-Navi：机器人有了可复用的空间记忆](news/robbyant-lingbot-navi-中文总结.md) —— 11 月 27 日开源；GOAT-Bench 68.60% 为自报成绩，标题映射图用的是未发布检查点。
+- [瑞士 nextesy 获 1040 万美元种子轮，做 AI 会计 Agent](news/nextesy-seed-10m-中文总结.md) —— 11 月 29 日宣布；Swisscom Ventures 领投，AI 会计 Agent，计划走出瑞士。
+- [Matters.AI 获 1200 万美元 pre-A 轮，做企业数据 AI 防御](news/matters-ai-pre-series-a-中文总结.md) —— 11 月 29 日宣布；Tanglin 领投，企业数据 AI 防御。
 
 ### 2026-11-28
 
@@ -578,6 +597,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | de.ai × **Sber** | [Sber GigaChat 4 open weights](https://www.deai.org/news/sber-gigachat-4-open-weights) | News | 开源模型、MoE | [阅读总结](news/gigachat-4-708b-中文总结.md) |
+| 2026-11-30 | ExplainX × **Google DeepMind** | [Google DeepMind's Kavukcuoglu on RSI and Gemini 4, FT interview](https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026) | News | 递归自我改进、Gemini 4 | [阅读总结](news/deepmind-kavukcuoglu-rsi-ft-中文总结.md) |
+| 2026-11-30 | The Hacker News × **瑞士联邦网络安全办公室** | [Switzerland confirms AI-assisted cyberattacks](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html) | News | AI 网络攻击、关键基础设施 | [阅读总结](news/switzerland-ai-agent-cyberattacks-中文总结.md) |
+| 2026-11-30 | BusinessWire × **Robbyant（蚂蚁集团）** | [Robbyant Open-Sources LingBot-Map 2.0 and LingBot-Navi](https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots) | News | 机器人、空间记忆、开源 | [阅读总结](news/robbyant-lingbot-navi-中文总结.md) |
+| 2026-11-30 | Pulse 2.0 × **nextesy** | [nextesy raises $10.4 million to build AI accounting agents](https://pulse2.com/nextesy-raises-10-4-million-to-build-ai-accounting-agents-and-expand-beyond-switzerland/) | News | AI 会计、融资 | [阅读总结](news/nextesy-seed-10m-中文总结.md) |
+| 2026-11-30 | Beamstart × **Matters.AI** | [Matters.AI raises $12M to build AI defenses for enterprise data](https://beamstart.com/news/matters-ai-raises-12m-to-build-ai-defenses-for-enterprise-data) | News | 企业数据安全、融资 | [阅读总结](news/matters-ai-pre-series-a-中文总结.md) |
+| 2026-11-30 | Xinya Du × **Xinya Du** | [Does Task Framing Change How Claude Code Works?](https://xinyadu.github.io/blog/claude-code-sabotage.html) | Blog | Claude Code、Agent 评估 | [阅读总结](blog/xinya-du-claude-code-framing-中文总结.md) |
+| 2026-11-30 | Rudra Kasturi × **OS-Omni** | [OS-Omni Benchmark: AI Agents Fail Cross-Platform Workflows](https://blog.rudrakasturi.com/os-omni-benchmark-ai-agents-fail-cross-platform-workflows-human-gap/) | Blog | Agent 评测、跨平台 | [阅读总结](blog/os-omni-benchmark-中文总结.md) |
+| 2026-11-30 | The Cognitive Revolution × **Fabian Hedin** | [1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin](https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/) | Podcast | vibe coding、Lovable | [阅读总结](podcast/cogrev-lovable-hedin-podcast-中文总结.md) |
+| 2026-11-30 | Latent Space × **Gabe Greenberg** | [Inside the AI Training Data Market — Gabe Greenberg, G2i](https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/) | Podcast | 训练数据、后训练 | [阅读总结](podcast/latent-space-g2i-training-data-podcast-中文总结.md) |
 | 2026-11-28 | TechCrunch × **NVIDIA** | [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/) | News | AI 芯片、出口管制 | [阅读总结](news/nvidia-se-asia-chip-halt-中文总结.md) |
 | 2026-11-28 | DeepL 官方 × **DeepL** | [DeepL introduces Aure v2, its fastest Voice AI translation model](https://www.deepl.com/en/press-release/aure-v2) | News | 语音翻译、实时翻译 | [阅读总结](news/deepl-aure-v2-中文总结.md) |
 | 2026-11-28 | Sulat × **Liquid AI** | [Liquid AI releases d1.3-ultra decision model](https://news.sulat.com/2026/11/28/liquid-ai-decision-model-ultra/) | News | 决策模型、Agent 工具 | [阅读总结](news/liquid-d1-3-ultra-中文总结.md) |
@@ -871,9 +900,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 30 篇播客与访谈总结
+├── podcast/                  # 32 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 205 篇研究、产品、融资及行业新闻总结
+└── news/                     # 211 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
