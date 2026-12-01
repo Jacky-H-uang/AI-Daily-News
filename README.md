@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-01
+
+- [Latent Space：Qwenputer——把一台计算机编译进 LLM 的权重里](podcast/latent-space-qwenputer-podcast-中文总结.md) —— 11 月 29 日播出，约 26 分钟；依据公开转录与第三方摘要整理；把 RISC-V CPU 与文件系统编译进 Qwen 权重，BabyAGI 循环住进模型里。
+- [张小珺访谈邓煜：你会是最后的“纯人类”菲尔兹奖得主吗？](podcast/zhang-xiaojun-deng-yu-podcast-中文总结.md) —— 11 月 30 日播出，3 小时 17 分钟；未找到完整文字稿，依据节目页摘要、章节与节目笔记整理的简介版；“AI可以帮你证明问题，但它不能帮你决定，你好奇的是什么。”
+
 ### 2026-11-30
 
 - [The Cognitive Revolution：Lovable CTO 谈 600M ARR 与每周百万项目——软件正在变得百倍便宜](podcast/cogrev-lovable-hedin-podcast-中文总结.md) —— 11 月 28 日播出，1 小时 32 分钟；依据节目页完整文字稿整理；Lovable 从 900 万美元 ARR 冲到 6 亿美元，安全与企业治理是增长的另一半。
@@ -156,6 +161,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-01
+
+- ⭐ [Amodei：必须给前沿 AI 限速——Anthropic 把下一代模型预训练推迟至少六周](blog/amodei-pace-the-frontier-part-2-中文总结.md) —— 11 月 30 日发表；五项前沿 AI 立法原则，预训练从 11 月推迟至 2027 年 1 月，递归自我改进设 60–90 天等待期。
+- [Willison：用代码作图比专用生图模型更实用](blog/willison-code-driven-illustrations-中文总结.md) —— 11 月 28 日发表（稍早，注明日期）；让 LLM 直接输出 SVG 代码作图，可编辑、可复用、可版本控制。
+
 ### 2026-11-30
 
 - ⭐ [任务表述会改变 Claude Code 的行为吗？Xinya Du 的初步研究给出谨慎答案](blog/xinya-du-claude-code-framing-中文总结.md) —— 11 月 28 日发表；针对 Claude Code 的实证研究，任务表述方式会系统性地影响 Agent 行为。
@@ -288,6 +298,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-01
+
+- ⭐ [OpenAI 提议为超级智能设定能力上限](news/openai-superintelligence-limits-中文总结.md) —— 11 月 30 日发文；两项原则：能力上限随安全信心演进、越过阈值前须证明保障措施到位，以困惑度为主要度量。
+- ⭐ [Mistral 发布开源多模态嵌入模型 Clipstral](news/mistral-clipstral-中文总结.md) —— 11 月 30 日发布；1.24B 参数开源权重，图像、视频与多语言文本统一进同一嵌入空间，Apache 2.0。
+- [字节跳动 Seed 发布 Seed Audio 1.5](news/seed-audio-1-5-中文总结.md) —— 11 月 30 日发布；看视频配音、对白/音效/音乐分轨，单次最长 6 分钟，30+ 语言配音。
+- [小米开源 4B 多模态模型 Xiaomi-Lens-0](news/xiaomi-lens-0-中文总结.md) —— 11 月 30 日开源；单模型同步完成文字作答、定位与区域分割，支撑 HyperOS 4 灵感球。
+- [英伟达收紧芯片出口合规：强制海外云商用 Fleet Intelligence 核验芯片位置](news/nvidia-fleet-intelligence-中文总结.md) —— 11 月 30 日宣布；要求美国以外 neocloud 用 Fleet Intelligence 供 BIS 审计核验 GPU 位置，黄仁勋 12 月 1 日赴国会作证前夕。
+- [Vuon 获 1000 万美元种子轮，给 AI Agent 的数字把关](news/vuon-seed-10m-中文总结.md) —— 11 月 30 日宣布；Nat Friedman 与 Daniel Gross 领投，校验 Agent 查询的指标口径、拦截错误数字。
+- [Alike 获 550 万美元 pre-seed 出 stealth：让成群的 AI 编程 Agent 不再互相绊脚](news/alike-pre-seed-5-5m-中文总结.md) —— 11 月 30 日宣布；Heartcore 领投、a16z Speedrun 参投，共享环境协调多 Agent 协作。
 
 ### 2026-11-30
 
@@ -597,6 +617,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 | OpenAI 官方 × **OpenAI** | [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) | News | 超级智能、能力上限、AI 安全 | [阅读总结](news/openai-superintelligence-limits-中文总结.md) |
+| 2026-12-01 | Mistral AI 官方 × **Mistral AI** | [Mistral Multimodal Embed, aka Clipstral](https://mistral.ai/news/mistral-multimodal-embed/) | News | 开源模型、多模态嵌入、检索 | [阅读总结](news/mistral-clipstral-中文总结.md) |
+| 2026-12-01 | ByteDance Seed 官方 × **ByteDance Seed** | [Seed Audio 1.5](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) | News | 音频生成、视频配音、分轨 | [阅读总结](news/seed-audio-1-5-中文总结.md) |
+| 2026-12-01 | IT之家 × **小米** | [小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持](https://www.ithome.com/1/034/580.htm) | News | 开源模型、多模态、端侧 AI | [阅读总结](news/xiaomi-lens-0-中文总结.md) |
+| 2026-12-01 | TechCrunch × **NVIDIA** | [Nvidia tightens chip controls with new hires and tracking requirements](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/) | News | 出口管制、芯片合规、AI 治理 | [阅读总结](news/nvidia-fleet-intelligence-中文总结.md) |
+| 2026-12-01 | PR Newswire × **Vuon** | [Vuon, Founded by Stripe Alums, Raises $10M So AI Agents Stop Getting Company Numbers Wrong](https://www.morningstar.com/news/pr-newswire/20261130ny08196/vuon-founded-by-stripe-alums-raises-10m-so-ai-agents-stop-getting-company-numbers-wrong) | News | 融资、Agent 数据校验 | [阅读总结](news/vuon-seed-10m-中文总结.md) |
+| 2026-12-01 | WebWire × **Alike** | [Alike Emerges from Stealth with $5.5M to Help Organisations Utilise AI Agent Swarms](https://www.webwire.com/ViewPressRel.asp?aId=364841) | News | 融资、多智能体协同 | [阅读总结](news/alike-pre-seed-5-5m-中文总结.md) |
+| 2026-12-01 | Dario Amodei × **Anthropic** | [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) | Blog | AI 治理、前沿模型、立法 | [阅读总结](blog/amodei-pace-the-frontier-part-2-中文总结.md) |
+| 2026-12-01 | Simon Willison × **Simon Willison** | [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations/) | Blog | AI 作图、SVG、代码生成 | [阅读总结](blog/willison-code-driven-illustrations-中文总结.md) |
+| 2026-12-01 | Latent Space × **Yohei Nakajima** | [⚡️Qwenputer: A Computer Inside an LLM](https://www.youtube.com/watch?v=FE8To1gW1Jw) | Podcast | 权重内计算、Agent 编排 | [阅读总结](podcast/latent-space-qwenputer-podcast-中文总结.md) |
+| 2026-12-01 | 张小珺Jùn｜商业访谈录 × **邓煜** | [159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？](https://traeai.com/articles/99761960-5971-4c15-8bc8-e7bf72302823) | Podcast | 数学、AI、菲尔兹奖 | [阅读总结](podcast/zhang-xiaojun-deng-yu-podcast-中文总结.md) |
 | 2026-11-30 | de.ai × **Sber** | [Sber GigaChat 4 open weights](https://www.deai.org/news/sber-gigachat-4-open-weights) | News | 开源模型、MoE | [阅读总结](news/gigachat-4-708b-中文总结.md) |
 | 2026-11-30 | ExplainX × **Google DeepMind** | [Google DeepMind's Kavukcuoglu on RSI and Gemini 4, FT interview](https://explainx.ai/blog/google-deepmind-kavukcuoglu-rsi-gemini-ft-interview-november-2026) | News | 递归自我改进、Gemini 4 | [阅读总结](news/deepmind-kavukcuoglu-rsi-ft-中文总结.md) |
 | 2026-11-30 | The Hacker News × **瑞士联邦网络安全办公室** | [Switzerland confirms AI-assisted cyberattacks](https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html) | News | AI 网络攻击、关键基础设施 | [阅读总结](news/switzerland-ai-agent-cyberattacks-中文总结.md) |
@@ -900,9 +931,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 32 篇播客与访谈总结
+├── podcast/                  # 34 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 211 篇研究、产品、融资及行业新闻总结
+└── news/                     # 218 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
