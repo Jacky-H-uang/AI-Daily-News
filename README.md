@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-02
+
+- [INDIGO TALK EP54：AGI 门口的 10 个基本问题——对谈万维钢和老喻](podcast/indigo-talk-ep54-podcast-中文总结.md) —— 12 月 1 日播出，约 1 小时 45 分钟；依据官网图文全记录与视频整理，无逐字文字稿；十个基本概念逐一追问，数字工作范围内的 AGI 是否已然实现。
+- [The Diary Of A CEO：他拒绝了 2 亿美元，只为警告你——他们藏起了那份 60 页 AI 报告](podcast/diary-ceo-nate-soares-podcast-中文总结.md) —— 11 月 30 日播出，2 小时 3 分钟；依据完整文字稿整理；Soares 称灭绝概率 90% 以上、超级智能 6–18 个月内到来，均为嘉宾个人主张。
+
 ### 2026-12-01
 
 - [Latent Space：Qwenputer——把一台计算机编译进 LLM 的权重里](podcast/latent-space-qwenputer-podcast-中文总结.md) —— 11 月 29 日播出，约 26 分钟；依据公开转录与第三方摘要整理；把 RISC-V CPU 与文件系统编译进 Qwen 权重，BabyAGI 循环住进模型里。
@@ -161,6 +166,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-02
+
+- [实测 17 款决策模型：专用小模型比 GPT-6.1 便宜 52 倍还更快](blog/zhadan-decision-models-中文总结.md) —— 12 月 1 日发表；作者实测，17 个专用决策模型对 6 个聊天模型，SubQ 在 0.9 置信度阈值下接受 1123/1600 项、其中 97.9% 正确。
+- [Anthony DiPerna：我是如何用 AI 的（2026 年 11 月版）](blog/diperna-how-i-use-ai-中文总结.md) —— 11 月 7 日发表（稍早，注明日期）；验证优先、按风险定自主权，并行 agent 各用独立 worktree。
+
 ### 2026-12-01
 
 - ⭐ [Amodei：必须给前沿 AI 限速——Anthropic 把下一代模型预训练推迟至少六周](blog/amodei-pace-the-frontier-part-2-中文总结.md) —— 11 月 30 日发表；五项前沿 AI 立法原则，预训练从 11 月推迟至 2027 年 1 月，递归自我改进设 60–90 天等待期。
@@ -298,6 +308,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-02
+
+- ⭐ [亚马逊发布首个开放权重前沿模型 Ergo](news/amazon-ergo-中文总结.md) —— 12 月 1 日发布；1.1T MoE、每 token 激活 55B、1M 上下文，权重已上 Hugging Face，Trainium3SR 称运行 Ergo 比 Trainium3 快约 5 倍。
+- ⭐ [英伟达发布 Nemotron 4 开源模型家族](news/nvidia-nemotron-4-中文总结.md) —— 12 月 1 日发布；Nemotron 4 Super 2027 年初上线，另有决策模型 Nemotron 3.5 Decision、Model Risk Bench 与一批行业模型。
+- ⭐ [Eon 完成 2.5 亿美元融资，估值 70 亿美元](news/eon-250m-7b-中文总结.md) —— 12 月 1 日宣布；Georgian 领投，累计融资约 7.5 亿美元，备份数据转向 AI 数据底座。
+- [Anthropic 发布格密码学研究：Claude 发现理论量子攻击，但无现实威胁](news/anthropic-lattice-crypto-中文总结.md) —— 11 月 30 日发布；132 个主定理 Lean 形式化，CIRG 称对已部署标准无实际影响。
+- [阶跃星辰发布 Step 5 正式版](news/stepfun-step-5-中文总结.md) —— 12 月 1 日发布；600B MoE、每 token 激活 27B、1M 上下文，智力指数 40 分，闭权重 API 上线、开放权重未给日期。
+- [Tacit 出 stealth：累计融资 9350 万美元，发布“无声语音”耳机](news/tacit-silent-speech-中文总结.md) —— 12 月 1 日发布；低功耗无线电波感应唇语转文字，499 美元、99 美元可退订金，2027 年秋发货待 FCC 认证。
+- [Mint Security 出 stealth：累计融资 3500 万美元，做 AI 智能体安全](news/mint-security-35m-中文总结.md) —— 12 月 1 日宣布；Series A 2700 万美元由 Accel 与 Dell Technologies Capital 领投。
 
 ### 2026-12-01
 
@@ -617,6 +637,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-02 | GeekWire × **Amazon** | [Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system](https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/) | News | 开源模型、代码智能体、AI 芯片 | [阅读总结](news/amazon-ergo-中文总结.md) |
+| 2026-12-02 | NVIDIA 官方 × **NVIDIA** | [NVIDIA Open Models Advance Frontier for Enterprises and Industries](https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html) | News | 开源模型、企业 AI、机器人 | [阅读总结](news/nvidia-nemotron-4-中文总结.md) |
+| 2026-12-02 | The Block × **Anthropic** | [A complete nothingburger: Anthropic releases lattice cryptography research, says findings pose no practical threat today](https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218) | News | AI 安全、后量子密码学 | [阅读总结](news/anthropic-lattice-crypto-中文总结.md) |
+| 2026-12-02 | Dataconomy × **StepFun** | [StepFun Launches Step 5 with 36% Lower Per-Task Costs](https://dataconomy.com/2026/12/01/stepfun-launches-step-5-with-36-lower-per-task-costs/) | News | 大模型、中国 AI 实验室 | [阅读总结](news/stepfun-step-5-中文总结.md) |
+| 2026-12-02 | Eon 官方 × **Eon** | [Eon Raises $250M to Expand the Autonomous Data Foundation for the AI Era](https://www.eon.io/blog/eon-raises-250m-to-expand-the-autonomous-data-foundation-for-the-ai-era) | News | 融资、AI 数据基础设施 | [阅读总结](news/eon-250m-7b-中文总结.md) |
+| 2026-12-02 | PR Newswire × **Tacit** | [Tacit Launches the World's First Platform for Silent Speech](https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html) | News | 融资、AI 硬件、人机交互 | [阅读总结](news/tacit-silent-speech-中文总结.md) |
+| 2026-12-02 | Accwire × **Mint Security** | [Mint Security Raises $35M to Make Securing AI Agents as Easy as Using Them](https://investor.wedbush.com/wedbush/article/accwirecq-2026-12-1-mint-security-raises-35m-to-make-securing-ai-agents-as-easy-as-using-them) | News | 融资、AI 智能体安全 | [阅读总结](news/mint-security-35m-中文总结.md) |
+| 2026-12-02 | Medium × **Anatolii Zhadan** | [What's the Best Decision Model? I Benchmarked 17 Against GPT-6.1 and Claude](https://medium.com/@Anatolii_Zhadan/whats-the-best-decision-model-i-benchmarked-17-against-gpt-6-1-and-claude-9f723186daed) | Blog | Agent 基础设施、模型评测 | [阅读总结](blog/zhadan-decision-models-中文总结.md) |
+| 2026-12-02 | Anthony DiPerna × **Anthony DiPerna** | [How I use AI (November 2026)](https://www.anthonydiperna.com/2026/11/07/how-i-use-ai-november-2026/) | Blog | AI 工程实践、Agent 工作流 | [阅读总结](blog/diperna-how-i-use-ai-中文总结.md) |
+| 2026-12-02 | INDIGO TALK × **Indigo** | [AGI 门口的 10 个基本问题](https://www.youtube.com/watch?v=iiM5A0xa5Gg) | Podcast | AGI、意识、智能体架构 | [阅读总结](podcast/indigo-talk-ep54-podcast-中文总结.md) |
+| 2026-12-02 | The Diary Of A CEO × **Nate Soares** | [He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report!](https://podcasts.apple.com/us/podcast/he-turned-down-%24200-million-to-warn-you-they-hid-the/id1291423644?i=1000804798244) | Podcast | AI 安全、超级智能、递归自我改进 | [阅读总结](podcast/diary-ceo-nate-soares-podcast-中文总结.md) |
 | 2026-12-01 | OpenAI 官方 × **OpenAI** | [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) | News | 超级智能、能力上限、AI 安全 | [阅读总结](news/openai-superintelligence-limits-中文总结.md) |
 | 2026-12-01 | Mistral AI 官方 × **Mistral AI** | [Mistral Multimodal Embed, aka Clipstral](https://mistral.ai/news/mistral-multimodal-embed/) | News | 开源模型、多模态嵌入、检索 | [阅读总结](news/mistral-clipstral-中文总结.md) |
 | 2026-12-01 | ByteDance Seed 官方 × **ByteDance Seed** | [Seed Audio 1.5](https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production) | News | 音频生成、视频配音、分轨 | [阅读总结](news/seed-audio-1-5-中文总结.md) |
@@ -931,9 +962,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 34 篇播客与访谈总结
+├── podcast/                  # 36 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 218 篇研究、产品、融资及行业新闻总结
+└── news/                     # 225 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
