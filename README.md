@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-03
+
+- [Latent Space：Gemini 4 如何让 DeepMind 重回前沿——对谈 Melvin Johnson 与 Omar Sanseviero](podcast/latent-space-gemini-4-podcast-中文总结.md) —— 12 月 1 日播出，29 分钟；依据节目页章节大纲与 YouTube 注释版视频整理，无逐字文字稿；代码 Agent 的关键指标是“可合并性”，10 万多名 Google 工程师在 Antigravity 里 dogfooding。
+- [硅谷101 E263：OceanBase 融资有望超 40 亿，Agent 时代的数据库行业](podcast/guigu101-e263-oceanbase-podcast-中文总结.md) —— 12 月 1 日播出，55 分钟；依据 shownotes 与时间戳大纲整理，无全文文字稿；OceanBase 首轮融资有望超 40 亿元、创中国数据库行业单轮融资纪录（“有望”口径）。
+
 ### 2026-12-02
 
 - [INDIGO TALK EP54：AGI 门口的 10 个基本问题——对谈万维钢和老喻](podcast/indigo-talk-ep54-podcast-中文总结.md) —— 12 月 1 日播出，约 1 小时 45 分钟；依据官网图文全记录与视频整理，无逐字文字稿；十个基本概念逐一追问，数字工作范围内的 AGI 是否已然实现。
@@ -166,6 +171,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-03
+
+- [Ai2 发布 DR Tulu 2：4B 参数的开源深度研究智能体，靠仿真环境练出来](blog/ai2-dr-tulu-2-中文总结.md) —— 12 月 1 日发表；4B 参数无蒸馏，10 个基准 9 个刷新开源纪录，平均 49.3 分；仿真训练把搜索 API 成本从 4548 美元降至 17.52 美元。
+- [IBM 谈 CUGA：不换模型，只改 harness，多跳任务成功率从 19% 升至 52.8%](blog/ibm-cuga-vakra-中文总结.md) —— 12 月 1 日发表；模型固定为 GPT-OSS-120B，只改 Agent 支架配置，四个能力项全部超过同模型 ReAct 对照智能体。
+
 ### 2026-12-02
 
 - [实测 17 款决策模型：专用小模型比 GPT-6.1 便宜 52 倍还更快](blog/zhadan-decision-models-中文总结.md) —— 12 月 1 日发表；作者实测，17 个专用决策模型对 6 个聊天模型，SubQ 在 0.9 置信度阈值下接受 1123/1600 项、其中 97.9% 正确。
@@ -308,6 +318,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-03
+
+- ⭐ [Jeff Dean 新实验室 Discovery Loop 完成 12 亿美元种子轮](news/discovery-loop-1-2b-seed-中文总结.md) —— 12 月 2 日宣布；Radical 与 Khosla 领投，史上最大规模种子轮之一，Google Brain 与 DeepMind 核心人物出走自立 neo lab。
+- ⭐ [Google 发布 Gemini 4 Live 与 Live Translate：实时语音延迟降至 0.39 秒](news/google-gemini-4-live-中文总结.md) —— 12 月 2 日发布；首音频 0.39 秒、Tau Voice v2 79.6%，70 多种语言实时翻译等待 2 秒以内。
+- ⭐ [AWS 首次让 Claude 走进客户自有数据中心](news/aws-claude-onprem-中文总结.md) —— 12 月 2 日宣布；通过 AI Factories 与 Bedrock 在客户机房运行 Claude，首批客户 Akbank 与 Forlex。
+- [OpenAI 与 AWS 扩大合作：GPT-6 Cyber 上架 Bedrock，附 2500 万美元额度](news/openai-aws-gpt6-cyber-bedrock-中文总结.md) —— 12 月 1 日宣布；GPT-6.2 Cyber 计划双平台同步发布，联合前沿部署工程计划。
+- [英伟达与 SpaceX 共建轨道算力 Kyber Galaxy：把超算送上天](news/nvidia-kyber-galaxy-中文总结.md) —— 12 月 1 日宣布；Vera Rubin NVL72 太空版约 0.5 吨，英伟达称计划 2027 年发射。
+- [DeepSeek 开源昇腾生产级推理代码 DeepInfer](news/deepseek-deepinfer-ascend-中文总结.md) —— 12 月 1 日开源；V4.1 Flash 在 Ascend 950 上中位首 token 延迟 277 毫秒、单流解码约 138 tokens/秒。
+- [Ora 出 stealth：累计融资 7500 万美元，要让网站为 AI 智能体而建](news/ora-agent-web-75m-中文总结.md) —— 12 月 2 日宣布；累计融资为种子轮与 A 轮两轮合计，投后估值 4.35 亿美元。
 
 ### 2026-12-02
 
@@ -637,6 +657,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | TechCrunch × **Discovery Loop** | [Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/) | News | 融资、AI for Science、Neo Lab | [阅读总结](news/discovery-loop-1-2b-seed-中文总结.md) |
+| 2026-12-03 | 9to5Google × **Google** | [Google announces Gemini 4 Live for Gemini Live, Android XR](https://9to5google.com/2026/12/02/gemini-4-live/) | News | 实时语音模型、翻译 | [阅读总结](news/google-gemini-4-live-中文总结.md) |
+| 2026-12-03 | TechCrunch × **AWS / Anthropic** | [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/) | News | 云计算、企业 AI、模型部署 | [阅读总结](news/aws-claude-onprem-中文总结.md) |
+| 2026-12-03 | The Hindu BusinessLine × **OpenAI / AWS** | [OpenAI, AWS partner to strengthen cyber security](https://www.thehindubusinessline.com/info-tech/openai-aws-expand-partnership-to-strengthen-cyber-security/article71767817.ece) | News | AI 安全、企业 AI、云计算 | [阅读总结](news/openai-aws-gpt6-cyber-bedrock-中文总结.md) |
+| 2026-12-03 | The Daily Star × **NVIDIA / SpaceX** | [Nvidia unveils supercomputer for space, as Huang faces Congress](https://www.thedailystar.net/news/technology/news/nvidia-unveils-supercomputer-space-huang-faces-congress-4337676) | News | AI 基础设施、航天 | [阅读总结](news/nvidia-kyber-galaxy-中文总结.md) |
+| 2026-12-03 | TechNode × **DeepSeek** | [DeepSeek opens production inference code for Huawei Ascend chips](https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/) | News | 开源模型、推理基础设施、国产算力 | [阅读总结](news/deepseek-deepinfer-ascend-中文总结.md) |
+| 2026-12-03 | TechCrunch × **Ora** | [Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/) | News | 融资、Agent 基础设施 | [阅读总结](news/ora-agent-web-75m-中文总结.md) |
+| 2026-12-03 | Hugging Face × **Ai2** | [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) | Blog | 深度研究智能体、强化学习、开源模型 | [阅读总结](blog/ai2-dr-tulu-2-中文总结.md) |
+| 2026-12-03 | Hugging Face × **IBM Research** | [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) | Blog | Agent 工程、企业自动化 | [阅读总结](blog/ibm-cuga-vakra-中文总结.md) |
+| 2026-12-03 | Latent Space × **Melvin Johnson、Omar Sanseviero** | [How Gemini 4 Put Google DeepMind Back at the Frontier](https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/) | Podcast | 后训练、代码 Agent、模型评估 | [阅读总结](podcast/latent-space-gemini-4-podcast-中文总结.md) |
+| 2026-12-03 | 硅谷101 × **杨传辉** | [E263｜OceanBase融资有望超40亿创行业记录，与CTO杨传辉聊聊Agent时代的数据库行业](https://www.librepod.net/podcast/101) | Podcast | 数据库、Agent 基础设施、融资 | [阅读总结](podcast/guigu101-e263-oceanbase-podcast-中文总结.md) |
 | 2026-12-02 | GeekWire × **Amazon** | [Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system](https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/) | News | 开源模型、代码智能体、AI 芯片 | [阅读总结](news/amazon-ergo-中文总结.md) |
 | 2026-12-02 | NVIDIA 官方 × **NVIDIA** | [NVIDIA Open Models Advance Frontier for Enterprises and Industries](https://www.globenewswire.com/news-release/2026/12/01/3412678/0/en/nvidia-open-models-advance-frontier-for-enterprises-and-industries.html) | News | 开源模型、企业 AI、机器人 | [阅读总结](news/nvidia-nemotron-4-中文总结.md) |
 | 2026-12-02 | The Block × **Anthropic** | [A complete nothingburger: Anthropic releases lattice cryptography research, says findings pose no practical threat today](https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218) | News | AI 安全、后量子密码学 | [阅读总结](news/anthropic-lattice-crypto-中文总结.md) |
@@ -962,9 +993,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 36 篇播客与访谈总结
+├── podcast/                  # 38 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 225 篇研究、产品、融资及行业新闻总结
+└── news/                     # 232 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
