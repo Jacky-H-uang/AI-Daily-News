@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-05
+
+- [Latent Space：Anthropic 15 亿美元押注的 Ode——AI 服务公司如何把“超额交付”做成生意](podcast/latent-space-inside-ode-podcast-中文总结.md) —— 12 月 4 日播出，1 小时 15 分 07 秒；依据节目页完整文字稿整理；Fractional AI 两年半悄悄做起、15 亿美元合资变身 Ode，小团队、按结果收费、“模型即平台”。
+- [Google DeepMind：AI、工作与经济的未来——Alex Imas 谈智能体时代的分配问题](podcast/deepmind-podcast-ai-jobs-economy-podcast-中文总结.md) —— 12 月 3 日播出，约 51 分钟；未找到官方完整文字稿，本稿为简介版；索洛悖论的新解释、入门级岗位、AGI 三种情景与分配问题。
+
 ### 2026-12-04
 
 - [Latent Space：AI 可能先学会“怎么做科学”，再学会“生物学本身”——对谈 Sri Kosuri 与 Octant](podcast/latent-space-sri-kosuri-octant-podcast-中文总结.md) —— 12 月 2 日播出，89 分钟；无官方完整文字稿，依据节目页话题大纲与 YouTube 视频介绍整理；预言机测试与 500 个设计周期。
@@ -176,6 +181,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-05
+
+- ⭐ [Anthropic 可解释性团队转向：从“彻底拆解神经网络”到 6–18 个月内服务 AI 安全](blog/anthropic-interpretability-priorities-中文总结.md) —— 12 月 3 日发表于 Transformer Circuits；六个新方向：白盒监控、问题行为溯因、机制定位、泛化科学、元模型开发、LLM 认知基础科学；放弃稀疏自编码器式路线。
+- [Raschka 量化开源滞后：旗舰开源模型发布时落后闭源前沿 2–6 个月](blog/raschka-open-weight-lag-中文总结.md) —— 12 月 3 日发表；截至 12 月 3 日闭源前沿 Claude Fable 5.2（368 分），开源领头羊 Kimi K3.1 Pro 337 分，美国开源领头羊 Amazon Ergo 323 分。
+
 ### 2026-12-04
 
 - ⭐ [Ai2 发布 Molmo 3：4B 参数的开源视觉语言模型，把 3D 空间理解做进小模型](blog/ai2-molmo-3-中文总结.md) —— 12 月 3 日发表；4B/8B 开源权重，Depth-Eval 83.0 超 Gemini 4 Argon 的 62.0；训练代码与 11 个新数据集发布时仍标注 forthcoming。
@@ -328,6 +338,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-05
+
+- ⭐ [阿里巴巴开源 Qwen4-35B-A3B：35B 参数、每 token 只激活 3B，可在本地 PC 上跑](news/qwen4-35b-a3b-中文总结.md) —— 12 月 4 日发布；原生多模态，100 万 token 上下文，Apache 2.0；Hugging Face 计数 57B；3-bit 量化版可在 18GB 内存机器上运行（第三方说法）。
+- ⭐ [DeepSeek 发布《AI 系统性风险管理政策摘要》：最强模型可能不再公开权重](news/deepseek-systemic-risk-policy-中文总结.md) —— 12 月 3 日发布；四个风险域，L1/L2/L3 三档；L3 须有内部书面“安全边际”才可开源权重；L2 及以上开源须经 AI 技术伦理委员会批准。
+- [Google 发布开源医疗模型 MedGemma 2：能查病历、调工具、为医疗 Agent 供能](news/google-medgemma-2-中文总结.md) —— 12 月 4 日发布（Google Research 博客标注 12 月 3 日）；基于 Gemma 4；新增原生医疗工具调用（FHIR、SQL 查询病历）与有来源依据的回答；26B MoE 与 E4B 两个版本。
+- [Black Forest Labs 发布 FLUX 3.1 Image：4K 生成与编辑，1MP 约 3 秒](news/bfl-flux-3-1-image-中文总结.md) —— 12 月 3 日发布；支持掩码编辑、多参考一致性、精确对象摆放；Fast 模式 $0.015/张、Quality 模式 $0.030/张（1MP），12 月 3–17 日五折（均为厂商自述）。
+- [OpenEuroLLM 发布 Prelude 9B：欧洲首个“全套开源”的 9B 基座模型](news/openeurollm-prelude-9b-中文总结.md) —— 12 月 3 日发布（联盟公告 12 月 2 日）；欧盟资助、20 家机构联盟；约 10 万亿 token、35 种语言训练，上下文 4K 扩至 256K；权重、检查点、配置代码、训练日志与评测结果 Apache 2.0 开源，退火阶段训练数据尚未发布。
+- [Panthalassa 再融 2.5 亿美元：海浪发电的漂浮算力节点，估值据报道约 19.5 亿美元](news/panthalassa-250m-ocean-compute-中文总结.md) —— 12 月 3 日宣布，12 月 4 日见报；Series B Plus，领投方 Resilience Reserve、ARENA Private Wealth、8090 Industries、Hanwha Asset Management（USA）；首个 Ocean 3 节点（30kW，搭载推理 GPU）正部署到太平洋。
 
 ### 2026-12-04
 
@@ -676,6 +695,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | Neowin × **阿里巴巴** | [Qwen4-35B-A3B is here and it can run locally on your PC](https://www.neowin.net/news/qwen4-35b-a3b-is-here-and-it-can-run-locally-on-your-pc/) | News | 开源模型、本地部署 | [阅读总结](news/qwen4-35b-a3b-中文总结.md) |
+| 2026-12-05 | CASRAI × **DeepSeek** | [DeepSeek systemic risk policy open weight release limits 2026](https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026) | News | AI 安全、开源政策 | [阅读总结](news/deepseek-systemic-risk-policy-中文总结.md) |
+| 2026-12-05 | SiliconANGLE × **Google** | [Google unveils MedGemma 2 to power AI agents in healthcare](https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/) | News | 医疗 AI、开源模型 | [阅读总结](news/google-medgemma-2-中文总结.md) |
+| 2026-12-05 | Unite.AI × **Black Forest Labs** | [Black Forest Labs releases FLUX 3.1 Image with 4K editing](https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/) | News | 图像生成、图像编辑 | [阅读总结](news/bfl-flux-3-1-image-中文总结.md) |
+| 2026-12-05 | Daily AI Brief × **OpenEuroLLM** | [OpenEuroLLM releases Prelude 9B, fully open model](https://dailyaibrief.com/news/openeurollm-releases-prelude-9b-fully-open-model-g0MH16Q7) | News | 开源模型、欧洲 AI | [阅读总结](news/openeurollm-prelude-9b-中文总结.md) |
+| 2026-12-05 | Data Center Dynamics × **Panthalassa** | [Panthalassa raises $250M to fund wave-powered floating data centers](https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/) | News | 融资、算力基础设施 | [阅读总结](news/panthalassa-250m-ocean-compute-中文总结.md) |
+| 2026-12-05 | Transformer Circuits × **Anthropic** | [Priorities Update](https://transformer-circuits.pub/2026/priorities-update/index.html) | Blog | 可解释性、AI 安全 | [阅读总结](blog/anthropic-interpretability-priorities-中文总结.md) |
+| 2026-12-05 | Sebastian Raschka × **Sebastian Raschka** | [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) | Blog | 开源模型、模型评测 | [阅读总结](blog/raschka-open-weight-lag-中文总结.md) |
+| 2026-12-05 | Latent Space × **Eddie Siegel、Hugh Wimberly** | [Inside Ode with Anthropic's $1.5B AI Services Bet](https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/) | Podcast | AI 服务、Anthropic | [阅读总结](podcast/latent-space-inside-ode-podcast-中文总结.md) |
+| 2026-12-05 | Google DeepMind × **Alex Imas** | [AI, jobs and the future of the economy](https://www.youtube.com/watch?v=XIuZWuY_MB0) | Podcast | AI 经济学、就业 | [阅读总结](podcast/deepmind-podcast-ai-jobs-economy-podcast-中文总结.md) |
 | 2026-12-04 | VentureBeat × **MiniMax** | [MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips, with open weights to come](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come) | News | 大模型、国产算力 | [阅读总结](news/minimax-m4-中文总结.md) |
 | 2026-12-04 | CNA × **Mistral** | [Mistral unveils new AI model for car crash simulation](https://www.channelnewsasia.com/business/mistral-unveils-new-ai-model-car-crash-simulation-6602671) | News | 物理 AI、工业仿真 | [阅读总结](news/mistral-crashtral-中文总结.md) |
 | 2026-12-04 | TechCrunch × **Cognition** | [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/) | News | 融资、编程 Agent | [阅读总结](news/cognition-3b-78b-valuation-中文总结.md) |
@@ -1022,9 +1051,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 40 篇播客与访谈总结
+├── podcast/                  # 42 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 238 篇研究、产品、融资及行业新闻总结
+└── news/                     # 244 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
