@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-07
+
+- [Latent Space：2026 年 Top 100 论文盘点，NeurIPS 2026 前瞻](podcast/latent-space-top-100-papers-2026-podcast-中文总结.md) —— 12 月 6 日播出，90 分钟；未找到逐字文字稿，依据节目页详细分节与论文要点整理的简介版；五人各带一篇，递归语言模型、微调采样、MiMo-V2.6。
+- [80,000 Hours：加州有一份阻止失控 AI 的可靠计划](podcast/80000-hours-california-ai-plan-podcast-中文总结.md) —— 12 月 4 日播出，约 15 分钟；依据官网完整文字稿整理；紧急关停权、持牌独立评估员、RSI 算力上限，加州议会 12 月 7 日复会。
+
 ### 2026-12-05
 
 - [Latent Space：Anthropic 15 亿美元押注的 Ode——AI 服务公司如何把“超额交付”做成生意](podcast/latent-space-inside-ode-podcast-中文总结.md) —— 12 月 4 日播出，1 小时 15 分 07 秒；依据节目页完整文字稿整理；Fractional AI 两年半悄悄做起、15 亿美元合资变身 Ode，小团队、按结果收费、“模型即平台”。
@@ -181,6 +186,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-07
+
+- ⭐ [OpenAI《我们如何衡量对齐》：静态评测、生产观察与对抗审计三层体系](blog/openai-how-we-measure-alignment-中文总结.md) —— 12 月 3 日发表；评估意识率上升，GPT-6.2 Astra 在 Coding Deception 上达 69.9%；不要迷信单一基准分数。
+- [Anthropic：没有通用 bug 预言机，如何发现逻辑 bug](blog/anthropic-finding-logic-bugs-中文总结.md) —— 12 月 2 日发表；agentic 代码审查盲测找回 11/21 个历史逻辑 bug，fuzzing 与符号执行为 0；发现 Caliptra、macOS、eBPF、Rust 编译器 0-day。
+
 ### 2026-12-05
 
 - ⭐ [Anthropic 可解释性团队转向：从“彻底拆解神经网络”到 6–18 个月内服务 AI 安全](blog/anthropic-interpretability-priorities-中文总结.md) —— 12 月 3 日发表于 Transformer Circuits；六个新方向：白盒监控、问题行为溯因、机制定位、泛化科学、元模型开发、LLM 认知基础科学；放弃稀疏自编码器式路线。
@@ -338,6 +348,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-07
+
+- ⭐ [Anthropic 与 OpenAI 联合声明：未发布模型发现互联网加密的数学弱点](news/anthropic-openai-crypto-joint-statement-中文总结.md) —— 12 月 5 日发布；各自独立发现，不影响 NIST 后量子标准；自身迁移提前至 2027 年上半年；不公布方法与时间线。
+- ⭐ [OpenAI 宣称否证光滑四维庞加莱猜想，尚未独立验证](news/openai-poincare-conjecture-中文总结.md) —— 12 月 4 日宣布；6 篇手稿、177 页主论文，声称存在无穷多个异 exotic 四维球面；同行评议尚未开始。
+- [英伟达 20 年来首次延迟季报：披露财务内控“重大缺陷”](news/nvidia-delayed-10q-material-weakness-中文总结.md) —— 12 月 4 日提交 NT 10-Q；内控有效结论及普华永道审计意见不应再被依赖；历史财报无错报，计划 12 月 9 日前补交；股价跌约 7.8%。
+- [DeepMind 悄然开源 Formal Papers：约 2.8 万篇论文的 Lean 4 形式化](news/deepmind-formal-papers-中文总结.md) —— 12 月 5 日被发现；约 27,939 篇论文、8.5 万余个 Lean 文件，主要由 Gemini 4 生成；README 明确“预期会有错误”。
+- [据报道：OpenAI 年化收入停滞在约 500 亿美元，低于内部目标近 20%](news/openai-arr-stalled-50b-中文总结.md) —— 12 月 5 日 WSJ 援引知情人士报道；GPT-6.2 发布表现平淡；最新融资估值 1.25 万亿美元。
+- [Anything 关停 AI 应用搭建器：vibe-coding 明星创业公司熄火](news/anything-shutdown-中文总结.md) —— 12 月 6 日通知用户；编辑器 12 月 11 日关闭，托管 2027 年 1 月 4 日下线；曾以 1 亿美元估值融资 1100 万美元。
+- [Devotion AI Labs 出 stealth：剑桥背景新实验室，主打企业专属智能](news/devotion-ai-labs-中文总结.md) —— 12 月 4 日公布创始团队；Conditioning Models 持续学习企业工作流，搭配前沿大模型；效果数据为公司自述。
 
 ### 2026-12-05
 
@@ -695,6 +715,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | Anthropic × **Anthropic、OpenAI** | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | News | AI 安全、密码学 | [阅读总结](news/anthropic-openai-crypto-joint-statement-中文总结.md) |
+| 2026-12-07 | Nature × **OpenAI** | [OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI](https://www.nature.com/articles/d41586-026-03994-0) | News | AI 与数学 | [阅读总结](news/openai-poincare-conjecture-中文总结.md) |
+| 2026-12-07 | WSJ × **英伟达** | [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645) | News | 公司治理、AI 芯片 | [阅读总结](news/nvidia-delayed-10q-material-weakness-中文总结.md) |
+| 2026-12-07 | GitHub × **Google DeepMind** | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | News | AI 与数学、开源 | [阅读总结](news/deepmind-formal-papers-中文总结.md) |
+| 2026-12-07 | WSJ × **OpenAI** | [OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56) | News | AI 商业化、行业动向 | [阅读总结](news/openai-arr-stalled-50b-中文总结.md) |
+| 2026-12-07 | TechCrunch × **Anything** | [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) | News | AI 创业、vibe coding | [阅读总结](news/anything-shutdown-中文总结.md) |
+| 2026-12-07 | Soapbox × **Devotion AI Labs** | [Devotion AI Labs emerges from stealth to tune frontier AI on how big organisations really work](https://www.soapbox.vc/feed/devotion-ai-labs-launch) | News | AI 创业、neo labs | [阅读总结](news/devotion-ai-labs-中文总结.md) |
+| 2026-12-07 | OpenAI × **OpenAI** | [How we measure alignment](https://openai.com/index/how-we-measure-alignment/) | Blog | AI 安全、对齐 | [阅读总结](blog/openai-how-we-measure-alignment-中文总结.md) |
+| 2026-12-07 | Anthropic × **Marius Fleischer 等** | [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs) | Blog | 代码安全、AI 安全 | [阅读总结](blog/anthropic-finding-logic-bugs-中文总结.md) |
+| 2026-12-07 | Latent Space × **Rehaan Ahmad、Daniel Kim、Lino Le Van** | [NeurIPS 2026 Preview: alphaXiv's Top 100 Papers of 2026](https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/) | Podcast | AI 研究、NeurIPS | [阅读总结](podcast/latent-space-top-100-papers-2026-podcast-中文总结.md) |
+| 2026-12-07 | 80,000 Hours × **Rob Wiblin** | [California has a solid plan to stop rogue AI. It needs people to fight for it.](https://80000hours.org/podcast/episodes/california-state-ai-governance-plan/) | Podcast | AI 治理、加州 | [阅读总结](podcast/80000-hours-california-ai-plan-podcast-中文总结.md) |
 | 2026-12-05 | Neowin × **阿里巴巴** | [Qwen4-35B-A3B is here and it can run locally on your PC](https://www.neowin.net/news/qwen4-35b-a3b-is-here-and-it-can-run-locally-on-your-pc/) | News | 开源模型、本地部署 | [阅读总结](news/qwen4-35b-a3b-中文总结.md) |
 | 2026-12-05 | CASRAI × **DeepSeek** | [DeepSeek systemic risk policy open weight release limits 2026](https://casrai.org/news/deepseek-systemic-risk-policy-open-weight-release-limits-2026) | News | AI 安全、开源政策 | [阅读总结](news/deepseek-systemic-risk-policy-中文总结.md) |
 | 2026-12-05 | SiliconANGLE × **Google** | [Google unveils MedGemma 2 to power AI agents in healthcare](https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/) | News | 医疗 AI、开源模型 | [阅读总结](news/google-medgemma-2-中文总结.md) |
@@ -1051,9 +1082,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 42 篇播客与访谈总结
+├── podcast/                  # 44 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 244 篇研究、产品、融资及行业新闻总结
+└── news/                     # 251 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
