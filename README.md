@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-04
+
+- [Latent Space：AI 可能先学会“怎么做科学”，再学会“生物学本身”——对谈 Sri Kosuri 与 Octant](podcast/latent-space-sri-kosuri-octant-podcast-中文总结.md) —— 12 月 2 日播出，89 分钟；无官方完整文字稿，依据节目页话题大纲与 YouTube 视频介绍整理；预言机测试与 500 个设计周期。
+- [Practical AI #383：用“家里那套本地 AI”把量化讲到节日聚会上也能说明白](podcast/practical-ai-383-quantization-podcast-中文总结.md) —— 12 月 3 日播出，55 分钟；未找到完整文字稿，本稿为简介版；249 GB 的 Nemotron 3.5 Super VL 量化后 75.1 GB 塞进 128 GB 的 DGX Spark。
+
 ### 2026-12-03
 
 - [Latent Space：Gemini 4 如何让 DeepMind 重回前沿——对谈 Melvin Johnson 与 Omar Sanseviero](podcast/latent-space-gemini-4-podcast-中文总结.md) —— 12 月 1 日播出，29 分钟；依据节目页章节大纲与 YouTube 注释版视频整理，无逐字文字稿；代码 Agent 的关键指标是“可合并性”，10 万多名 Google 工程师在 Antigravity 里 dogfooding。
@@ -171,6 +176,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-04
+
+- ⭐ [Ai2 发布 Molmo 3：4B 参数的开源视觉语言模型，把 3D 空间理解做进小模型](blog/ai2-molmo-3-中文总结.md) —— 12 月 3 日发表；4B/8B 开源权重，Depth-Eval 83.0 超 Gemini 4 Argon 的 62.0；训练代码与 11 个新数据集发布时仍标注 forthcoming。
+- [EVA-Bench 走向多语言：英语高分掩盖了语音 Agent 的真实短板](blog/servicenow-eva-bench-multilingual-中文总结.md) —— 12 月 2 日发表；213 个企业场景扩展到 9 种语言，非英语准确性平均低 17 分；仅测 6 个系统、不含中文与阿拉伯语。
+
 ### 2026-12-03
 
 - [Ai2 发布 DR Tulu 2：4B 参数的开源深度研究智能体，靠仿真环境练出来](blog/ai2-dr-tulu-2-中文总结.md) —— 12 月 1 日发表；4B 参数无蒸馏，10 个基准 9 个刷新开源纪录，平均 49.3 分；仿真训练把搜索 API 成本从 4548 美元降至 17.52 美元。
@@ -318,6 +328,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-04
+
+- ⭐ [MiniMax 发布旗舰模型 M4：2.74 万亿参数，主打国产芯片高效推理](news/minimax-m4-中文总结.md) —— 12 月 3 日发布；针对昇腾 950DT 等国产芯片优化，单卡 1589 tokens/秒（公司自述），权重计划数周内开源。
+- [Mistral 发布首个物理基础模型 Crashtral：数秒预测整车碰撞变形](news/mistral-crashtral-中文总结.md) —— 12 月 3 日发布；基于 4 万次全车碰撞仿真训练，Stellantis 在评估，开放权重计划 2027 年 1 月。
+- ⭐ [Cognition 再融资超 30 亿美元，估值 780 亿美元](news/cognition-3b-78b-valuation-中文总结.md) —— 12 月 3 日宣布；年化收入 run rate 超 14 亿美元，2026 年累计融资超 60 亿美元；为 11 月 20 日洽谈报道的后续。
+- [Baseten 完成 30 亿美元 G 轮，估值 300 亿美元](news/baseten-3b-series-g-中文总结.md) —— 12 月 3 日宣布；Sands Capital 与 Altimeter 领投，收入 run rate 翻三倍；Cognition 是其客户。
+- [OpenAI 把常驻助手 Dots 推向全球 Plus 用户并进入欧洲](news/openai-dots-global-plus-中文总结.md) —— 12 月 2 日宣布；首次进入欧洲经济区、英国与瑞士；付费用户破 1 亿为“据报道”口径。
+- [NSA 呼吁立即转向后量子密码，八大科技公司联合背书](news/nsa-post-quantum-push-中文总结.md) —— 12 月 2 日发布；Anthropic 格密码论文为可能触发点（未获官方确认），CIRG 称对已部署标准实际影响目前很小。
 
 ### 2026-12-03
 
@@ -657,6 +676,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | VentureBeat × **MiniMax** | [MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips, with open weights to come](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come) | News | 大模型、国产算力 | [阅读总结](news/minimax-m4-中文总结.md) |
+| 2026-12-04 | CNA × **Mistral** | [Mistral unveils new AI model for car crash simulation](https://www.channelnewsasia.com/business/mistral-unveils-new-ai-model-car-crash-simulation-6602671) | News | 物理 AI、工业仿真 | [阅读总结](news/mistral-crashtral-中文总结.md) |
+| 2026-12-04 | TechCrunch × **Cognition** | [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/) | News | 融资、编程 Agent | [阅读总结](news/cognition-3b-78b-valuation-中文总结.md) |
+| 2026-12-04 | TechCrunch × **Baseten** | [Inference startup Baseten raises $3B at $30B valuation](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/) | News | 融资、推理基础设施 | [阅读总结](news/baseten-3b-series-g-中文总结.md) |
+| 2026-12-04 | UC Today × **OpenAI** | [OpenAI brings its proactive Dots assistants to ChatGPT Plus and the UK and EEA](https://www.uctoday.com/in-brief/openai-brings-its-proactive-dots-assistants-to-chatgpt-plus-and-the-uk-and-eea) | News | AI 助手、产品发布 | [阅读总结](news/openai-dots-global-plus-中文总结.md) |
+| 2026-12-04 | The Hacker News × **NSA** | [NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries](https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html) | News | AI 安全、密码学 | [阅读总结](news/nsa-post-quantum-push-中文总结.md) |
+| 2026-12-04 | Hugging Face × **Ai2** | [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) | Blog | 开源模型、3D 视觉 | [阅读总结](blog/ai2-molmo-3-中文总结.md) |
+| 2026-12-04 | Hugging Face × **ServiceNow-AI** | [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) | Blog | 语音 Agent、评测基准 | [阅读总结](blog/servicenow-eva-bench-multilingual-中文总结.md) |
+| 2026-12-04 | Latent Space × **Sri Kosuri** | [Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/) | Podcast | AI for Science、药物发现 | [阅读总结](podcast/latent-space-sri-kosuri-octant-podcast-中文总结.md) |
+| 2026-12-04 | Practical AI × **Daniel Whitenack、Chris Benson** | [AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party](https://changelog.com/practicalai/383) | Podcast | 量化、端侧 AI | [阅读总结](podcast/practical-ai-383-quantization-podcast-中文总结.md) |
 | 2026-12-03 | TechCrunch × **Discovery Loop** | [Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/) | News | 融资、AI for Science、Neo Lab | [阅读总结](news/discovery-loop-1-2b-seed-中文总结.md) |
 | 2026-12-03 | 9to5Google × **Google** | [Google announces Gemini 4 Live for Gemini Live, Android XR](https://9to5google.com/2026/12/02/gemini-4-live/) | News | 实时语音模型、翻译 | [阅读总结](news/google-gemini-4-live-中文总结.md) |
 | 2026-12-03 | TechCrunch × **AWS / Anthropic** | [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/) | News | 云计算、企业 AI、模型部署 | [阅读总结](news/aws-claude-onprem-中文总结.md) |
@@ -993,9 +1022,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 38 篇播客与访谈总结
+├── podcast/                  # 40 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 232 篇研究、产品、融资及行业新闻总结
+└── news/                     # 238 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
