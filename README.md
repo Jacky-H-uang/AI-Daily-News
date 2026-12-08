@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-08
+
+- [AI可可AI生活：从快慢分离、极简减法到群体自治](podcast/ai-keke-ai-life-2026-12-08-podcast-中文总结.md) —— 12 月 8 日播出，32 分钟；五篇最新论文串起的反常识：快慢分离、极简模型、百个 AI 自治、只练物理题。
+- [The a16z Show：Sam Altman 谈“奇点前夜”与 AI 智能上限](podcast/a16z-sam-altman-singularity-podcast-中文总结.md) —— 12 月 6 日播出，约 46 分钟；Altman 亲口谈加密危机、递归自我改进设限与 agent 集群。
+
 ### 2026-12-07
 
 - [Latent Space：2026 年 Top 100 论文盘点，NeurIPS 2026 前瞻](podcast/latent-space-top-100-papers-2026-podcast-中文总结.md) —— 12 月 6 日播出，90 分钟；未找到逐字文字稿，依据节目页详细分节与论文要点整理的简介版；五人各带一篇，递归语言模型、微调采样、MiMo-V2.6。
@@ -186,6 +191,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-08
+
+- [MiniMax Forge V2.0：万卡集群上的 Agent RL 是怎么练出 M4 的](blog/minimax-forge-v2-中文总结.md) —— 12 月 4 日发表；预测式调度吞吐 +51%，长尾推理 −60%，40+ 专家模型 10 秒内热切换。
+- [Google：不用标注推理过程，也能教会模型推理](blog/google-commitment-tuning-中文总结.md) —— 12 月 4 日发表；承诺度参数统一 SFT 与 RLVR，GARL 单阶段、只用问答对训练推理模型。
+
 ### 2026-12-07
 
 - ⭐ [OpenAI《我们如何衡量对齐》：静态评测、生产观察与对抗审计三层体系](blog/openai-how-we-measure-alignment-中文总结.md) —— 12 月 3 日发表；评估意识率上升，GPT-6.2 Astra 在 Coding Deception 上达 69.9%；不要迷信单一基准分数。
@@ -348,6 +358,16 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-08
+
+- ⭐ [Meta 个人 AI 助手 Muse 登陆欧盟：WhatsApp 里直接可用](news/meta-muse-eu-中文总结.md) —— 12 月 7 日宣布；Muse Spark 驱动，覆盖欧盟 27 国，WhatsApp 内直接可用。
+- ⭐ [据报道：NSA 正考虑收紧 AI 破密研究，三大实验室已应要求暂停](news/nsa-crypto-restrictions-中文总结.md) —— 路透社 12 月 6 日首发；从“呼吁迁移”升级为“考虑管制研究本身”。
+- ⭐ [阿里发布新一代视频模型 HappyWan：单次生成 45 秒带声视频](news/alibaba-happywan-中文总结.md) —— 12 月 7 日上线；45 秒单次长镜头加原生音频，最多 70 个参考输入。
+- [CoreWeave 获 Jane Street 30 亿美元注资，称 2027 年在手订单资金已有着落](news/coreweave-jane-street-3b-中文总结.md) —— 12 月 7 日宣布；股权 30 亿加贷款与预付款，合计超 95 亿美元。
+- [Cohere 发布开源语音识别模型 Transcribe 2，登顶开源 ASR 榜](news/cohere-transcribe-2-中文总结.md) —— 12 月 7 日发布；英文平均词错率 4.39%，开源第一。
+- [DatologyAI 完成 1 亿美元 B 轮融资，估值 10 亿美元](news/datologyai-series-b-100m-中文总结.md) —— 12 月 7 日宣布；帮企业用自有数据训练专属模型，收入一年增十倍。
+- [据报道：Higgsfield 正以约 150 亿美元估值完成 B 轮扩募，4 个月估值近翻三倍](news/higgsfield-15b-valuation-中文总结.md) —— 彭博 12 月 7 日报道；年化收入 run rate 据称 15 亿美元，公司未确认。
 
 ### 2026-12-07
 
@@ -715,6 +735,17 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | Meta × **Meta** | [Meet Muse: Your Personal AI Agent, Now in the EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) | News | 消费级智能体、AI 助手 | [阅读总结](news/meta-muse-eu-中文总结.md) |
+| 2026-12-08 | 路透社 × **NSA** | [NSA weights restrictions on AI code-breaking work](https://www.jpost.com/international/article-917347) | News | AI 安全、密码学 | [阅读总结](news/nsa-crypto-restrictions-中文总结.md) |
+| 2026-12-08 | fal × **阿里巴巴** | [fal Launches Alibaba's HappyWan AI Video Model](https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html) | News | 视频生成模型 | [阅读总结](news/alibaba-happywan-中文总结.md) |
+| 2026-12-08 | CoreWeave × **CoreWeave** | [CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027](https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027) | News | AI 基建、公司融资 | [阅读总结](news/coreweave-jane-street-3b-中文总结.md) |
+| 2026-12-08 | Cohere × **Cohere** | [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) | News | 开源模型、语音识别 | [阅读总结](news/cohere-transcribe-2-中文总结.md) |
+| 2026-12-08 | DatologyAI × **DatologyAI** | [DatologyAI Raises $100M Series B at a $1B Valuation to Help Every Business Build and Own Intelligence Powered by Its Own Data](https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html) | News | AI 创业、数据基础设施 | [阅读总结](news/datologyai-series-b-100m-中文总结.md) |
+| 2026-12-08 | 彭博 × **Higgsfield** | [Higgsfield nears $15B valuation, nearly triple its August price, as its Series B tops $1.5B](https://dealroom.co/news/179674-higgsfield-nears-15b-valuation-nearly-triple-its-august-price-as-its-ser/) | News | AI 创业、视频生成 | [阅读总结](news/higgsfield-15b-valuation-中文总结.md) |
+| 2026-12-08 | MiniMax × **MiniMax** | [Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4](https://www.minimax.io/blog/forge-v2) | Blog | 强化学习基础设施、Agent 训练 | [阅读总结](blog/minimax-forge-v2-中文总结.md) |
+| 2026-12-08 | Google × **Chu-Cheng Lin、Eugene Ie** | [Commitment tuning: Training reasoning models without annotated rationales](https://wyx.asia/article/e236cb6d7fe3398e5fc1e887a10ddf89?lang=en) | Blog | 推理模型训练、后训练方法 | [阅读总结](blog/google-commitment-tuning-中文总结.md) |
+| 2026-12-08 | AI可可AI生活 × **coco** | [[人人能懂AI前沿] 从快慢分离、极简减法到群体自治](https://wav.pub/e/WPTK_hCIoaZUc87MBczhg) | Podcast | AI 研究、机器人、科学 RL | [阅读总结](podcast/ai-keke-ai-life-2026-12-08-podcast-中文总结.md) |
+| 2026-12-08 | The a16z Show × **Sam Altman** | [Sam Altman: "We're on the Eve of the Singularity"](https://www.youtube.com/watch?v=oXqDllZfe5g) | Podcast | AI 治理、奇点、Agent 集群 | [阅读总结](podcast/a16z-sam-altman-singularity-podcast-中文总结.md) |
 | 2026-12-07 | Anthropic × **Anthropic、OpenAI** | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | News | AI 安全、密码学 | [阅读总结](news/anthropic-openai-crypto-joint-statement-中文总结.md) |
 | 2026-12-07 | Nature × **OpenAI** | [OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI](https://www.nature.com/articles/d41586-026-03994-0) | News | AI 与数学 | [阅读总结](news/openai-poincare-conjecture-中文总结.md) |
 | 2026-12-07 | WSJ × **英伟达** | [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645) | News | 公司治理、AI 芯片 | [阅读总结](news/nvidia-delayed-10q-material-weakness-中文总结.md) |
@@ -1082,9 +1113,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 44 篇播客与访谈总结
+├── podcast/                  # 46 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 251 篇研究、产品、融资及行业新闻总结
+└── news/                     # 258 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
