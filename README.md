@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-09
+
+- [TWIML AI Podcast 第 788 期：AI 视频生成的“注意力税”](podcast/twiml-788-attention-tax-podcast-中文总结.md) —— 12 月 8 日播出，约 63 分钟；依据 YouTube 自动生成文字稿全文整理；Wan 14B 超 86% 算力耗在自注意力上，5B 模型搬上手机 20 秒生成片段。
+- [The a16z Show：Databricks CEO Ali Ghodsi 谈“AI 在管理我”](podcast/a16z-databricks-ghodsi-podcast-中文总结.md) —— 12 月 7 日播出，约 23 分钟；未取得官方逐字文字稿，依据公开摘要与部分文字稿整理；企业 AI 的瓶颈是上下文不是智能。
+
 ### 2026-12-08
 
 - [AI可可AI生活：从快慢分离、极简减法到群体自治](podcast/ai-keke-ai-life-2026-12-08-podcast-中文总结.md) —— 12 月 8 日播出，32 分钟；五篇最新论文串起的反常识：快慢分离、极简模型、百个 AI 自治、只练物理题。
@@ -191,6 +196,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-09
+
+- ⭐ [给 Agent 松绑：Anthropic 复盘 9 类正在拖累 Claude 的 Harness 反模式](blog/anthropic-unhobbling-agent-harnesses-中文总结.md) —— 12 月 8 日发表；逐调用审查 +89% 成本，删 80% 系统提示无损失，费马大定理形式化胜过专用平台。
+- [Codex 追踪 NemesIIS：AI 如何把一次严重漏洞响应变成跨产品的协同作战](blog/openai-vulnerability-response-codex-中文总结.md) —— 12 月 8 日发表；CVE-2026-142748、CVSS 9.8，12 月 2 日上报微软、12 月 8 日补丁。
+
 ### 2026-12-08
 
 - [MiniMax Forge V2.0：万卡集群上的 Agent RL 是怎么练出 M4 的](blog/minimax-forge-v2-中文总结.md) —— 12 月 4 日发表；预测式调度吞吐 +51%，长尾推理 −60%，40+ 专家模型 10 秒内热切换。
@@ -358,6 +368,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-09
+
+- ⭐ [Google 发布 Nano Banana 3：点选单个物体精修，图片拆图层、可编辑 SVG](news/nano-banana-3-中文总结.md) —— 12 月 8 日发布；透明背景、1K/2K 原生可放大至 4K/8K，SynthID 与 C2PA 全覆盖。
+- ⭐ [World Labs 发布世界模型 Atlas 技术报告：一个模型统一生成与重建，承诺 2027 年初开源](news/worldlabs-atlas-tech-report-中文总结.md) —— 12 月 8 日发布；14B 参数自回归扩散，RICE 相机编码，2 张照片重建场景。
+- [机器人数据初创 Mecka 完成 1.26 亿美元 C 轮，估值 14 亿美元，距上轮仅两个月](news/mecka-series-c-126m-中文总结.md) —— 12 月 8 日宣布；Lightspeed 领投，卖第一人称视频与触觉手套采集的机器人训练数据。
+- [Agent 安全初创 Formal 完成 3500 万美元 A 轮，a16z 领投：给 AI agent 的权限上“网络层刹车”](news/formal-series-a-35m-中文总结.md) —— 12 月 8 日宣布；可编程代理在网络层强制最小权限，客户包括 Cursor、Notion。
+- [Meta 发布 Muse Ember 1.1：小模型更聪明还便宜 43%，但幻觉率也在上升](news/meta-muse-ember-1-1-中文总结.md) —— 12 月 8 日发布；智能指数 40.8、每任务 0.077 美元，独立测试幻觉率升至 24.2%。
+- [Anthropic 为部分 Claude Enterprise 组织测试 Auto 模型路由：不用再手动选模型](news/anthropic-auto-router-enterprise-中文总结.md) —— 12 月 7 日内测；读首条消息自动路由到 Opus/Sonnet/Haiku 5.5，不收路由费。
 
 ### 2026-12-08
 
@@ -735,6 +754,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | Google × **Google** | [Introducing Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | News | 图像生成模型 | [阅读总结](news/nano-banana-3-中文总结.md) |
+| 2026-12-09 | World Labs × **World Labs** | [Atlas: Autoregressive View Synthesis from Reconstruction to Generation](https://worldlabs.ai/blog/atlas-paper) | News | 世界模型、3D 重建 | [阅读总结](news/worldlabs-atlas-tech-report-中文总结.md) |
+| 2026-12-09 | TechCrunch × **Mecka** | [Robotics startup Mecka raises $126M at $1.4B valuation, just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/) | News | AI 创业、机器人数据 | [阅读总结](news/mecka-series-c-126m-中文总结.md) |
+| 2026-12-09 | TechCrunch × **Formal** | [A crypto wunderkind raised $35M from a16z, Thrive to solve AI's fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/) | News | AI 创业、Agent 安全 | [阅读总结](news/formal-series-a-35m-中文总结.md) |
+| 2026-12-09 | Artificial Analysis × **Meta** | [Muse Ember 1.1](https://artificialanalysis.ai/articles/muse-ember-1-1) | News | 大模型发布、智能体 | [阅读总结](news/meta-muse-ember-1-1-中文总结.md) |
+| 2026-12-09 | TestingCatalog × **Anthropic** | [Anthropic tests auto router for Claude Enterprise in private beta](https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/) | News | 模型路由、企业 AI | [阅读总结](news/anthropic-auto-router-enterprise-中文总结.md) |
+| 2026-12-09 | Anthropic × **Lance Martin** | [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses) | Blog | Agent 工程、Harness 设计 | [阅读总结](blog/anthropic-unhobbling-agent-harnesses-中文总结.md) |
+| 2026-12-09 | OpenAI × **OpenAI** | [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) | Blog | AI 安全、漏洞响应 | [阅读总结](blog/openai-vulnerability-response-codex-中文总结.md) |
+| 2026-12-09 | TWIML AI Podcast × **Mohsen Ghafoorian** | [The Hidden Attention Tax in AI Video Generation](https://twimlai.com/go/788) | Podcast | 视频生成、模型效率 | [阅读总结](podcast/twiml-788-attention-tax-podcast-中文总结.md) |
+| 2026-12-09 | The a16z Show × **Ali Ghodsi** | [Databricks CEO Ali Ghodsi: "AI Kind of Manages Me"](https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W) | Podcast | 企业 AI、Agent | [阅读总结](podcast/a16z-databricks-ghodsi-podcast-中文总结.md) |
 | 2026-12-08 | Meta × **Meta** | [Meet Muse: Your Personal AI Agent, Now in the EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/) | News | 消费级智能体、AI 助手 | [阅读总结](news/meta-muse-eu-中文总结.md) |
 | 2026-12-08 | 路透社 × **NSA** | [NSA weights restrictions on AI code-breaking work](https://www.jpost.com/international/article-917347) | News | AI 安全、密码学 | [阅读总结](news/nsa-crypto-restrictions-中文总结.md) |
 | 2026-12-08 | fal × **阿里巴巴** | [fal Launches Alibaba's HappyWan AI Video Model](https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html) | News | 视频生成模型 | [阅读总结](news/alibaba-happywan-中文总结.md) |
