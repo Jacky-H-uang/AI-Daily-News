@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-10
+
+- [硅谷101 E264｜密码破译、模型成精、操控人类，聊聊 AI 安全与人机共存的未来](podcast/guigu101-e264-ai-safety-podcast-中文总结.md) —— 12 月 7 日播出，约 100 分钟；未找到完整文字稿，依据节目简介与时间戳大纲整理的简介版；模型“装傻藏拙”、安全窗口只剩 1–2 年。
+- [Latent Space：智能体商业的现实检验——Apify CEO 谈“让 AI 自己花钱还早得很”](podcast/latent-space-agentic-commerce-podcast-中文总结.md) —— 12 月 8 日播出，约 25–30 分钟；依据节目页章节摘要整理；x402 月交易量约 150 万美元、MPP 仅约 1500 美元，护城河在网络而非代码。
+
 ### 2026-12-09
 
 - [TWIML AI Podcast 第 788 期：AI 视频生成的“注意力税”](podcast/twiml-788-attention-tax-podcast-中文总结.md) —— 12 月 8 日播出，约 63 分钟；依据 YouTube 自动生成文字稿全文整理；Wan 14B 超 86% 算力耗在自注意力上，5B 模型搬上手机 20 秒生成片段。
@@ -196,6 +201,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-10
+
+- ⭐ [预训练数据正在悄悄教坏模型：Anthropic 对齐团队的长文复盘](blog/anthropic-pretraining-misalignment-中文总结.md) —— 12 月 9 日发表；自发失齐、后门触发符“I HATE YOU”、虚构牛津研究被当真，生产模型仍有约 16%。
+- [OpenAI 首次公布一次 ChatGPT 查询的水电账单：中位数 0.33 瓦时、一粒芝麻大的水](blog/openai-water-electricity-中文总结.md) —— 12 月 9 日发表；中位数 0.33 Wh、0.002 mL，平均数高得多，附 18 页技术报告。
+
 ### 2026-12-09
 
 - ⭐ [给 Agent 松绑：Anthropic 复盘 9 类正在拖累 Claude 的 Harness 反模式](blog/anthropic-unhobbling-agent-harnesses-中文总结.md) —— 12 月 8 日发表；逐调用审查 +89% 成本，删 80% 系统提示无损失，费马大定理形式化胜过专用平台。
@@ -368,6 +378,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-10
+
+- ⭐ [Exa 获 5 亿美元 D 轮，估值 70 亿美元：给智能体造的搜索引擎 7 个月估值翻 3 倍](news/exa-series-d-500m-中文总结.md) —— 12 月 9 日宣布；Menlo 领投，ARR 超 1 亿美元（公司自述），使命升级为“整理全世界的信息”。
+- ⭐ [新实验室 World Mechanics 亮相，a16z 领投 3000 万美元 Pre-Seed：给物理 AI 做“可解释性”](news/world-mechanics-pre-seed-30m-中文总结.md) —— 12 月 9 日成立；创始人来自 Meta FAIR 与 Anthropic，公共利益公司，2027 年初在蒙特利尔开办公室。
+- [Google 企业版 Gemini Agent 全球上线：同一平台里能跑 Claude 和 OpenAI 的模型](news/google-gemini-agent-enterprise-中文总结.md) —— 12 月 9 日发布；Claude Opus/Sonnet 5.5 即日接入，OpenAI 模型下周预览；另有 minis 子智能体。
+- [Niantic Spatial 发布物理 AI 基础模型 Vega：把真实世界变成米级精度的 3D 地图](news/niantic-spatial-vega-中文总结.md) —— 12 月 8 日发布；重建快 15 倍、城市级快 500 倍，2027 年 1 月全面上线。
+- [面壁智能 MiniCPM5 获 CMO 金牌认证，成首个 IMO+CMO 双金牌端侧模型](news/minicpm5-cmo-gold-中文总结.md) —— 12 月 9 日宣布；CMO 123/126 分官方金牌，IMO 32/42 分为公司自测；15B 总参数、2.5B 激活。
+- [Claude 帮博士生 5 小时内发现一颗矮行星候选体](news/claude-dwarf-planet-中文总结.md) —— 12 月 8 日发布；多伦多大学博士生用 Claude Fable 5.2 搜索 TESS 档案，MIT 团队独立发现同一天体。
 
 ### 2026-12-09
 
@@ -754,6 +773,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | TechCrunch × **Exa** | [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/) | News | AI 创业、智能体搜索 | [阅读总结](news/exa-series-d-500m-中文总结.md) |
+| 2026-12-10 | PR Newswire × **World Mechanics** | [World Mechanics Launches with $30M pre-seed led by a16z to Reverse Engineer AI's Black Box in the Physical World](https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html) | News | AI 创业、Neo Lab、物理 AI | [阅读总结](news/world-mechanics-pre-seed-30m-中文总结.md) |
+| 2026-12-10 | Google × **Google** | [Gemini agent for business expands globally](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) | News | 企业 AI、智能体 | [阅读总结](news/google-gemini-agent-enterprise-中文总结.md) |
+| 2026-12-10 | Business Wire × **Niantic Spatial** | [Niantic Spatial Introduces Vega, Its Foundation Model for Physical AI](https://www.businesswire.com/news/home/20261208308807/en/Niantic-Spatial-Introduces-Vega-Its-Foundation-Model-for-Physical-AI) | News | 物理 AI、空间智能 | [阅读总结](news/niantic-spatial-vega-中文总结.md) |
+| 2026-12-10 | GlobeNewswire × **ModelBest** | [ModelBest's MiniCPM5-15B-A2.5B Earns Official Gold-Medal Certification at China's National Math Olympiad](https://www.globenewswire.com/news-release/2026/12/09/3418146/0/en/modelbest-s-minicpm5-15b-a2-5b-earns-official-gold-medal-certification-at-china-s-national-math-olympiad-becoming-the-first-on-device-model-to-reach-gold-level-at-both-imo-and-cmo.html) | News | 开源模型、数学推理 | [阅读总结](news/minicpm5-cmo-gold-中文总结.md) |
+| 2026-12-10 | Anthropic × **Nolan Koblischke** | [Using Claude to find a new dwarf planet candidate in public telescope data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) | News | AI for Science、天文 | [阅读总结](news/claude-dwarf-planet-中文总结.md) |
+| 2026-12-10 | Anthropic × **Jacob Goldman-Wetzler** | [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) | Blog | AI 安全、对齐研究 | [阅读总结](blog/anthropic-pretraining-misalignment-中文总结.md) |
+| 2026-12-10 | OpenAI × **OpenAI** | [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use) | Blog | AI 能耗、技术报告 | [阅读总结](blog/openai-water-electricity-中文总结.md) |
+| 2026-12-10 | 硅谷101 × **泓君** | [E264｜密码破译、模型成精、操控人类，聊聊 AI 安全与人机共存的未来](https://www.xiaoyuzhoufm.com/episode/6b173afb3138cd2cca58cccd) | Podcast | AI 安全、密码学 | [阅读总结](podcast/guigu101-e264-ai-safety-podcast-中文总结.md) |
+| 2026-12-10 | Latent Space × **Jan Čurn** | [The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://www.soundcast.cc/shows/latent-space-the-ai-engineer-podcast/the-state-of-agentic-commerce-jan-curn-ceo-of-apify) | Podcast | 智能体商业、工具市场 | [阅读总结](podcast/latent-space-agentic-commerce-podcast-中文总结.md) |
 | 2026-12-09 | Google × **Google** | [Introducing Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | News | 图像生成模型 | [阅读总结](news/nano-banana-3-中文总结.md) |
 | 2026-12-09 | World Labs × **World Labs** | [Atlas: Autoregressive View Synthesis from Reconstruction to Generation](https://worldlabs.ai/blog/atlas-paper) | News | 世界模型、3D 重建 | [阅读总结](news/worldlabs-atlas-tech-report-中文总结.md) |
 | 2026-12-09 | TechCrunch × **Mecka** | [Robotics startup Mecka raises $126M at $1.4B valuation, just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/) | News | AI 创业、机器人数据 | [阅读总结](news/mecka-series-c-126m-中文总结.md) |
@@ -1142,9 +1171,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 48 篇播客与访谈总结
+├── podcast/                  # 50 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 264 篇研究、产品、融资及行业新闻总结
+└── news/                     # 270 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
