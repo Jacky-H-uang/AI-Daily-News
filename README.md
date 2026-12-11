@@ -3,32 +3,9 @@
 </p>
 
 <p align="center">
-  每日 AI 新闻、深度博客与播客的中文总结，每周一至周六更新。
+  <a href="https://jacky-h-uang.github.io/AI-Daily-News/"><img src="https://img.shields.io/badge/%E7%BD%91%E9%A1%B5%E7%89%88-007AFF?style=for-the-badge&amp;logo=safari&amp;logoColor=white" alt="网页版"></a>
+  <a href="ARCHIVE.md"><img src="https://img.shields.io/badge/%E5%AE%8C%E6%95%B4%E5%BD%92%E6%A1%A3-1F2937?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="完整归档"></a>
+  <a href="https://github.com/Jacky-H-uang/AI-Daily-News/stargazers"><img src="https://img.shields.io/github/stars/Jacky-H-uang/AI-Daily-News?style=for-the-badge" alt="GitHub stars"></a>
 </p>
 
-<p align="center">
-  <a href="https://jacky-h-uang.github.io/AI-Daily-News/">网页版</a> ·
-  <a href="ARCHIVE.md">完整归档</a> ·
-  <a href="podcast/">播客</a> ·
-  <a href="blog/">博客</a> ·
-  <a href="news/">新闻</a>
-</p>
-
----
-
-## 这是什么
-
-AI Daily News 每天精选值得读的 AI 动态，写成中文总结。
-
-## 里面有什么
-
-- **新闻** — 大模型、产品发布、研究进展与行业动向，存在 `news/`。
-- **博客** — 值得精读的深度长文，存在 `blog/`。
-- **播客** — 中外播客节目的中文总结，存在 `podcast/`。
-
-每篇总结只保留一份。
-
-## 怎么看
-
-- 按天浏览：打开[网页版](https://jacky-h-uang.github.io/AI-Daily-News/)，卡片上有核心结论，点开可全屏阅读。
-- 查全部文章：看[完整归档](ARCHIVE.md)，按分类与日期索引。
+<p align="center"><sub>每周一至周六更新 · 内容只保留一份，存在对应分类文件夹。</sub></p>
