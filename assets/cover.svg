@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-label="AI Daily News — 每日 AI 新闻、深度博客与播客中文总结">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#f6f9fd"/>
+      <stop offset="1" stop-color="#eef3fb"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#dbeafe" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#dbeafe" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="480" fill="url(#bg)"/>
+  <ellipse cx="1310" cy="240" rx="420" ry="300" fill="url(#glow)"/>
+
+  <!-- subtle particle network, right side -->
+  <g stroke="#93c5fd" stroke-width="1" opacity="0.55">
+    <line x1="1080" y1="80" x2="1230" y2="55"/>
+    <line x1="1230" y1="55" x2="1390" y2="95"/>
+    <line x1="1390" y1="95" x2="1520" y2="170"/>
+    <line x1="1390" y1="95" x2="1500" y2="110"/>
+    <line x1="1520" y1="170" x2="1470" y2="290"/>
+    <line x1="1470" y1="290" x2="1410" y2="350"/>
+    <line x1="1410" y1="350" x2="1540" y2="420"/>
+    <line x1="1230" y1="55" x2="1330" y2="230"/>
+    <line x1="1390" y1="95" x2="1330" y2="230"/>
+    <line x1="1080" y1="80" x2="1180" y2="200"/>
+    <line x1="1180" y1="200" x2="1330" y2="230"/>
+    <line x1="1180" y1="200" x2="1070" y2="320"/>
+    <line x1="1070" y1="320" x2="1240" y2="380"/>
+    <line x1="1240" y1="380" x2="1410" y2="350"/>
+    <line x1="1070" y1="320" x2="1150" y2="430"/>
+    <line x1="1240" y1="380" x2="1150" y2="430"/>
+    <line x1="1150" y1="430" x2="1360" y2="440"/>
+    <line x1="1360" y1="440" x2="1540" y2="420"/>
+    <line x1="1330" y1="230" x2="1240" y2="380"/>
+    <line x1="1330" y1="230" x2="1470" y2="290"/>
+  </g>
+  <circle cx="1330" cy="240" r="150" fill="none" stroke="#dbeafe" stroke-width="1.5"/>
+  <circle cx="1330" cy="240" r="95" fill="none" stroke="#dbeafe" stroke-width="1.5"/>
+  <g>
+    <circle cx="1080" cy="80" r="5" fill="#2563eb"/>
+    <circle cx="1230" cy="55" r="4" fill="#60a5fa"/>
+    <circle cx="1390" cy="95" r="6" fill="#2563eb"/>
+    <circle cx="1520" cy="170" r="4" fill="#93c5fd"/>
+    <circle cx="1470" cy="290" r="5" fill="#7c3aed"/>
+    <circle cx="1330" cy="230" r="6" fill="#2563eb"/>
+    <circle cx="1180" cy="200" r="4" fill="#60a5fa"/>
+    <circle cx="1070" cy="320" r="4" fill="#93c5fd"/>
+    <circle cx="1240" cy="380" r="5" fill="#60a5fa"/>
+    <circle cx="1410" cy="350" r="4" fill="#2563eb"/>
+    <circle cx="1540" cy="420" r="4" fill="#93c5fd"/>
+    <circle cx="1150" cy="430" r="4" fill="#60a5fa"/>
+    <circle cx="1360" cy="440" r="5" fill="#7c3aed"/>
+    <circle cx="1500" cy="110" r="4" fill="#60a5fa"/>
+  </g>
+
+  <!-- title block, left side -->
+  <rect x="88" y="118" width="64" height="10" rx="5" fill="url(#accent)"/>
+  <text x="88" y="228" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="-1" fill="#0f172a"><tspan fill="#2563eb">AI</tspan> Daily News</text>
+  <text x="90" y="292" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="32" font-weight="400" fill="#475569">每日 AI 新闻 · 深度博客 · 播客中文总结</text>
+  <text x="90" y="348" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" letter-spacing="2" fill="#94a3b8">每周一至周六更新</text>
+</svg>

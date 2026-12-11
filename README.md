@@ -1,8 +1,10 @@
-# Awesome AI Daily
+![AI Daily News](assets/cover.svg)
 
 > 收集并整理 AI 技术专家、研究者、Neo Labs 与初创团队的播客、博客和新闻。
 >
 > README 只负责索引；每篇总结只保留一份，存放在对应分类文件夹中。
+
+🌐 网页版：[https://jacky-h-uang.github.io/AI-Daily-News/](https://jacky-h-uang.github.io/AI-Daily-News/) · 📚 分类：[播客](#podcast) / [博客](#blog) / [新闻](#startup--neo-lab-news)
 
 ## 目录
 
