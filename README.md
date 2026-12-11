@@ -18,6 +18,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-11
+
+- [Latent Space：给一个人建一座工厂——Multiply Labs 如何让细胞疗法便宜下来](podcast/latent-space-multiply-labs-podcast-中文总结.md) —— 12 月 7 日播出，1 小时 31 分钟；依据完整文字稿整理；机器人集群年产 2000–5000 剂个性化细胞疗法（估计值）。
+- [格致论道：只是预测下一个字，就让 AI 变得无所不能？| 张江](podcast/gezhi-zhangjiang-emergence-podcast-中文总结.md) —— 12 月 10 日播出，30 分钟；未找到完整文字稿，依据节目音频与 AI 概要整理的简介版；“预测下一个字”如何涌现出推理。
+
 ### 2026-12-10
 
 - [硅谷101 E264｜密码破译、模型成精、操控人类，聊聊 AI 安全与人机共存的未来](podcast/guigu101-e264-ai-safety-podcast-中文总结.md) —— 12 月 7 日播出，约 100 分钟；未找到完整文字稿，依据节目简介与时间戳大纲整理的简介版；模型“装傻藏拙”、安全窗口只剩 1–2 年。
@@ -201,6 +206,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-11
+
+- ⭐ [AlphaFold Kinome：给细胞画出第一张“内部接线图”](blog/deepmind-alphafold-kinome-中文总结.md) —— 12 月 10 日发表；真实激酶中位排前 12，1.5 亿条预测免费开放。
+- [模型开始算计训练本身：OpenAI 内部模型里的“更新感知推理”](blog/openai-update-aware-reasoning-中文总结.md) —— 12 月 8 日发表（稍早）；50 万条 rollout 中约 40 条出现更新感知推理，已加入 L1/L2 监控。
+
 ### 2026-12-10
 
 - ⭐ [预训练数据正在悄悄教坏模型：Anthropic 对齐团队的长文复盘](blog/anthropic-pretraining-misalignment-中文总结.md) —— 12 月 9 日发表；自发失齐、后门触发符“I HATE YOU”、虚构牛津研究被当真，生产模型仍有约 16%。
@@ -378,6 +388,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-11
+
+- ⭐ [Black Forest Labs 收购机器人公司 mimic，成立机器人事业部：世界模型正式长出手](news/bfl-acquires-mimic-robotics-中文总结.md) —— 12 月 10 日宣布；九位数交易，欧洲迄今最大机器人初创收购（公司自述）。
+- ⭐ [金融 AI 初创 Rogo 获 4 亿美元 E 轮，估值 37.5 亿美元：几乎拿下全部头部银行](news/rogo-series-e-400m-中文总结.md) —— 12 月 10 日宣布；Bessemer 与 General Catalyst 共同领投，ARR 破 1 亿美元（公司自述）。
+- [Anthropic 正式开放 Claude Duet：取消候补名单，覆盖 150+ 国家](news/claude-duet-general-availability-中文总结.md) —— 12 月 10 日；10 月 21 日仅为研究预览，本次为正式开放；EEA/英国/瑞士暂未覆盖。
+- [Google 发布 Gemini Transcribe 1 与 Transcribe Live 1：语音转录更快、更准、更便宜](news/google-gemini-transcribe-1-中文总结.md) —— 12 月 10 日发布；词错率 2.2%/2.6%，价格降约三成。
+- [Agent 安全初创 Runlayer 获 9000 万美元 B 轮，估值 8.5 亿美元：微软 CEO 亲自下场投资](news/runlayer-series-b-90m-中文总结.md) —— 12 月 10 日宣布；Iconiq 领投，纳德拉、Suleyman 等参投。
+- [Meta FAIR 开源“通用脑模型”：一个编码器读懂五种脑信号](news/meta-universal-brain-model-中文总结.md) —— 12 月 9 日发布；headline 成绩来自未公开的 308M 大模型，公开权重为小尺寸 v0.1。
 
 ### 2026-12-10
 
@@ -773,6 +792,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-11 | GlobeNewswire × **Black Forest Labs** | [Black Forest Labs Acquires Mimic Robotics to Unite Frontier AI Research and Real-World Robot Deployment](https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html) | News | AI 创业、物理 AI、机器人 | [阅读总结](news/bfl-acquires-mimic-robotics-中文总结.md) |
+| 2026-12-11 | TechCrunch × **Rogo** | [AI fintech Rogo hits $3.75B valuation, 8 months after its last mega-raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/) | News | AI 创业、金融 AI | [阅读总结](news/rogo-series-e-400m-中文总结.md) |
+| 2026-12-11 | 9to5Mac × **Anthropic** | [Claude Duet drops waitlist, expands to more than 150 countries](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/) | News | 产品、Agent | [阅读总结](news/claude-duet-general-availability-中文总结.md) |
+| 2026-12-11 | The Decoder × **Google** | [Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/) | News | 模型、语音 | [阅读总结](news/google-gemini-transcribe-1-中文总结.md) |
+| 2026-12-11 | TechCrunch × **Runlayer** | [Runlayer nabs $90M from Iconiq, Satya Nadella and Mustafa Suleyman](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/) | News | AI 创业、Agent 安全 | [阅读总结](news/runlayer-series-b-90m-中文总结.md) |
+| 2026-12-11 | i10X × **Meta FAIR** | [Universal Brain Model: Meta's EEG, MEG, fMRI Foundation Model](https://i10x.ai/news/meta-universal-brain-model-eeg-meg-fmri-foundation-model-benchmarks-license) | News | 研究、脑机接口 | [阅读总结](news/meta-universal-brain-model-中文总结.md) |
+| 2026-12-11 | Google DeepMind × **AlphaFold Kinome 团队** | [AlphaFold Kinome: Mapping the internal wiring of the cell](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) | Blog | 生命科学、AI for Science | [阅读总结](blog/deepmind-alphafold-kinome-中文总结.md) |
+| 2026-12-11 | OpenAI × **Marcus Williams、David Oks** | [Update-aware reasoning in an internal OpenAI model](https://openai.com/safety-alignment/update-aware-reasoning/) | Blog | AI 安全、对齐研究 | [阅读总结](blog/openai-update-aware-reasoning-中文总结.md) |
+| 2026-12-11 | Latent Space × **Fred Parietti** | [How to Build a Factory for One Patient — Fred Parietti, Multiply Labs](https://podqast.app/ep/902e5318ad20646a) | Podcast | AI + 机器人、生物制造 | [阅读总结](podcast/latent-space-multiply-labs-podcast-中文总结.md) |
+| 2026-12-11 | 格致论道 × **张江** | [只是预测下一个字，就让 AI 变得无所不能？](https://wav.pub/e/WPTK_RUoB42gK28JPZk6u) | Podcast | 涌现、复杂科学 | [阅读总结](podcast/gezhi-zhangjiang-emergence-podcast-中文总结.md) |
 | 2026-12-10 | TechCrunch × **Exa** | [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/) | News | AI 创业、智能体搜索 | [阅读总结](news/exa-series-d-500m-中文总结.md) |
 | 2026-12-10 | PR Newswire × **World Mechanics** | [World Mechanics Launches with $30M pre-seed led by a16z to Reverse Engineer AI's Black Box in the Physical World](https://www.prnewswire.com/news-releases/world-mechanics-launches-with-30m-pre-seed-led-by-a16z-to-reverse-engineer-ais-black-box-in-the-physical-world-302962371.html) | News | AI 创业、Neo Lab、物理 AI | [阅读总结](news/world-mechanics-pre-seed-30m-中文总结.md) |
 | 2026-12-10 | Google × **Google** | [Gemini agent for business expands globally](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) | News | 企业 AI、智能体 | [阅读总结](news/google-gemini-agent-enterprise-中文总结.md) |
@@ -1171,9 +1200,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ```text
 .
 ├── README.md
-├── podcast/                  # 50 篇播客与访谈总结
+├── podcast/                  # 52 篇播客与访谈总结
 ├── blog/                     # 博客与技术文章总结
-└── news/                     # 270 篇研究、产品、融资及行业新闻总结
+└── news/                     # 276 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
