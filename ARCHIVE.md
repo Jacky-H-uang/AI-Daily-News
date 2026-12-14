@@ -7,6 +7,16 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-14
+
+- [Latent Space：硅谷在 reward hacking——Jessy Huang 谈 ARR 游戏与 power vacancy](podcast/latent-space-reward-hacking-jessy-huang-podcast-中文总结.md) —— 12 月 13 日播出，约 33 分钟；依据公开全文转写整理；创始人是 policy、VC 是 reward model。
+- [Founders：为 AI 乐观辩护——DHH × Tobi Lütke 谈 bootloader、PDI 与 open-weight](podcast/founders-dhh-tobi-ai-optimism-podcast-中文总结.md) —— 12 月 13 日发布，约 1 小时 29 分钟；未找到完整文字稿，简介版；最好 prompt 是 PDI。
+
+### 2026-12-12
+
+- [a16z Podcast：模型与真实工作之间缺的那一层——Benedict Evans × Steven Sinofsky](podcast/a16z-missing-layer-evans-sinofsky-podcast-中文总结.md) —— 12 月 11 日播出，约 56 分钟；依据公开完整转写整理；AI 广而浅，缺领域产品中间层。
+- [张小珺商业访谈录第 160 期 × 齐俊元：Personal Agent 的爆发脉络与「新的网络」](podcast/zhang-xiaojun-qi-junyuan-personal-agent-podcast-中文总结.md) —— 12 月 11 日发布，4 小时 32 分钟；未找到完整文字稿，依据章节摘要整理的简介版；先产品、再 harness、后训模型。
+
 ### 2026-12-11
 
 - [Latent Space：给一个人建一座工厂——Multiply Labs 如何让细胞疗法便宜下来](podcast/latent-space-multiply-labs-podcast-中文总结.md) —— 12 月 7 日播出，1 小时 31 分钟；依据完整文字稿整理；机器人集群年产 2000–5000 剂个性化细胞疗法（估计值）。
@@ -195,6 +205,16 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-14
+
+- [LangChain《第二智能前沿》：按请求开放度路由，每线程成本降 42%](blog/langchain-second-frontier-routing-中文总结.md) —— 12 月 12 日发表；测 friction 而非只测完成率，厂商自测。
+- ⭐ [Hugging Face《蜂群何时值得说话》：等预算下，只传事实的留言板赢过辩论](blog/huggingface-agent-swarms-中文总结.md) —— 12 月 11 日发表（稍早）；事实转发 95.9% 对黑板 36.9%。
+
+### 2026-12-12
+
+- [Mini-Frontier-Lab：让智能体跑一家 AI 实验室，最强者也只有 3.4% 达到专家线](blog/mini-frontier-lab-benchmark-中文总结.md) —— 12 月 10 日发表；29 项任务链、464 次试验，完整 RSI 闭环尚未到来。
+- [Sierra × Harvey《Full-stack AI》：智能体可靠性不在模型单点，而在整栈](blog/sierra-harvey-full-stack-ai-中文总结.md) —— 12 月 9 日发表（稍早）；按整份作业打分，AI judge 理由一致率仅约 64%。
+
 ### 2026-12-11
 
 - ⭐ [AlphaFold Kinome：给细胞画出第一张“内部接线图”](blog/deepmind-alphafold-kinome-中文总结.md) —— 12 月 10 日发表；真实激酶中位排前 12，1.5 亿条预测免费开放。
@@ -377,6 +397,24 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-14
+
+- ⭐ [超进化智能发布 M-RSI 自进化研究系统：Samara-4B、双脑 Harness 与开源 RSI-Compass](news/hypervolve-m-rsi-samara-4b-中文总结.md) —— 12 月 13 日发布；性能为公司自述/自建评测，未独立复现。
+- ⭐ [OpenAI 一次放出 12 篇数学手稿，宣称证明扩展黎曼猜想、abc 猜想与 Schanuel 猜想——尚未被证明](news/openai-math-manuscripts-lean-中文总结.md) —— 12 月 12 日合并入 openai/math；Lean 重放多项通过，命题等价性未定。
+- [据报道：三星考虑向韩国 AI 芯片初创 Rebellions 投资约 3000 亿韩元](news/samsung-rebellions-reported-investment-中文总结.md) —— 韩联社 12 月 13 日报道；三星拒绝确认，金额口径不一。
+- [Wonderful 称 ARR 15 个月从 100 万增至 1.25 亿美元：企业 AI agent 的极端变现样本](news/wonderful-arr-125m-中文总结.md) —— 12 月 13 日报道；ARR 为公司自述、未经审计。
+- [华为称 2026 年昇腾出货破 100 万，未来五年销售有望增至 10 倍](news/huawei-ascend-shipments-1m-中文总结.md) —— 12 月 11 日演讲、12 月 12 日报道；口径未拆分，10 倍为预测。
+- [Meta 今日起在多数国家把第三方通用 AI 助手清出 WhatsApp，Instinct 首当其冲](news/meta-whatsapp-third-party-ai-removal-中文总结.md) —— 12 月 14 日生效（Instinct 说法）；Meta 仅确认规则。
+
+### 2026-12-12
+
+- ⭐ [OpenAI 发布 GPT-6.3 Astra：原生音视频感知，persistent mode 最长约 24 小时](news/openai-gpt-6-3-astra-中文总结.md) —— 12 月 11 日发布；用量 3 倍、API 价格不变，独立指数仍落后 Fable 5.2。
+- ⭐ [Anthropic 上调自动化 AI R&D 风险至「uncertain」，下一代预训练推迟至 2027 年 1 月](news/anthropic-ai-rd-risk-uncertain-中文总结.md) —— 12 月 10 日更新；Model 7 已能端到端产出可上生产的研发改进（公司自评）。
+- ⭐ [据报道 DeepSeek 拟以约 2500 亿美元估值赴科创板 IPO，目标 2027 年 2 月 6 日前递表](news/deepseek-ipo-250b-reported-中文总结.md) —— 路透 12 月 10 日独家，匿名信源、公司未回应；估值与时间表未最终确定。
+- [英伟达承诺保留区域云 AI 系统所有权：从卖芯片转向持有海外超算，遏制走私](news/nvidia-retain-ownership-antismuggling-中文总结.md) —— 12 月 10 日国会闭门听证证词；Vera Rubin 系统立即适用。
+- [AI 数据中心冷却初创 Karman 获 3.2 亿美元 B 轮，估值 16 亿美元：无水冷却押注热管理瓶颈](news/karman-series-b-320m-中文总结.md) —— 12 月 11 日宣布；Google、Microsoft、Vertiv 参投，首批出货 2027 年夏。
+- [物理 AI 基础设施初创 ZaiNar 获 1.9 亿美元 A2 轮，估值 35 亿美元：把 5G/Wi-Fi 变成空间传感器](news/zainar-series-a2-190m-中文总结.md) —— 12 月 10 日宣布；「逾 50 亿美元」含非约束 MOU，非收入。
 
 ### 2026-12-11
 
@@ -781,6 +819,26 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | 机器之心 × **超进化智能** | [超进化智能发布 M-RSI 自进化研究系统](https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4532184.shtml) | News | neo labs、RSI | [阅读总结](news/hypervolve-m-rsi-samara-4b-中文总结.md) |
+| 2026-12-14 | Tao Nhu × **OpenAI** | [OpenAI abc, Schanuel, Extended Riemann Hypothesis Lean proofs](https://taonhu.com/blog/openai-abc-schanuel-extended-riemann-hypothesis-lean-proofs/) | News | AI 数学、形式化验证 | [阅读总结](news/openai-math-manuscripts-lean-中文总结.md) |
+| 2026-12-14 | Yonhap × **三星电子、Rebellions** | [Samsung considers investment in Rebellions](https://en.yna.co.kr/view/AEN20261213001800320) | News | AI 芯片、创业融资 | [阅读总结](news/samsung-rebellions-reported-investment-中文总结.md) |
+| 2026-12-14 | Calcalist × **Wonderful** | [Wonderful ARR reaches $125 million](https://www.calcalistech.com/ctechnews/article/juo3n3xc7) | News | AI 创业、企业 agent | [阅读总结](news/wonderful-arr-125m-中文总结.md) |
+| 2026-12-14 | Bloomberg × **华为** | [Huawei says Ascend shipments topped 1 million](https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html) | News | AI 芯片、国产算力 | [阅读总结](news/huawei-ascend-shipments-1m-中文总结.md) |
+| 2026-12-14 | FreshSynapse × **Meta、Instinct** | [Meta bars rival AI assistants from WhatsApp](https://freshsynapse.com/articles/meta-bars-rival-ai-assistants-whatsapp-2026-12-13/) | News | 平台治理、agent 分发 | [阅读总结](news/meta-whatsapp-third-party-ai-removal-中文总结.md) |
+| 2026-12-14 | LangChain × **LangChain** | [What It Actually Takes to Build on the Second Frontier of Intelligence](https://www.langchain.com/blog/second-frontier-of-intelligence) | Blog | 智能体工程、模型路由 | [阅读总结](blog/langchain-second-frontier-routing-中文总结.md) |
+| 2026-12-14 | Hugging Face × **Hugging Face** | [Swarms, Solos, Messageboards, and Artifactory](https://huggingface.co/blog/training-swarms-part-2) | Blog | 多智能体评测 | [阅读总结](blog/huggingface-agent-swarms-中文总结.md) |
+| 2026-12-14 | Latent Space × **Jessy Huang** | [Silicon Valley Is Reward Hacking](https://www.youtube.com/watch?v=c6005rsvdAg) | Podcast | AI 创业、激励机制 | [阅读总结](podcast/latent-space-reward-hacking-jessy-huang-podcast-中文总结.md) |
+| 2026-12-14 | Founders × **DHH、Tobi Lütke** | [The Case for AI Optimism](https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke) | Podcast | AI 乐观、open-weight | [阅读总结](podcast/founders-dhh-tobi-ai-optimism-podcast-中文总结.md) |
+| 2026-12-12 | 9to5Mac × **OpenAI** | [OpenAI announces GPT-6.3 Astra: What's new](https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/) | News | 模型、产品 | [阅读总结](news/openai-gpt-6-3-astra-中文总结.md) |
+| 2026-12-12 | Anthropic × **Anthropic** | [Risk Report updates](https://www.anthropic.com/news/risk-report-updates) | News | AI 安全、治理 | [阅读总结](news/anthropic-ai-rd-risk-uncertain-中文总结.md) |
+| 2026-12-12 | Reuters × **DeepSeek** | [DeepSeek weighs $250 billion IPO valuation, filing by early February, people say](https://srnnews.com/exclusive-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/) | News | AI 创业、资本市场 | [阅读总结](news/deepseek-ipo-250b-reported-中文总结.md) |
+| 2026-12-12 | CNN × **NVIDIA** | [Jensen Huang testimony to Congress](https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress?cid=external-feeds_iluminar_meta) | News | 算力、出口管制 | [阅读总结](news/nvidia-retain-ownership-antismuggling-中文总结.md) |
+| 2026-12-12 | GlobeNewswire × **Karman Industries** | [Karman Industries Raises $320 Million to Build Modern Thermal and Power Infrastructure](https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-demand.html) | News | AI 创业、数据中心基础设施 | [阅读总结](news/karman-series-b-320m-中文总结.md) |
+| 2026-12-12 | PR Newswire × **ZaiNar** | [ZaiNar Raises $190 Million at $3.5 Billion Valuation to Build the Missing Infrastructure for Physical AI](https://www.prnewswire.com/news-releases/zainar-raises-190-million-at-3-5-billion-valuation-to-build-the-missing-infrastructure-for-physical-ai-302962655.html) | News | AI 创业、物理 AI | [阅读总结](news/zainar-series-a2-190m-中文总结.md) |
+| 2026-12-12 | arXiv × **Jiacheng Zhu 等** | [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](https://arxiv.org/abs/2612.17333v1) | Blog | 智能体评测、递归自我改进 | [阅读总结](blog/mini-frontier-lab-benchmark-中文总结.md) |
+| 2026-12-12 | Sierra × **Sierra、Harvey** | [Full-stack AI: Why the whole system matters](https://sierra.ai/blog/full-stack-ai) | Blog | 智能体评测、产品工程 | [阅读总结](blog/sierra-harvey-full-stack-ai-中文总结.md) |
+| 2026-12-12 | a16z Podcast × **Benedict Evans、Steven Sinofsky** | [The Missing Layer Between AI Models and Real Work](https://a16z.simplecast.com/episodes/the-missing-layer-between-ai-models-and-real-work-benedict-evans-steven-sinofsky-2DRjhvSQ) | Podcast | AI 采用、产业分析 | [阅读总结](podcast/a16z-missing-layer-evans-sinofsky-podcast-中文总结.md) |
+| 2026-12-12 | 张小珺商业访谈录 × **齐俊元** | [齐俊元第二次创业的4小时访谈：Personal Agent爆发脉络和新的网络](https://wav.pub/e/WPTK_acZD1DQxP8kaBerM) | Podcast | Personal Agent、创业 | [阅读总结](podcast/zhang-xiaojun-qi-junyuan-personal-agent-podcast-中文总结.md) |
 | 2026-12-11 | GlobeNewswire × **Black Forest Labs** | [Black Forest Labs Acquires Mimic Robotics to Unite Frontier AI Research and Real-World Robot Deployment](https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html) | News | AI 创业、物理 AI、机器人 | [阅读总结](news/bfl-acquires-mimic-robotics-中文总结.md) |
 | 2026-12-11 | TechCrunch × **Rogo** | [AI fintech Rogo hits $3.75B valuation, 8 months after its last mega-raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/) | News | AI 创业、金融 AI | [阅读总结](news/rogo-series-e-400m-中文总结.md) |
 | 2026-12-11 | 9to5Mac × **Anthropic** | [Claude Duet drops waitlist, expands to more than 150 countries](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/) | News | 产品、Agent | [阅读总结](news/claude-duet-general-availability-中文总结.md) |
@@ -1188,10 +1246,12 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 ```text
 .
-├── README.md
-├── podcast/                  # 52 篇播客与访谈总结
-├── blog/                     # 博客与技术文章总结
-└── news/                     # 276 篇研究、产品、融资及行业新闻总结
+├── README.md               # 产品式介绍页（静态 hero）
+├── ARCHIVE.md              # 全部文章索引与每日记录
+├── docs/                   # GitHub Pages 网页版
+├── podcast/                # 56 篇播客与访谈总结
+├── blog/                   # 77 篇博客与技术文章总结
+└── news/                   # 288 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
