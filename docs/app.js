@@ -162,19 +162,34 @@ function matchItem(a, st) {
   if (st.q && a._text.indexOf(st.q.toLowerCase()) === -1) return false;
   return true;
 }
+var REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var FINE = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 function observeCards(root) {
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.08 });
-  $all('.card', root || document).forEach(function (c, i) {
-    c.style.setProperty('--d', Math.min(i % 6, 5) * 0.07 + 's');
+  }, { threshold: 0.06, rootMargin: '0px 0px -4% 0px' });
+  $all('.card,.arch-card,.tease,.mod-head', root || document).forEach(function (c, i) {
+    c.style.setProperty('--d', Math.min(i % 9, 8) * 0.06 + 's');
     io.observe(c);
   });
-  $all('.card', root || document).forEach(function (c) {
+  if (!FINE || REDUCED) return;
+  $all('.card,.arch-card', root || document).forEach(function (c) {
+    var raf = null;
     c.addEventListener('mousemove', function (e) {
       var r = c.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
       c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
       c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      if (raf) return;
+      raf = requestAnimationFrame(function () {
+        raf = null;
+        c.style.transition = 'transform .18s ease-out,box-shadow .35s ease,border-color .35s ease';
+        c.style.transform = 'perspective(900px) translateY(-5px) rotateX(' + ((0.5 - py) * 5).toFixed(2) + 'deg) rotateY(' + ((px - 0.5) * 6).toFixed(2) + 'deg)';
+      });
+    });
+    c.addEventListener('mouseleave', function () {
+      c.style.transition = 'transform .55s cubic-bezier(.16,1,.3,1),box-shadow .35s ease,border-color .35s ease';
+      c.style.transform = '';
     });
   });
 }
@@ -409,6 +424,7 @@ function renderArchive() {
   $all('[data-ext]').forEach(function (el) {
     el.addEventListener('click', function () { window.open(el.getAttribute('data-ext'), '_blank'); });
   });
+  observeCards();
 }
 
 /* ---------- catalog view ---------- */
@@ -423,8 +439,8 @@ function catalogGroups(st) {
     html += '<div class="cat-group"><h3>' + CAT_LABEL[cat] + ' · ' + list.length + ' 篇</h3>';
     Object.keys(byDate).sort().reverse().forEach(function (d) {
       html += '<h3 style="font-size:16px;color:var(--muted);margin:22px 0 4px">' + fmtDate(d) + ' · ' + wd(d) + ' · ' + byDate[d].length + ' 篇</h3>';
-      byDate[d].forEach(function (a) {
-        html += '<div class="doc-row" data-open="' + a.id + '">'
+      byDate[d].forEach(function (a, i) {
+        html += '<div class="doc-row" style="--d:' + Math.min(i, 12) * 0.03 + 's" data-open="' + a.id + '">'
           + (a.star ? '<span class="st">★</span>' : '<span style="width:14px"></span>')
           + '<span class="ti">' + esc(a.title) + '</span>'
           + '<span class="or">' + esc(a.org || '') + '</span>'
@@ -569,6 +585,11 @@ function initParticles() {
     var cx = W * 0.78, cy = H * 0.46;
     ctx.clearRect(0, 0, W, H);
     var rot = t * 0.00012, rx = 0.35 + my * 0.08, ry = mx * 0.12;
+    var accent0 = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#0066cc';
+    var glow = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 1.9);
+    glow.addColorStop(0, accent0 + '2e'); glow.addColorStop(1, accent0 + '00');
+    ctx.fillStyle = glow;
+    ctx.beginPath(); ctx.arc(cx, cy, R * 1.9, 0, 7); ctx.fill();
     var accent = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#0066cc';
     var proj = pts.map(function (p) {
       var x1 = p[0] * Math.cos(rot) + p[2] * Math.sin(rot);
@@ -668,6 +689,7 @@ window.addEventListener('scroll', function () {
   var max = h.scrollHeight - h.clientHeight;
   $('#progress').style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
   toTop.classList.toggle('show', h.scrollTop > 600);
+  document.querySelector('.topbar').classList.toggle('scrolled', h.scrollTop > 24);
 }, { passive: true });
 toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
 document.addEventListener('error', function (e) {
@@ -700,6 +722,8 @@ function route() {
     renderHome(0);
   }
   window.scrollTo(0, 0);
+  var v = $('#view');
+  v.classList.remove('view-in'); void v.offsetWidth; v.classList.add('view-in');
 }
 window.addEventListener('hashchange', route);
 route();
