@@ -284,40 +284,81 @@ function genItemCopy(a, platform) {
   return '今天看到一条有意思的 AI ' + CAT_LABEL[a.cat] + '：' + shortTitle(a) + '。\n'
     + trimTo(sentences(a.takeaway)[0] || take, 110) + '\n全文总结 👉 ' + SITE;
 }
+function oneLine(a, n) {
+  var s = sentences(a.takeaway)[0]
+    || (a.points && a.points.length ? plain(a.points[0]) : '');
+  return s ? trimTo(s, n || 90) : '';
+}
+function dayGroups(day) {
+  return CAT_ORDER.map(function (cat) {
+    return { cat: cat, items: day.items.filter(function (a) { return a.cat === cat; }) };
+  }).filter(function (g) { return g.items.length; });
+}
 function genDayCopy(day, platform) {
-  var picks = day.items.filter(function (a) { return a.star; });
-  if (picks.length < 3) picks = picks.concat(day.items.filter(function (a) { return !a.star; })).slice(0, 5);
   var dstr = fmtDate(day.date);
+  var total = day.items.length;
+  var stars = day.items.filter(function (a) { return a.star; });
+  var counts = day.counts.news + ' 新闻 · ' + day.counts.blog + ' 博客 · ' + day.counts.podcast + ' 播客';
   if (platform === 'xhs') {
-    var lines = ['🤖 ' + dstr + ' AI 日报｜本期精选 ' + picks.length + ' 条', '',
-      '今天 ' + day.items.length + ' 条里最值得看的都在这了👇', ''];
-    picks.forEach(function (a, i) {
-      lines.push((a.star ? '⭐ ' : '▸ ') + (i + 1) + '. ' + shortTitle(a));
-      var s = sentences(a.takeaway)[0];
-      if (s) lines.push('   ' + trimTo(s, 70));
+    var lines = ['🤖 ' + dstr + ' AI 日报｜全天 ' + total + ' 条一次看完', '',
+      '新闻、博客、播客全在这，⭐ 是重点，先码住👇'];
+    var n = 0;
+    dayGroups(day).forEach(function (g) {
+      lines.push('', CAT_EMOJI[g.cat] + ' ' + CAT_LABEL[g.cat] + '（' + g.items.length + ' 条）');
+      g.items.forEach(function (a) {
+        n++;
+        lines.push(n + '. ' + (a.star ? '⭐ ' : '') + shortTitle(a));
+        var s = oneLine(a, 54);
+        if (s) lines.push('   ' + s);
+      });
     });
-    lines.push('', '📌 ' + day.counts.news + ' 新闻 · ' + day.counts.blog + ' 博客 · ' + day.counts.podcast + ' 播客，全文中文总结见 AI Daily News');
-    lines.push('', '#AI #人工智能 #AI日报 #科技资讯');
+    lines.push('', '📌 全天 ' + total + ' 条（' + counts + '），每条的全文中文总结见 AI Daily News，链接放主页/评论区。');
+    lines.push('觉得有用就点个赞收藏，明天见 👋');
+    lines.push('', '#AI #人工智能 #AI日报 #科技资讯 #大模型');
     return lines.join('\n');
   }
   if (platform === 'weibo') {
-    var head2 = '【AI 日报 ' + shortDate(day.date) + '】本期精选：';
-    var list = picks.map(function (a, i) { return (i + 1) + '.' + shortTitle(a); }).join('；');
-    var tail2 = ' #AI# #人工智能# 全文：' + SITE;
-    return head2 + trimTo(list, Math.max(60, 270 - head2.length - tail2.length)) + tail2;
+    var head2 = '【AI 日报 ' + shortDate(day.date) + '】全天 ' + total + ' 条（' + counts + '）';
+    var focus = (stars.length ? stars : day.items.slice(0, 3));
+    var list = '重点：' + focus.map(function (a, i) { return (i + 1) + '.' + shortTitle(a); }).join('；');
+    var tail2 = ' #AI# #人工智能# 全天完整版：' + SITE;
+    var body = head2 + '。' + list;
+    if (body.length + tail2.length > 270) {
+      body = head2 + '。' + trimTo(list, Math.max(40, 270 - head2.length - tail2.length - 1));
+      tail2 = '（微博字数有限，仅列重点）' + tail2;
+    }
+    return body + tail2;
   }
   if (platform === 'x') {
-    return 'AI Daily ' + day.date + ' 精选：\n'
-      + picks.slice(0, 4).map(function (a) { return '• ' + shortTitle(a); }).join('\n')
-      + '\n#AI #人工智能\n' + SITE;
+    var posts = ['🧵 AI Daily ' + day.date + '｜全天 ' + total + ' 条（' + counts + '），逐条速览👇 #AI #人工智能'];
+    var m = 0;
+    dayGroups(day).forEach(function (g) {
+      g.items.forEach(function (a) {
+        m++;
+        var s = oneLine(a, 64);
+        posts.push(m + '/' + total + ' ' + CAT_EMOJI[g.cat] + ' ' + (a.star ? '⭐ ' : '')
+          + trimTo(shortTitle(a) + (s ? ' — ' + s : ''), 118));
+      });
+    });
+    posts.push('全文中文总结（每条都有）👉 ' + SITE);
+    return posts.join('\n\n');
   }
-  return '🤖 今日 AI 日报（' + dstr + '）：' + day.items.length + ' 条更新，精选 '
-    + picks.map(shortTitle).slice(0, 3).join('、') + '。\n全文 👉 ' + SITE;
+  /* moments */
+  var hl = (stars.length ? stars : day.items.slice(0, 3)).map(shortTitle).join('、');
+  return '🤖 今日 AI 日报（' + dstr + '）出炉：全天 ' + total + ' 条，' + counts + '。\n'
+    + '⭐ 重点先看：' + hl + '。\n'
+    + '每条都有中文总结，点开慢慢看 👉 ' + SITE;
 }
 var shareState = { kind: null, id: null, date: null, platform: 'xhs' };
 function shareRender() {
   var txt = '';
-  if (shareState.kind === 'item') {
+  var isDay = shareState.kind !== 'item';
+  $('.share-panel').classList.toggle('day', isDay);
+  $('#shareTitle').textContent = isDay ? '生成今日大文案' : '一键生成文案';
+  $('#shareTip').textContent = isDay
+    ? '整天素材拼成一条：新闻 / 博客 / 播客分组列全，⭐ 为本期重点。复制前可直接在框里改；小红书正文约 1000 字上限，超了删几条即可，封面图建议用今日精选的配图。'
+    : '文案由本条的标题与核心结论原文自动拼装，复制前可直接在框里改。封面图建议用卡片上的配图。';
+  if (!isDay) {
     var a = BY_ID[shareState.id];
     if (!a) return;
     $('#shareSub').textContent = CAT_LABEL[a.cat] + ' · ' + plain(a.title);
@@ -325,7 +366,8 @@ function shareRender() {
   } else {
     var day = DAYS.filter(function (d) { return d.date === shareState.date; })[0];
     if (!day) return;
-    $('#shareSub').textContent = fmtDate(day.date) + ' · 本期精选（' + day.items.length + ' 条）';
+    $('#shareSub').textContent = fmtDate(day.date) + ' · 全天 ' + day.items.length + ' 条（'
+      + day.counts.news + ' 新闻 · ' + day.counts.blog + ' 博客 · ' + day.counts.podcast + ' 播客）';
     txt = genDayCopy(day, shareState.platform);
   }
   var ta = $('#shareText');
@@ -339,7 +381,9 @@ function shareRender() {
 }
 function shareCount() {
   var n = $('#shareText').value.length;
-  var limit = { weibo: ' / 约 280', x: ' / 约 280' }[shareState.platform] || '';
+  var limit = shareState.kind === 'day'
+    ? ({ xhs: ' / 小红书约 1000', weibo: ' / 约 280', x: '（thread，逐条发）' }[shareState.platform] || '')
+    : ({ weibo: ' / 约 280', x: ' / 约 280' }[shareState.platform] || '');
   $('#shareCount').textContent = n + ' 字' + limit;
 }
 function openShareItem(id) {
@@ -385,8 +429,10 @@ function heroHtml(day) {
     + '<h1>AI Daily</h1>'
     + '<p class="lede">Awesome AI Daily —— AI 新闻、创业动态、深度博客与播客的中文总结，'
     + '每一篇都取自仓库原文，逐字呈现。</p>'
-    + '<div class="hero-actions"><button class="btn primary" data-share-day="' + day.date + '">✎ 本期精选文案</button>'
-    + '<span style="color:var(--muted);font-size:13px;align-self:center">一键生成小红书 / 微博 / X / 朋友圈</span></div>'
+    + '<div class="hero-actions"><button class="btn primary btn-bigcopy" data-share-day="' + day.date + '">'
+    + '<span class="bigcopy-main">✎ 生成今日大文案</span>'
+    + '<span class="bigcopy-sub">一天素材一键生成小红书/微博/X/朋友圈文案 · 全天 ' + day.items.length + ' 条</span>'
+    + '</button></div>'
     + '<div class="stats">'
     + '<div class="stat"><b data-count="' + META.articles + '">0</b><span>篇中文总结</span><span class="sub">共 ' + META.issues + ' 期</span></div>'
     + '<div class="stat"><b data-count="' + META.stars + '">0</b><span>篇标星重点</span><span class="sub">分类列表中的 ★</span></div>'

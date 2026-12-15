@@ -319,12 +319,21 @@ body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none
 @media(max-width:760px){.overlay.full .sheet{height:100%}}
 
 /* share / social copy generator */
-.share-btn{border:1px solid var(--line2);background:transparent;color:var(--muted);border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:600;transition:all .2s ease;white-space:nowrap}
-.share-btn:hover{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
-.hero-actions{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.share-btn{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent-ink);border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;transition:all .2s ease;white-space:nowrap}
+.share-btn:hover{background:var(--accent);color:#fff;box-shadow:0 6px 18px -6px var(--accent)}
+.hero-actions{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+.btn-bigcopy{flex-direction:column;align-items:flex-start;gap:2px;padding:16px 30px 15px;border-radius:20px;text-align:left;
+  box-shadow:0 14px 36px -10px var(--accent);animation:bigcopyGlow 2.8s ease-in-out infinite}
+.btn-bigcopy:hover{transform:translateY(-2px);box-shadow:0 20px 44px -10px var(--accent)}
+@keyframes bigcopyGlow{0%,100%{box-shadow:0 14px 36px -10px var(--accent)}50%{box-shadow:0 14px 46px -4px var(--accent)}}
+.bigcopy-main{font-size:21px;font-weight:800;letter-spacing:.01em;line-height:1.25}
+.bigcopy-sub{font-size:13px;font-weight:500;opacity:.88;line-height:1.4}
+@media(max-width:760px){.btn-bigcopy{width:100%}.bigcopy-main{font-size:19px}}
 .share-overlay{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.36);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:20px;animation:fadeIn .25s ease both}
 .share-overlay[hidden]{display:none}
 .share-panel{background:var(--surface);border-radius:24px;box-shadow:var(--shadow-lg);width:100%;max-width:560px;max-height:92vh;overflow-y:auto;padding:24px 26px 22px;animation:sheetIn .45s cubic-bezier(.16,1,.3,1) both}
+.share-panel.day{max-width:700px}
+.share-panel.day textarea{min-height:360px}
 .share-panel h3{margin:0 0 4px;font-size:19px;letter-spacing:-.01em}
 .share-panel .share-sub{color:var(--muted);font-size:13px;margin:0 0 16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .share-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
@@ -384,7 +393,7 @@ footer b{color:var(--ink2)}
 </div>
 <div class="share-overlay" id="shareOverlay" hidden>
   <div class="share-panel" role="dialog" aria-modal="true" aria-label="生成社交媒体文案">
-    <h3>一键生成文案</h3>
+    <h3 id="shareTitle">一键生成文案</h3>
     <p class="share-sub" id="shareSub"></p>
     <div class="share-tabs" id="shareTabs">
       <button class="share-tab on" data-platform="xhs">小红书</button>
@@ -399,7 +408,7 @@ footer b{color:var(--ink2)}
       <button class="btn ghost" id="shareClose">关闭</button>
       <button class="btn primary" id="shareCopy">复制文案</button>
     </div>
-    <p class="share-tip">文案由本条的标题与核心结论原文自动拼装，复制前可直接在框里改。封面图建议用卡片上的配图。</p>
+    <p class="share-tip" id="shareTip">文案由本条的标题与核心结论原文自动拼装，复制前可直接在框里改。封面图建议用卡片上的配图。</p>
   </div>
 </div>
 <button id="toTop" aria-label="回到顶部">↑</button>
