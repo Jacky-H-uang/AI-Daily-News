@@ -7,6 +7,11 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-15
+
+- [a16z Show：Reid Hoffman 谈 AI 时代的「新游戏理论」——耐久性、资本理论与 co-evolution](podcast/a16z-reid-hoffman-theory-of-game-podcast-中文总结.md) —— 12 月 14 日播出，约 60 分钟；依据公开全文转写整理；资本理论搞砸公司就死。
+- [投资实战派 E216：前 Kimi 工程师唐飞虎谈模型公司的四要素与国产算力瓶颈](podcast/touzishizhanpai-tang-feihu-podcast-中文总结.md) —— 12 月 14 日发布，约 58 分钟；未找到完整文字稿，简介版；不过斩杀线不如不发。
+
 ### 2026-12-14
 
 - [Latent Space：硅谷在 reward hacking——Jessy Huang 谈 ARR 游戏与 power vacancy](podcast/latent-space-reward-hacking-jessy-huang-podcast-中文总结.md) —— 12 月 13 日播出，约 33 分钟；依据公开全文转写整理；创始人是 policy、VC 是 reward model。
@@ -205,6 +210,11 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-15
+
+- ⭐ [Interconnects《开放工件 #26》：反开源监管最凶的一周，DeepSeek、Thinking Machines 与 Qwen 4 同日逼近前沿](blog/interconnects-open-artifacts-26-中文总结.md) —— 12 月 14 日发表；SAFE AI Act 责任回溯、TRACE Act 下载 KYC。
+- [Simon Willison：Sora 退役后，GPT-6.3 Astra 用「生图 + 写代码」把视频与 3D 能力长了回来](blog/willison-astra-video-3d-中文总结.md) —— 12 月 13 日发表；6 张参考图加约 2,400 行代码出 30 秒动画。
+
 ### 2026-12-14
 
 - [LangChain《第二智能前沿》：按请求开放度路由，每线程成本降 42%](blog/langchain-second-frontier-routing-中文总结.md) —— 12 月 12 日发表；测 friction 而非只测完成率，厂商自测。
@@ -397,6 +407,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-15
+
+- ⭐ [DeepSeek 发布 V4.1-Flash-1214：同名同价换芯，英伟达与昇腾 950DT 联合训练](news/deepseek-v41-flash-1214-中文总结.md) —— 12 月 14 日发布；跑分均为官方自测，联合训练配比未披露。
+- [OpenAI 推出 Skydive：ChatGPT 在 Mac 上实时看屏、边听边操控电脑](news/openai-skydive-mac-control-中文总结.md) —— 12 月 14 日发布；17/26 倍速度为 OpenAI 自测，Pro 档按周折算小时。
+- [Google 把主动型 Gemini agent 免费推向消费者，Gemini Live 升级为智能体](news/google-gemini-agent-live-中文总结.md) —— 12 月 14 日发布；四国免费先行，部分功能 beta。
+- [Perplexity 以 350 亿美元估值完成新一轮融资，Nvidia 大额参投](news/perplexity-35b-nvidia-中文总结.md) —— 12 月 14 日宣布；融资金额未披露，经营数字为公司自报。
+- [子午线光年完成亿元级种子轮：智源具身团队押注用互联网视频学物理](news/meridian-lightyear-orca-seed-中文总结.md) —— 12 月 14 日宣布；高瓴领投，Orca 泛化成绩为公司口径。
+- ⭐ [Genmo 发布 Mochi 2：45B 世界模型同一骨干做物理模拟与零样本机器人控制](news/genmo-mochi-2-world-model-中文总结.md) —— 12 月 14 日发布；性能为公司评测，无独立复现。
 
 ### 2026-12-14
 
@@ -819,6 +838,16 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | DeepSeek 官方 × **DeepSeek** | [DeepSeek API 更新日志](https://api-docs.deepseek.com/updates/) | News | 开源模型、Computer Use、国产算力 | [阅读总结](news/deepseek-v41-flash-1214-中文总结.md) |
+| 2026-12-15 | MacRumors × **OpenAI** | [OpenAI Skydive real-time Mac control](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/) | News | 产品发布、Computer Use | [阅读总结](news/openai-skydive-mac-control-中文总结.md) |
+| 2026-12-15 | Google 官方 × **Google** | [New Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) | News | 产品发布、智能体 | [阅读总结](news/google-gemini-agent-live-中文总结.md) |
+| 2026-12-15 | TechCrunch × **Perplexity、Nvidia** | [Perplexity raises at $35 billion valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/) | News | AI 创业、融资 | [阅读总结](news/perplexity-35b-nvidia-中文总结.md) |
+| 2026-12-15 | 投资界 × **子午线光年** | [子午线光年完成亿元级种子轮](https://news.pedaily.cn/202612/573183.shtml) | News | AI 创业、Neo Lab、具身智能 | [阅读总结](news/meridian-lightyear-orca-seed-中文总结.md) |
+| 2026-12-15 | AlphaSignal × **Genmo** | [Genmo's Mochi 2 controls real robots](https://alphasignal.ai/news/genmo-s-mochi-2-controls-real-robots-and-simulates-physics-with-one-45b-model) | News | Neo Lab、世界模型、机器人 | [阅读总结](news/genmo-mochi-2-world-model-中文总结.md) |
+| 2026-12-15 | Interconnects × **Nathan Lambert** | [Latest open artifacts (#26)](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek) | Blog | 开放权重、AI 监管 | [阅读总结](blog/interconnects-open-artifacts-26-中文总结.md) |
+| 2026-12-15 | Simon Willison × **Simon Willison** | [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) | Blog | 模型能力观察、代码生成 | [阅读总结](blog/willison-astra-video-3d-中文总结.md) |
+| 2026-12-15 | a16z Show × **Reid Hoffman** | [The New Theory of the Game](https://podcasts.whipscribe.com/the-a16z-show/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era) | Podcast | AI 创业、耐久性、资本理论 | [阅读总结](podcast/a16z-reid-hoffman-theory-of-game-podcast-中文总结.md) |
+| 2026-12-15 | 投资实战派 × **唐飞虎** | [投资实战派 E216 对谈唐飞虎](https://wav.pub/e/WPTK_utGSO6jW7QE96bA3) | Podcast | 模型公司、国产算力 | [阅读总结](podcast/touzishizhanpai-tang-feihu-podcast-中文总结.md) |
 | 2026-12-14 | 机器之心 × **超进化智能** | [超进化智能发布 M-RSI 自进化研究系统](https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4532184.shtml) | News | neo labs、RSI | [阅读总结](news/hypervolve-m-rsi-samara-4b-中文总结.md) |
 | 2026-12-14 | Tao Nhu × **OpenAI** | [OpenAI abc, Schanuel, Extended Riemann Hypothesis Lean proofs](https://taonhu.com/blog/openai-abc-schanuel-extended-riemann-hypothesis-lean-proofs/) | News | AI 数学、形式化验证 | [阅读总结](news/openai-math-manuscripts-lean-中文总结.md) |
 | 2026-12-14 | Yonhap × **三星电子、Rebellions** | [Samsung considers investment in Rebellions](https://en.yna.co.kr/view/AEN20261213001800320) | News | AI 芯片、创业融资 | [阅读总结](news/samsung-rebellions-reported-investment-中文总结.md) |
@@ -1249,9 +1278,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 56 篇播客与访谈总结
-├── blog/                   # 77 篇博客与技术文章总结
-└── news/                   # 288 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 58 篇播客与访谈总结
+├── blog/                   # 79 篇博客与技术文章总结
+└── news/                   # 294 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
