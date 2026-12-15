@@ -150,6 +150,7 @@ function cardHtml(a, feature) {
     body += '<ul class="toc">' + a.toc.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
   }
   body += '<div class="card-foot"><span>' + esc(a.org || '') + '</span><span class="sp"></span>'
+    + '<button class="share-btn" data-share="' + a.id + '" title="一键生成小红书/微博/X/朋友圈文案">✎ 生成文案</button>'
     + '<a href="javascript:void(0)" data-open="' + a.id + '">仓库全文 <span class="arr">→</span></a>'
     + (a.origUrl ? '<a href="' + esc(a.origUrl) + '" target="_blank" rel="noopener">阅读原文 ↗</a>' : '')
     + '</div></div>';
@@ -197,9 +198,15 @@ function bindOpeners(root) {
   $all('[data-open]', root || document).forEach(function (el) {
     el.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); openDetail(el.getAttribute('data-open')); });
   });
+  $all('[data-share]', root || document).forEach(function (el) {
+    el.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); openShareItem(el.getAttribute('data-share')); });
+  });
+  $all('[data-share-day]', root || document).forEach(function (el) {
+    el.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); openShareDay(el.getAttribute('data-share-day')); });
+  });
   $all('.card[data-id]', root || document).forEach(function (el) {
     el.addEventListener('click', function (e) {
-      if (e.target.closest('a[target="_blank"]')) return;
+      if (e.target.closest('a[target="_blank"]') || e.target.closest('[data-share]')) return;
       openDetail(el.getAttribute('data-id'));
     });
     el.addEventListener('keydown', function (e) {
@@ -208,6 +215,169 @@ function bindOpeners(root) {
   });
 }
 
+/* ---------- social copy generator （一键生成文案） ---------- */
+var SITE = 'https://jacky-h-uang.github.io/AI-Daily-News/';
+var CAT_EMOJI = { news: '📰', blog: '📚', podcast: '🎙️' };
+function plain(s) {
+  return String(s || '')
+    .replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*\n]+)\*/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/\s+/g, ' ').trim();
+}
+function sentences(s) {
+  return plain(s).split(/(?<=[。！？；])\s*/).map(function (x) { return x.trim(); }).filter(Boolean);
+}
+function trimTo(s, n) {
+  s = plain(s);
+  if (s.length <= n) return s;
+  var cut = s.slice(0, n);
+  var p = Math.max(cut.lastIndexOf('。'), cut.lastIndexOf('；'), cut.lastIndexOf('，'));
+  var r = p > n * 0.5 ? cut.slice(0, p + 1) : cut;
+  return r.replace(/[，；：、]$/, '') + '…';
+}
+function shortTitle(a) {
+  var t = plain(a.title);
+  if (t.length > 34 && t.indexOf('：') > 6) t = t.split('：')[0];
+  return trimTo(t, 40);
+}
+function tagsFor(a, max) {
+  var tags = ['AI', '人工智能'];
+  var catTag = { news: 'AI新闻', blog: 'AI博客', podcast: 'AI播客' }[a.cat];
+  if (catTag) tags.push(catTag);
+  if (a.org) tags.push(plain(a.org).replace(/[\s·・/]+/g, ''));
+  String(a.topics || '').split(/[,，、/·]+/).forEach(function (w) {
+    w = w.replace(/^#/, '').replace(/\s+/g, '').trim();
+    if (w && w.length <= 12 && tags.indexOf(w) === -1) tags.push(w);
+  });
+  return tags.slice(0, max || 6).map(function (t) { return '#' + t; }).join(' ');
+}
+function bulletsFor(a, n) {
+  var src = (a.cat === 'podcast' && a.points && a.points.length)
+    ? a.points.map(plain) : sentences(a.takeaway);
+  return src.slice(0, n || 4);
+}
+function genItemCopy(a, platform) {
+  var title = plain(a.title), take = plain(a.takeaway);
+  var link = a.repoUrl || SITE;
+  if (platform === 'xhs') {
+    var lines = [CAT_EMOJI[a.cat] + ' ' + shortTitle(a), ''];
+    if (a.star) lines.push('⭐ 本期重点，先码住！', '');
+    bulletsFor(a, 4).forEach(function (b) { lines.push('✨ ' + trimTo(b, 110)); });
+    lines.push('', '📌 ' + CAT_LABEL[a.cat] + (a.org ? ' · ' + plain(a.org) : '') + ' · ' + fmtDate(a.date));
+    lines.push('全文中文总结见 AI Daily News（链接放评论区/主页）');
+    lines.push('', tagsFor(a, 6));
+    return lines.join('\n');
+  }
+  if (platform === 'weibo') {
+    var head = '【' + CAT_LABEL[a.cat] + '】' + shortTitle(a) + ' ';
+    var tail = ' ' + tagsFor(a, 3) + ' 全文：' + link;
+    return head + trimTo(take, Math.max(40, 270 - head.length - tail.length)) + tail;
+  }
+  if (platform === 'x') {
+    var first = sentences(a.takeaway)[0] || '';
+    return trimTo(shortTitle(a) + ' — ' + first, 200) + '\n' + tagsFor(a, 3) + '\n' + link;
+  }
+  /* moments */
+  return '今天看到一条有意思的 AI ' + CAT_LABEL[a.cat] + '：' + shortTitle(a) + '。\n'
+    + trimTo(sentences(a.takeaway)[0] || take, 110) + '\n全文总结 👉 ' + SITE;
+}
+function genDayCopy(day, platform) {
+  var picks = day.items.filter(function (a) { return a.star; });
+  if (picks.length < 3) picks = picks.concat(day.items.filter(function (a) { return !a.star; })).slice(0, 5);
+  var dstr = fmtDate(day.date);
+  if (platform === 'xhs') {
+    var lines = ['🤖 ' + dstr + ' AI 日报｜本期精选 ' + picks.length + ' 条', '',
+      '今天 ' + day.items.length + ' 条里最值得看的都在这了👇', ''];
+    picks.forEach(function (a, i) {
+      lines.push((a.star ? '⭐ ' : '▸ ') + (i + 1) + '. ' + shortTitle(a));
+      var s = sentences(a.takeaway)[0];
+      if (s) lines.push('   ' + trimTo(s, 70));
+    });
+    lines.push('', '📌 ' + day.counts.news + ' 新闻 · ' + day.counts.blog + ' 博客 · ' + day.counts.podcast + ' 播客，全文中文总结见 AI Daily News');
+    lines.push('', '#AI #人工智能 #AI日报 #科技资讯');
+    return lines.join('\n');
+  }
+  if (platform === 'weibo') {
+    var head2 = '【AI 日报 ' + shortDate(day.date) + '】本期精选：';
+    var list = picks.map(function (a, i) { return (i + 1) + '.' + shortTitle(a); }).join('；');
+    var tail2 = ' #AI# #人工智能# 全文：' + SITE;
+    return head2 + trimTo(list, Math.max(60, 270 - head2.length - tail2.length)) + tail2;
+  }
+  if (platform === 'x') {
+    return 'AI Daily ' + day.date + ' 精选：\n'
+      + picks.slice(0, 4).map(function (a) { return '• ' + shortTitle(a); }).join('\n')
+      + '\n#AI #人工智能\n' + SITE;
+  }
+  return '🤖 今日 AI 日报（' + dstr + '）：' + day.items.length + ' 条更新，精选 '
+    + picks.map(shortTitle).slice(0, 3).join('、') + '。\n全文 👉 ' + SITE;
+}
+var shareState = { kind: null, id: null, date: null, platform: 'xhs' };
+function shareRender() {
+  var txt = '';
+  if (shareState.kind === 'item') {
+    var a = BY_ID[shareState.id];
+    if (!a) return;
+    $('#shareSub').textContent = CAT_LABEL[a.cat] + ' · ' + plain(a.title);
+    txt = genItemCopy(a, shareState.platform);
+  } else {
+    var day = DAYS.filter(function (d) { return d.date === shareState.date; })[0];
+    if (!day) return;
+    $('#shareSub').textContent = fmtDate(day.date) + ' · 本期精选（' + day.items.length + ' 条）';
+    txt = genDayCopy(day, shareState.platform);
+  }
+  var ta = $('#shareText');
+  ta.value = txt;
+  shareCount();
+  $all('#shareTabs .share-tab').forEach(function (t) {
+    t.classList.toggle('on', t.getAttribute('data-platform') === shareState.platform);
+  });
+  var btn = $('#shareCopy');
+  btn.textContent = '复制文案';
+}
+function shareCount() {
+  var n = $('#shareText').value.length;
+  var limit = { weibo: ' / 约 280', x: ' / 约 280' }[shareState.platform] || '';
+  $('#shareCount').textContent = n + ' 字' + limit;
+}
+function openShareItem(id) {
+  shareState = { kind: 'item', id: id, date: null, platform: shareState.platform || 'xhs' };
+  $('#shareOverlay').hidden = false;
+  shareRender();
+}
+function openShareDay(date) {
+  shareState = { kind: 'day', id: null, date: date, platform: shareState.platform || 'xhs' };
+  $('#shareOverlay').hidden = false;
+  shareRender();
+}
+function closeShare() { $('#shareOverlay').hidden = true; }
+$all('#shareTabs .share-tab').forEach(function (t) {
+  t.addEventListener('click', function () {
+    shareState.platform = t.getAttribute('data-platform');
+    shareRender();
+  });
+});
+$('#shareText').addEventListener('input', shareCount);
+$('#shareClose').addEventListener('click', closeShare);
+$('#shareOverlay').addEventListener('click', function (e) { if (e.target === e.currentTarget) closeShare(); });
+$('#shareCopy').addEventListener('click', function () {
+  var ta = $('#shareText'), btn = $('#shareCopy');
+  function done() {
+    btn.textContent = '✓ 已复制';
+    setTimeout(function () { btn.textContent = '复制文案'; }, 1800);
+  }
+  function fallback() {
+    ta.focus(); ta.select();
+    try { document.execCommand('copy'); done(); }
+    catch (e) { btn.textContent = '请手动复制'; }
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(ta.value).then(done, fallback);
+  } else fallback();
+});
+
 /* ---------- home / day view ---------- */
 function heroHtml(day) {
   return '<section class="hero"><canvas id="heroCanvas"></canvas><div class="hero-in wrap">'
@@ -215,6 +385,8 @@ function heroHtml(day) {
     + '<h1>AI Daily</h1>'
     + '<p class="lede">Awesome AI Daily —— AI 新闻、创业动态、深度博客与播客的中文总结，'
     + '每一篇都取自仓库原文，逐字呈现。</p>'
+    + '<div class="hero-actions"><button class="btn primary" data-share-day="' + day.date + '">✎ 本期精选文案</button>'
+    + '<span style="color:var(--muted);font-size:13px;align-self:center">一键生成小红书 / 微博 / X / 朋友圈</span></div>'
     + '<div class="stats">'
     + '<div class="stat"><b data-count="' + META.articles + '">0</b><span>篇中文总结</span><span class="sub">共 ' + META.issues + ' 期</span></div>'
     + '<div class="stat"><b data-count="' + META.stars + '">0</b><span>篇标星重点</span><span class="sub">分类列表中的 ★</span></div>'
@@ -239,6 +411,7 @@ function showcaseHtml(day) {
       + '<h3><a href="javascript:void(0)" data-open="' + a.id + '">' + esc(a.title) + '</a></h3>'
       + (a.takeaway ? '<p>' + mdInline(a.takeaway) + '</p>' : '')
       + '<div><a class="btn primary" href="javascript:void(0)" data-open="' + a.id + '">读仓库全文 <span class="arr">→</span></a> '
+      + '<button class="btn" data-share="' + a.id + '">✎ 生成文案</button> '
       + (a.origUrl ? '<a class="btn" href="' + esc(a.origUrl) + '" target="_blank" rel="noopener">阅读原文 ↗</a>' : '') + '</div>'
       + '</div></div>';
   }).join('');
@@ -477,9 +650,11 @@ function renderCatalog(cat) {
 }
 
 /* ---------- detail sheet ---------- */
+var curDetailId = null;
 function openDetail(id) {
   var a = BY_ID[id];
   if (!a) return;
+  curDetailId = id;
   var metaHtml = '';
   if (a.meta && a.meta.length) {
     metaHtml = '<dl class="meta-list">' + a.meta.map(function (kv) {
@@ -499,9 +674,11 @@ function openDetail(id) {
     + (a.takeaway ? '<div class="takeaway-box"><h4>' + (a.cat === 'podcast' ? '一句话总结' : '核心结论') + '</h4><p>' + mdInline(a.takeaway) + '</p></div>' : '')
     + body
     + '<div class="sheet-links">'
-    + '<a class="btn primary" href="' + esc(a.repoUrl) + '" target="_blank" rel="noopener">在 GitHub 打开原文 ↗</a>'
+    + '<button class="btn primary" data-share="' + a.id + '">✎ 一键生成文案</button>'
+    + '<a class="btn" href="' + esc(a.repoUrl) + '" target="_blank" rel="noopener">在 GitHub 打开原文 ↗</a>'
     + (a.origUrl ? '<a class="btn" href="' + esc(a.origUrl) + '" target="_blank" rel="noopener">阅读原始来源 ↗</a>' : '')
     + '</div>';
+  bindOpeners(sheetContent);
   sheet.scrollTop = 0;
   setFull(false);
   overlay.hidden = false;
@@ -526,6 +703,9 @@ function updateSheetFill() {
   var max = sheet.scrollHeight - sheet.clientHeight;
   p.style.width = (max > 0 ? (sheet.scrollTop / max) * 100 : 0) + '%';
 }
+$('#sheetShare').addEventListener('click', function () {
+  if (curDetailId) openShareItem(curDetailId);
+});
 $('#sheetClose').addEventListener('click', closeDetail);
 $('#sheetExpand').addEventListener('click', function () {
   setFull(!overlay.classList.contains('full'));
@@ -533,6 +713,7 @@ $('#sheetExpand').addEventListener('click', function () {
 overlay.addEventListener('click', function (e) { if (e.target === overlay) closeDetail(); });
 sheet.addEventListener('scroll', updateSheetFill);
 document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape' && !$('#shareOverlay').hidden) { closeShare(); return; }
   if (e.key === 'Escape' && !overlay.hidden) {
     if (overlay.classList.contains('full')) setFull(false);
     else closeDetail();
