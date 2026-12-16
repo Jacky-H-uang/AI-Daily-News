@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-16
+
+- [Latent Space：Harbor 如何成为 Agent 评测的事实标准——Alex Shaw 谈 eval 基础设施](podcast/latent-space-harbor-evals-podcast-中文总结.md) —— 12 月 15 日播出，约 56 分钟；未找到完整文字稿，简介版；高质量 eval 任务单条成本数千美元。
+- [a16z Show：Alan Waxman 谈 AI 的新资本剧本——硅谷 25 年打法为何失效](podcast/a16z-alan-waxman-capital-playbook-podcast-中文总结.md) —— 12 月 15 日播出，53 分钟；依据公开全文转写整理；约 2000 亿美元芯片闲置为嘉宾估算。
+- [Cognitive Revolution：Rillet 的 Stephen Hedlund 谈「零日结账」——Agentic ERP 与实时账本](podcast/cognitive-revolution-rillet-podcast-中文总结.md) —— 12 月 15 日播出，约 1 小时 17 分；官方附完整自动转写；确定性核心加概率性 agent。
+- [Next Token Weekly #014：视频模型迎来大降价，AI 助理明年必有一战](podcast/next-token-weekly-014-podcast-中文总结.md) —— 12 月 14 日发布，约 1 小时 34 分；官方完整文字稿；生成降价买到的是更多尝试次数。
+
 ### 2026-12-15
 
 - [a16z Show：Reid Hoffman 谈 AI 时代的「新游戏理论」——耐久性、资本理论与 co-evolution](podcast/a16z-reid-hoffman-theory-of-game-podcast-中文总结.md) —— 12 月 14 日播出，约 60 分钟；依据公开全文转写整理；资本理论搞砸公司就死。
@@ -210,6 +217,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-16
+
+- ⭐ [Perplexity《Collaboration beats routing》：强模型带队、便宜模型打下手，胜过整任务路由](blog/perplexity-collaboration-beats-routing-中文总结.md) —— 12 月 14 日发表；同分约半价，单次 oracle 把路由收益高估近 20 分。
+- [IBM《Programmatic Inference》：先把请求编译成带检查的程序，再让模型执行](blog/ibm-programmatic-inference-中文总结.md) —— 12 月 14 日发表；3B 加 ProgInf 超过 8B 直接回答。
+- [OpenAI《Dynamic Weird Machine Programming》：让模型在漏洞利用运行时现场改招](blog/openai-dynamic-weird-machine-中文总结.md) —— 12 月 15 日发表；NGINX 堆漏洞 agentic exploit 每次成功，为 OpenAI 自测。
+- [Anthropic《Economic Index: Undercurrents》：生产率在涨，失业与工资却没动静](blog/anthropic-economic-index-undercurrents-中文总结.md) —— 12 月 15 日发表；谨慎估计 AI 贡献生产率 0.3–1 个百分点/年。
+
 ### 2026-12-15
 
 - ⭐ [Interconnects《开放工件 #26》：反开源监管最凶的一周，DeepSeek、Thinking Machines 与 Qwen 4 同日逼近前沿](blog/interconnects-open-artifacts-26-中文总结.md) —— 12 月 14 日发表；SAFE AI Act 责任回溯、TRACE Act 下载 KYC。
@@ -407,6 +421,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-16
+
+- ⭐ [Irregular 完成 2 亿美元 B 轮、估值 15 亿美元：给前沿模型做网络安全压力测试的实验室成独角兽](news/irregular-series-b-中文总结.md) —— 12 月 15 日宣布；Greenoaks 领投，累计融资 2.8 亿美元。
+- [Goodfire 完成 2 亿美元 C 轮：把「看懂模型内部」做成一门生意，据报道估值 21 亿美元](news/goodfire-series-c-中文总结.md) —— 12 月 15 日宣布；NEA 领投，估值为 Semafor 报道。
+- [星曜同谐连续完成天使轮与天使+轮数亿元融资：不做机器人大脑，先做「理解人」的交互入口](news/xingyao-tongxie-seed-中文总结.md) —— 12 月 15 日宣布；蓝驰、蚂蚁先后领投，金额未披露。
+- [Sakana 开源编码 agent Sakana Code 并发布 Fugu Max v2：harness 开放、编排模型收费](news/sakana-code-fugu-max-v2-中文总结.md) —— 12 月 15 日发布；Apache 2.0 开源，跑分均为公司自测。
+- ⭐ [Google 与 NVIDIA 同日发布决策模型：不生成文本、只返回概率，判断成为独立原语](news/decision-models-google-nvidia-中文总结.md) —— 12 月 15 日双发；Gemini Decision 2 闭源 API 对 Nemotron 3.5 Decision 8B 开源。
+- [PixVerse 发布 V7：60 秒原生音视频、0.1 秒时间戳编排，官方称登顶 Artificial Analysis 双榜](news/pixverse-v7-中文总结.md) —— 12 月 15 日发布；60 秒为 beta，榜单为官方引用快照。
 
 ### 2026-12-15
 
@@ -838,6 +861,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | ACCESS Newswire × **Irregular** | [Irregular raises $200M at $1.5B valuation](https://www.morningstar.com/news/accesswire/1552597msn/irregular-raises-200m-more-than-tripling-its-valuation-to-15b-as-frontier-ai-security-enters-a-new-era) | News | AI 创业、AI 安全、融资 | [阅读总结](news/irregular-series-b-中文总结.md) |
+| 2026-12-16 | Goodfire 官方 × **Goodfire** | [Our Series C](https://www.goodfire.com/blog/our-series-c) | News | AI 创业、可解释性、融资 | [阅读总结](news/goodfire-series-c-中文总结.md) |
+| 2026-12-16 | 投资界 × **星曜同谐** | [星曜同谐连续完成天使轮及天使+轮数亿元融资](http://news.pedaily.cn/202612/573245.shtml) | News | AI 创业、Neo Lab、人本交互 | [阅读总结](news/xingyao-tongxie-seed-中文总结.md) |
+| 2026-12-16 | Sakana AI 官方 × **Sakana AI** | [Sakana Code release](https://sakana.ai/sakana-code-release/) | News | Neo Lab、编码 Agent、开源 | [阅读总结](news/sakana-code-fugu-max-v2-中文总结.md) |
+| 2026-12-16 | Google 官方 × **Google、NVIDIA** | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | News | 决策模型、Agent 基础设施 | [阅读总结](news/decision-models-google-nvidia-中文总结.md) |
+| 2026-12-16 | PixVerse 官方 × **PixVerse** | [PixVerse 发布 V7](https://pixverse.ai/zh/blog/pixverse-unveils-v7) | News | 视频模型、产品发布 | [阅读总结](news/pixverse-v7-中文总结.md) |
+| 2026-12-16 | Perplexity × **Perplexity Research** | [Collaboration beats routing](https://www.perplexity.ai/hub/blog/collaboration-beats-routing) | Blog | 多智能体协作、模型路由 | [阅读总结](blog/perplexity-collaboration-beats-routing-中文总结.md) |
+| 2026-12-16 | IBM Research × **IBM Research** | [Programmatic Inference](https://huggingface.co/blog/ibm-research/programmatic-inference) | Blog | 推理架构、指令遵循 | [阅读总结](blog/ibm-programmatic-inference-中文总结.md) |
+| 2026-12-16 | OpenAI × **Dave Aitel** | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/) | Blog | AI 安全、漏洞利用 | [阅读总结](blog/openai-dynamic-weird-machine-中文总结.md) |
+| 2026-12-16 | Anthropic × **Anthropic Economic Index** | [Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report) | Blog | 经济影响、劳动市场 | [阅读总结](blog/anthropic-economic-index-undercurrents-中文总结.md) |
+| 2026-12-16 | Latent Space × **Alex Shaw** | [How Harbor Became the Standard for AI Agent Evals](https://latent.space/p/harbor/) | Podcast | Agent 评测、基础设施 | [阅读总结](podcast/latent-space-harbor-evals-podcast-中文总结.md) |
+| 2026-12-16 | a16z Show × **Alan Waxman** | [AI Needs a New Capital Playbook](https://podcasts.whipscribe.com/the-a16z-show/ai-needs-a-new-capital-playbook-alan-waxman) | Podcast | AI 资本、数据中心 | [阅读总结](podcast/a16z-alan-waxman-capital-playbook-podcast-中文总结.md) |
+| 2026-12-16 | Cognitive Revolution × **Stephen Hedlund** | [The Zero-Day Close: Rillet](https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/) | Podcast | Agentic ERP、企业软件 | [阅读总结](podcast/cognitive-revolution-rillet-podcast-中文总结.md) |
+| 2026-12-16 | Next Token × **杨攀、歸藏、橘子、向阳乔木** | [Next Token Weekly #014](https://nexttoken.tv/en/weekly/014) | Podcast | 视频模型、Personal Agent | [阅读总结](podcast/next-token-weekly-014-podcast-中文总结.md) |
 | 2026-12-15 | DeepSeek 官方 × **DeepSeek** | [DeepSeek API 更新日志](https://api-docs.deepseek.com/updates/) | News | 开源模型、Computer Use、国产算力 | [阅读总结](news/deepseek-v41-flash-1214-中文总结.md) |
 | 2026-12-15 | MacRumors × **OpenAI** | [OpenAI Skydive real-time Mac control](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/) | News | 产品发布、Computer Use | [阅读总结](news/openai-skydive-mac-control-中文总结.md) |
 | 2026-12-15 | Google 官方 × **Google** | [New Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) | News | 产品发布、智能体 | [阅读总结](news/google-gemini-agent-live-中文总结.md) |
@@ -1278,9 +1315,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 58 篇播客与访谈总结
-├── blog/                   # 79 篇博客与技术文章总结
-└── news/                   # 294 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 62 篇播客与访谈总结
+├── blog/                   # 83 篇博客与技术文章总结
+└── news/                   # 300 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
