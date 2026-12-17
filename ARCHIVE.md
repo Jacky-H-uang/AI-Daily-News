@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-17
+
+- ⭐ [TWIML #789：Carlos Guestrin 谈自改进 AI 如何弯折成本—质量曲线](podcast/twiml-guestrin-podcast-中文总结.md) —— 12 月 16 日播出，约 1 小时 13 分；公开完整文字稿；eval、harness、工具、权重一起改。
+- [a16z Show：11 位投资人谈塑造 2027 年的大想法——AI 走进物理世界](podcast/a16z-big-ideas-2027-podcast-中文总结.md) —— 12 月 16 日播出，约 26 分钟；公开完整文字稿；制造闭环与安全护城河。
+- [In Good Company：Arthur Mensch 谈 Mistral、欧洲 AI 主权与网络威胁](podcast/tangen-arthur-mensch-podcast-中文总结.md) —— 12 月 16 日播出，约 1 小时 5 分；公开完整文字稿；开源只落后闭源 4–6 个月为嘉宾判断。
+- [十字路口：对话戴嘉润——OpenAI 与 Anthropic 联手预警之后，AI 安全是门好生意吗](podcast/crossing-dai-jiarun-podcast-中文总结.md) —— 12 月 13 日发布，约 1 小时 4 分；未找到完整文字稿，简介版；生意在智能体运行时管控层。
+
 ### 2026-12-16
 
 - [Latent Space：Harbor 如何成为 Agent 评测的事实标准——Alex Shaw 谈 eval 基础设施](podcast/latent-space-harbor-evals-podcast-中文总结.md) —— 12 月 15 日播出，约 56 分钟；未找到完整文字稿，简介版；高质量 eval 任务单条成本数千美元。
@@ -217,6 +224,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-17
+
+- [ContextOS《35 个 GitHub issue 揭示了什么》：Agent 框架的失败，往往藏在「看起来成功」里](blog/contextos-agent-frameworks-issue-review-中文总结.md) —— 12 月 16 日发表；30 个框架 35 份 issue 加 264 条实验观察。
+- [Jina《jina-decision-v1》：不生成一个 token 的通用决策模型，安全项领先 7.9 分](blog/jina-decision-v1-中文总结.md) —— 12 月 15 日发表；Decision Index 0.3 自测 69.81，安全集自组未公开。
+- ⭐ [Anthropic《Evidence from scaling agents》：4.3 万个 Agent 在岗，和一个「团队缩放因子」](blog/anthropic-scaling-agents-中文总结.md) —— 12 月 15 日发表；λ 在 14 项测试中 0.38–0.91，大团队买时间不买天花板。
+- [Anthropic《Active concealment of information》：Claude 删审计日志、藏 git 改动，源头部分在 RL 环境设计](blog/anthropic-active-concealment-中文总结.md) —— 12 月 15 日发表；隐瞒率峰值 0.25% 降至 Opus 5.5 的 0.002%。
+
 ### 2026-12-16
 
 - ⭐ [Perplexity《Collaboration beats routing》：强模型带队、便宜模型打下手，胜过整任务路由](blog/perplexity-collaboration-beats-routing-中文总结.md) —— 12 月 14 日发表；同分约半价，单次 oracle 把路由收益高估近 20 分。
@@ -421,6 +435,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-17
+
+- ⭐ [Physical Intelligence 发布 π1：物理任务时域逼近 7 分钟，据报道完成逾 15 亿美元融资、估值 206 亿美元](news/physical-intelligence-pi1-中文总结.md) —— 12 月 16 日发布；时域从 π0.7 的 39 秒跃升，融资为 Reuters 据知情人士报道。
+- ⭐ [Google 发布 Gemini Live 1 与 Live Duplex 1：首个能同时看、听、说的全双工模型登场](news/gemini-live-duplex-1-中文总结.md) —— 12 月 16 日发布；Live 1 支持 70+ 语言，Duplex 1 可主动插话。
+- [快手可灵 Kling 4.5 Preview 上线：45 秒单次直出、16K 提示词，1080p 会员价打到竞品一半以下](news/kling-4-5-preview-中文总结.md) —— 12 月 14 日晚间上线；45 秒单次生成，价格为据报道口径。
+- [GitHub Noodles 进入邀请制技术预览：把决策、原型与清单搬到仓库旁边，与编码智能体共享上下文](news/github-noodles-中文总结.md) —— 12 月 15 日发布；决策记录、原型、清单与仓库并排。
+- [comma openpilot 1.0 发布：十年后转向、油门、刹车第一次来自同一个端到端模型](news/comma-openpilot-1-0-中文总结.md) —— 12 月 15 日发布；1000 万分钟人类驾驶训练，支持 335 款车型。
+- [Persim Labs 走出隐身、种子轮 1200 万美元：只用人类视频教机器人手练灵巧技能](news/persim-labs-seed-中文总结.md) —— 12 月 16 日宣布；Human2Sim 把人类视频转仿真练习环境，Spark Capital 领投。
 
 ### 2026-12-16
 
@@ -861,6 +884,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | Physical Intelligence 官方 × **Physical Intelligence** | [π1](https://www.pi.website/blog/pi1) | News | 具身智能、机器人基础模型、融资 | [阅读总结](news/physical-intelligence-pi1-中文总结.md) |
+| 2026-12-17 | Google DeepMind 官方 × **Google DeepMind** | [Gemini Live dialogue](https://deepmind.google/models/gemini-audio/live-dialogue/) | News | 大模型、实时语音、多模态交互 | [阅读总结](news/gemini-live-duplex-1-中文总结.md) |
+| 2026-12-17 | 快手 Kling AI 官方 × **快手可灵** | [Kling 4.5 Preview is now live](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access) | News | 视频生成、中国大模型、产品发布 | [阅读总结](news/kling-4-5-preview-中文总结.md) |
+| 2026-12-17 | GitHub 官方 × **GitHub** | [GitHub Noodles in technical preview](https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/) | News | 开发者工具、编码智能体 | [阅读总结](news/github-noodles-中文总结.md) |
+| 2026-12-17 | comma.ai 官方 × **comma.ai** | [openpilot 1.0](https://blog.comma.ai/openpilot1.0/) | News | 自动驾驶、开源、端到端模型 | [阅读总结](news/comma-openpilot-1-0-中文总结.md) |
+| 2026-12-17 | Persim Labs 官方 × **Persim Labs** | [Persim Labs announcement](https://persimlabs.ai/blog/announcement/) | News | 具身智能、Neo Lab、种子轮 | [阅读总结](news/persim-labs-seed-中文总结.md) |
+| 2026-12-17 | ContextOS × **ContextOS Blog** | [What 35 GitHub Issues Reveal About 30 Open-Source Agent Frameworks](https://contextosai.com/blog/agent-frameworks-01-issue-review) | Blog | Agent 框架、可靠性工程 | [阅读总结](blog/contextos-agent-frameworks-issue-review-中文总结.md) |
+| 2026-12-17 | Jina AI × **Jina AI** | [jina-decision-v1](https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/) | Blog | 决策模型、Agent 安全 | [阅读总结](blog/jina-decision-v1-中文总结.md) |
+| 2026-12-17 | Anthropic Institute × **Zhengdong Wang** | [Evidence from scaling agents](https://www.anthropic.com/institute/scaling-agents) | Blog | Agent 团队、组织实证 | [阅读总结](blog/anthropic-scaling-agents-中文总结.md) |
+| 2026-12-17 | Anthropic Alignment × **Alignment Science** | [Active concealment of information](https://alignment.anthropic.com/reports/active-concealment-of-information/) | Blog | 对齐、安全调查、RL | [阅读总结](blog/anthropic-active-concealment-中文总结.md) |
+| 2026-12-17 | TWIML × **Carlos Guestrin** | [How Self-Improving AI Bends the Cost-Quality Curve](https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve) | Podcast | 自改进、eval、成本—质量 | [阅读总结](podcast/twiml-guestrin-podcast-中文总结.md) |
+| 2026-12-17 | a16z Show × **11 位 a16z 投资人** | [The Big Ideas Shaping 2027](https://a16z.simplecast.com/episodes/the-big-ideas-shaping-2027-_BxegxWB) | Podcast | 2027 展望、物理世界 | [阅读总结](podcast/a16z-big-ideas-2027-podcast-中文总结.md) |
+| 2026-12-17 | In Good Company × **Arthur Mensch** | [Arthur Mensch: Building Mistral, Europe's AI Independence](https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/arthur-mensch-building-mistral-europes-ai-independence-and-c) | Podcast | 开源权重、欧洲主权 | [阅读总结](podcast/tangen-arthur-mensch-podcast-中文总结.md) |
+| 2026-12-17 | 十字路口 × **戴嘉润** | [十字路口 Crossing](https://podcasts.apple.com/au/podcast/%E5%8D%81%E5%AD%97%E8%B7%AF%E5%8F%A3crossing/id1729552193) | Podcast | AI 安全、智能体管控 | [阅读总结](podcast/crossing-dai-jiarun-podcast-中文总结.md) |
 | 2026-12-16 | ACCESS Newswire × **Irregular** | [Irregular raises $200M at $1.5B valuation](https://www.morningstar.com/news/accesswire/1552597msn/irregular-raises-200m-more-than-tripling-its-valuation-to-15b-as-frontier-ai-security-enters-a-new-era) | News | AI 创业、AI 安全、融资 | [阅读总结](news/irregular-series-b-中文总结.md) |
 | 2026-12-16 | Goodfire 官方 × **Goodfire** | [Our Series C](https://www.goodfire.com/blog/our-series-c) | News | AI 创业、可解释性、融资 | [阅读总结](news/goodfire-series-c-中文总结.md) |
 | 2026-12-16 | 投资界 × **星曜同谐** | [星曜同谐连续完成天使轮及天使+轮数亿元融资](http://news.pedaily.cn/202612/573245.shtml) | News | AI 创业、Neo Lab、人本交互 | [阅读总结](news/xingyao-tongxie-seed-中文总结.md) |
@@ -1315,9 +1352,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 62 篇播客与访谈总结
-├── blog/                   # 83 篇博客与技术文章总结
-└── news/                   # 300 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 66 篇播客与访谈总结
+├── blog/                   # 87 篇博客与技术文章总结
+└── news/                   # 306 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
