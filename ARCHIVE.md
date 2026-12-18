@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-18
+
+- ⭐ [Latent Space：Agent 工程的现状——从任务到持久目标，LangChain 谈行为、治理与 Raven-1](podcast/latent-space-agent-engineering-podcast-中文总结.md) —— 12 月 17 日播出，约 1 小时 20 分；公开完整文字稿；专读 500 万 token 轨迹的 Raven-1。
+- [Latent Space 🔬：生物学的 GPU——Dyno 用 DNA 条形码并行测 20 万种蛋白壳](podcast/latent-space-gpu-for-biology-podcast-中文总结.md) —— 12 月 17 日播出，约 1 小时 56 分；公开完整文字稿；失败也成训练数据。
+- [No Priors Ep191：2027 年 AI 往哪走——99% 的人基本不变，1% 被超加速](podcast/no-priors-2027-podcast-中文总结.md) —— 12 月 17 日播出，约 28 分钟；公开完整文字稿；弱 RSI 已至为嘉宾判断。
+- [What's Next｜科技早知道 S10E39：国模黎明将至、美国开源复兴、AI 安全的边界在哪里](podcast/whats-next-s10e39-podcast-中文总结.md) —— 12 月 17 日播出，约 1.5 小时；未找到完整文字稿，简介版；国模与开源模型逐渐拆开。
+
 ### 2026-12-17
 
 - ⭐ [TWIML #789：Carlos Guestrin 谈自改进 AI 如何弯折成本—质量曲线](podcast/twiml-guestrin-podcast-中文总结.md) —— 12 月 16 日播出，约 1 小时 13 分；公开完整文字稿；eval、harness、工具、权重一起改。
@@ -224,6 +231,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-18
+
+- ⭐ [Hugging Face《SmolSwarm》：4 个训过的 Agent 胜过 16 个没训过的，token 少 4.8 倍](blog/hf-smolswarm-中文总结.md) —— 12 月 17 日发表；自我蒸馏协作轨迹，Solo-SFT 反而训出更差队友。
+- ⭐ [Anthropic《Introducing Claude Conjectures》：数千个 Agent 挖出几百条生物学猜想，瓶颈从想点子变成验点子](blog/anthropic-claude-conjectures-中文总结.md) —— 12 月 17 日发表；开放目录加最高 1 亿美元验证资助，未经实验确认。
+- [Latent Space《2026 年 AI 软件开发五大趋势》：瓶颈从写代码移到了审代码、安全与 token 账单](blog/latent-space-top5-dev-trends-2026-中文总结.md) —— 12 月 17 日发表；agent PR 等待 17.6 小时、黑色十月约 8.87 万 CVE。
+- [Hugging Face《Mapping the AI Evaluation Ecosystem》：谁能提前摸到前沿模型？72 家评估机构的地图](blog/hf-mapping-ai-evaluation-ecosystem-中文总结.md) —— 12 月 17 日发表；72 家中仅 31 家有发布前/嵌入式准入，美英占 81%。
+
 ### 2026-12-17
 
 - [ContextOS《35 个 GitHub issue 揭示了什么》：Agent 框架的失败，往往藏在「看起来成功」里](blog/contextos-agent-frameworks-issue-review-中文总结.md) —— 12 月 16 日发表；30 个框架 35 份 issue 加 264 条实验观察。
@@ -435,6 +449,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-18
+
+- ⭐ [Mistral 发布 Mistral 5 Nano 与 Flash（NemoChonks）：与 NVIDIA 联合预训练，95B 的 Nano 单卡可跑](news/mistral-5-nano-flash-中文总结.md) —— 12 月 17 日发布；Nano 95B/7B 激活、Flash 422B/24B 激活，改良 MIT 权重。
+- [Google 发布 Gemini Titanium：前沿网络安全模型只进审核层级 Fairwind Beacon，48 小时内测挖出逾 100 个零日](news/google-gemini-titanium-中文总结.md) —— 12 月 16 日发布；Chrome 中发现 140 个未知漏洞，均为 Google/伙伴自报。
+- [Perplexity 开源 Hydra 1 Flash：321B 多智能体研究模型 MIT 权重，基座是智谱 GLM-5.3-Flash](news/perplexity-hydra-1-flash-中文总结.md) —— 12 月 16 日发布；纯多智能体 RL 后训练，Vals 独立评测开放权重第一。
+- [字节发布 Seedance 2.6 与世界模型 Seed-World 1.0 Preview，披露豆包日均 Token 调用 400 万亿](news/bytedance-seedance-2-6-中文总结.md) —— 12 月 16 日 FORCE 大会发布；视频仅占推理 1.4% 为公司自述。
+- [Meta 发布 Muse Video 2 与 Muse Image 2：30 秒带音频视频塞进 Muse、Instagram 与广告系统](news/meta-muse-video-2-中文总结.md) —— 12 月 16 日发布；30 秒同步音频多场景拼接，带 Content Seal 水印。
+- [Vertical 走出隐身获 1500 万美元种子轮：F1 与 DeepMind 老兵要做「自主硬件工程师」](news/vertical-seed-中文总结.md) —— 12 月 17 日宣布；Founders Fund 与 Creandum 领投，客户数为公司披露口径。
 
 ### 2026-12-17
 
@@ -884,6 +907,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | Mistral 官方 × **Mistral AI** | [Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5/) | News | 开放权重、欧洲 AI、NVIDIA 合作 | [阅读总结](news/mistral-5-nano-flash-中文总结.md) |
+| 2026-12-18 | Google 官方博客 × **Google DeepMind** | [Introducing Gemini Titanium for frontier cyber defense](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | News | 网络安全、前沿模型、双用途治理 | [阅读总结](news/google-gemini-titanium-中文总结.md) |
+| 2026-12-18 | Hugging Face 模型卡 × **Perplexity** | [perplexity-ai/hydra-1-flash](https://huggingface.co/perplexity-ai/hydra-1-flash) | News | 开放权重、多智能体、强化学习 | [阅读总结](news/perplexity-hydra-1-flash-中文总结.md) |
+| 2026-12-18 | 爱范儿 × **字节跳动/火山引擎** | [刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上](https://www.ifanr.com/1701883) | News | 视频生成、世界模型、推理成本 | [阅读总结](news/bytedance-seedance-2-6-中文总结.md) |
+| 2026-12-18 | Meta 官方新闻稿 × **Meta** | [Tell Your Story With New Muse Image and Video Features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/) | News | 视频生成、图像生成、社交分发 | [阅读总结](news/meta-muse-video-2-中文总结.md) |
+| 2026-12-18 | Tech.eu × **Vertical** | [Formula 1 and DeepMind veterans launch Vertical with $15M to build an autonomous engineer](https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/) | News | neo lab、创业融资、AI for Engineering | [阅读总结](news/vertical-seed-中文总结.md) |
+| 2026-12-18 | Hugging Face Blog × **Hugging Face** | [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) | Blog | 多 Agent 协作、自我蒸馏、后训练 | [阅读总结](blog/hf-smolswarm-中文总结.md) |
+| 2026-12-18 | Anthropic × **Anthropic 分子生物学团队** | [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) | Blog | AI for Science、Agent 科研、分子生物学 | [阅读总结](blog/anthropic-claude-conjectures-中文总结.md) |
+| 2026-12-18 | Latent Space × **Latent Space** | [Top 5 AI Software Development Trends of 2026](https://latent.space/p/top-5-ai-dev-trends-2026/) | Blog | AI 工程、编码 Agent、年度综述 | [阅读总结](blog/latent-space-top5-dev-trends-2026-中文总结.md) |
+| 2026-12-18 | Hugging Face Blog × **Avijit Ghosh、Irene Solaiman** | [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem) | Blog | AI 评估、第三方评估、开放生态 | [阅读总结](blog/hf-mapping-ai-evaluation-ecosystem-中文总结.md) |
+| 2026-12-18 | Latent Space × **Harrison Chase、Julia Schottenstein** | [The State of Agent Engineering](https://latent.space/p/langchain-agents/) | Podcast | Agent 工程、LangChain、轨迹模型 | [阅读总结](podcast/latent-space-agent-engineering-podcast-中文总结.md) |
+| 2026-12-18 | Latent Space × **Adrian Veres、Sam Sinai** | [A GPU for Biology](https://www.soundcast.cc/shows/latent-space-the-ai-engineer-podcast/a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics) | Podcast | AI for Science、基因药物、多重化实验 | [阅读总结](podcast/latent-space-gpu-for-biology-podcast-中文总结.md) |
+| 2026-12-18 | No Priors × **Sarah Guo、Elad Gil** | [What's Next in AI for 2027?](https://www.soundcast.cc/shows/no-priors) | Podcast | 2027 展望、RSI、生物与机器人 | [阅读总结](podcast/no-priors-2027-podcast-中文总结.md) |
+| 2026-12-18 | What's Next｜科技早知道 × **王铁震、高宁** | [年终总结3：国模黎明将至、美国开源复兴、AI 安全的边界在哪里？ S10E39](https://poddtoppen.se/podcast/1494812579/whats-next%E7%A7%91%E6%8A%80%E6%97%A9%E7%9F%A5%E9%81%93/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%933%E5%9B%BD%E6%A8%A1%E9%BB%8E%E6%98%8E%E5%B0%86%E8%87%B3%E7%BE%8C%E5%9B%BD%E5%BC%80%E6%BA%90%E5%A4%8D%E5%85%B4ai-%E5%AE%89%E5%85%A8%E7%9A%84%E8%BE%B9%E7%95%8C%E5%9C%A8%E5%93%AA%E9%87%8C-s10e39) | Podcast | 开源大模型、国模、AI 安全 | [阅读总结](podcast/whats-next-s10e39-podcast-中文总结.md) |
 | 2026-12-17 | Physical Intelligence 官方 × **Physical Intelligence** | [π1](https://www.pi.website/blog/pi1) | News | 具身智能、机器人基础模型、融资 | [阅读总结](news/physical-intelligence-pi1-中文总结.md) |
 | 2026-12-17 | Google DeepMind 官方 × **Google DeepMind** | [Gemini Live dialogue](https://deepmind.google/models/gemini-audio/live-dialogue/) | News | 大模型、实时语音、多模态交互 | [阅读总结](news/gemini-live-duplex-1-中文总结.md) |
 | 2026-12-17 | 快手 Kling AI 官方 × **快手可灵** | [Kling 4.5 Preview is now live](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access) | News | 视频生成、中国大模型、产品发布 | [阅读总结](news/kling-4-5-preview-中文总结.md) |
@@ -1352,9 +1389,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 66 篇播客与访谈总结
-├── blog/                   # 87 篇博客与技术文章总结
-└── news/                   # 306 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 70 篇播客与访谈总结
+├── blog/                   # 91 篇博客与技术文章总结
+└── news/                   # 312 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
