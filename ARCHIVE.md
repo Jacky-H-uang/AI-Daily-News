@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-19
+
+- ⭐ [Latent Space：黑灯工厂是胡扯——Atlassian CEO 谈 Agent 要加入团队，而非取代团队](podcast/latent-space-dark-factories-atlassian-podcast-中文总结.md) —— 12 月 18 日播出，约 56 分钟；公开完整文字稿；四模态加 2500 亿对象图谱选上下文（本期 Atlassian 赞助，已披露）。
+- [硅谷101：代码不再稀缺——阿里云三位高管谈 AI Coding 的提效悖论与能力分权](podcast/guigu101-aliyun-ai-coding-podcast-中文总结.md) —— 12 月 18 日播出，约 70 分钟；未找到公开完整文字稿，依据简介加分节笔记；瓶颈转移到需求与测试。
+- [a16z：AI 建设背后的资本——Blue Owl 联合 CEO 谈万亿级数字基础设施如何融资](podcast/a16z-capital-behind-ai-buildout-podcast-中文总结.md) —— 12 月 18 日播出，约 50 分钟；公开完整文字稿；20 年三重净租赁与五路资本拼装。
+- [Cognitive Revolution：网络将认识你——Agent 前沿、6.3 的品味与给 AI 立 Glass–Steagall](podcast/cognitive-revolution-network-will-know-you-podcast-中文总结.md) —— 12 月 18 日播出，约 1 小时 57 分；公开完整文字稿；PR 风险评级与结构分离。
+
 ### 2026-12-18
 
 - ⭐ [Latent Space：Agent 工程的现状——从任务到持久目标，LangChain 谈行为、治理与 Raven-1](podcast/latent-space-agent-engineering-podcast-中文总结.md) —— 12 月 17 日播出，约 1 小时 20 分；公开完整文字稿；专读 500 万 token 轨迹的 Raven-1。
@@ -231,6 +238,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-19
+
+- ⭐ [OpenAI《Staying in the loop》：Codex 在替研究者做设计决策，而他们最重要的问题只答对 51%](blog/openai-staying-in-the-loop-中文总结.md) —— 12 月 18 日发表；15 万内部会话，设计决策 4→11 月涨 16 倍，自我感觉与真实理解脱钩。
+- [Google Research《用 Gemini 发现数学证明》：Cogentic 多 Agent 系统啃下八个几十年老问题](blog/google-cogentic-math-proofs-中文总结.md) —— 12 月 18 日发表；整数分解、近似纳什均衡等八个界被推进，专家验证或 Lean 4 机器检验。
+- [Anthropic《如何评测新模型》：六个团队的四条实战经验，公开榜单已经不够用了](blog/anthropic-evaluate-new-models-中文总结.md) —— 12 月 17 日发表；effort 全档重扫，新模型 medium 打平旧模型 extra-high、token 少 53%。
+- [Ai2《把分割与无文本指向塞进 vLLM》：Molmo 3 的注意力指向头与一堆 side-channel hack](blog/ai2-molmo3-vllm-中文总结.md) —— 12 月 17 日发表；注意力指向代替文本坐标，插件式塞进 vLLM 与 infrastructure lock-in 反思。
+
 ### 2026-12-18
 
 - ⭐ [Hugging Face《SmolSwarm》：4 个训过的 Agent 胜过 16 个没训过的，token 少 4.8 倍](blog/hf-smolswarm-中文总结.md) —— 12 月 17 日发表；自我蒸馏协作轨迹，Solo-SFT 反而训出更差队友。
@@ -449,6 +463,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-19
+
+- ⭐ [Thinking Machines Lab 发布 Inkling Interaction：边聊边看边分叉干活，实时模型把「何时开口」也学进模型](news/thinking-machines-inkling-interaction-中文总结.md) —— 12 月 17 日发布；约 410B/11.6B 激活，fork 并行调工具与后台任务，playground 与 API 等待名单开放。
+- ⭐ [《Science》把「AI 变革数学研究」选为 2026 年度突破：黎曼猜想与千禧年难题接连被宣称攻克，验证却跟不上生成](news/science-breakthrough-ai-math-中文总结.md) —— 12 月 17 日宣布；证明的审查与理解远跟不上生成速度。
+- [LionsBot 完成 8440 万美元 B2 轮：8000 台清洁机器人在跑，德国 Freudenberg 押注其具身 AI 子公司 Griffin Labs](news/lionsbot-series-b2-84m-中文总结.md) —— 12 月 18 日宣布；8000 多台清洁机器人部署 40 多国，资金投具身 AI 子公司。
+- [Solid 完成 600 万美元种子轮：给每个智能体一台机器、一个账户和一笔预算，卖的是模型之上的执行层](news/solid-seed-6m-中文总结.md) —— 12 月 17 日宣布；Glasswing 与 Runa 共同领投，可调用 Codex 与 Claude Code。
+- [Google DeepMind 发布 EmbeddingGemma for Biomedicine：270M/440M 把影像、病历与单细胞塞进同一向量空间，可离线跑在医院内](news/embeddinggemma-biomedicine-中文总结.md) —— 12 月 17 日发布；统一 768 维，离线私有检索与 RAG。
+- [Anthropic 上线 Claude Quick Write 与实时翻译：按住快捷键在几乎任何应用里口述，听写扩到 60 种语言](news/claude-quick-write-中文总结.md) —— 12 月 17 日上线 beta；听写 60 种语言、语音模式 50 种并可边聊边派活。
 
 ### 2026-12-18
 
@@ -907,6 +930,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 | Thinking Machines Lab 官方 × **Thinking Machines Lab** | [Introducing Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/) | News | neo labs、实时多模态模型、语音智能体 | [阅读总结](news/thinking-machines-inkling-interaction-中文总结.md) |
+| 2026-12-19 | 新华社 × **Science** | [AI's math revolution named Science's 2026 Breakthrough of the Year, with Chinese advances among runners-up](https://english.news.cn/20261218/397b4de9370641eca25a9c02a5286116/c.html) | News | AI for Science、数学、年度盘点 | [阅读总结](news/science-breakthrough-ai-math-中文总结.md) |
+| 2026-12-19 | LionsBot 官方新闻稿 × **LionsBot International** | [LionsBot Secures Freudenberg Backing in Series B2](https://www.lionsbot.com/news/series-b2-freudenberg-2026) | News | AI 创业公司融资、具身智能、清洁机器人 | [阅读总结](news/lionsbot-series-b2-84m-中文总结.md) |
+| 2026-12-19 | Solid 官方 × **Solid** | [Solid Raises $6M Seed to Deliver Autonomous Business Operations](https://solid.tech/news/seed-round) | News | AI 创业公司融资、企业智能体、agent runtime | [阅读总结](news/solid-seed-6m-中文总结.md) |
+| 2026-12-19 | Google 官方博客 × **Google DeepMind** | [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) | News | 医疗 AI、开放模型、多模态嵌入 | [阅读总结](news/embeddinggemma-biomedicine-中文总结.md) |
+| 2026-12-19 | Anthropic / Claude 官方 × **Anthropic** | [Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type) | News | 产品发布、语音交互、桌面智能体入口 | [阅读总结](news/claude-quick-write-中文总结.md) |
+| 2026-12-19 | OpenAI × **OpenAI** | [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research/) | Blog | Agent 监督、AI 研究自动化、人类理解 | [阅读总结](blog/openai-staying-in-the-loop-中文总结.md) |
+| 2026-12-19 | Google Research × **Aranyak Mehta / Cogentic 团队** | [Mathematical proof discovery with Gemini](https://research.google/blog/mathematical-proof-discovery-with-gemini) | Blog | AI 数学、多 Agent 系统、形式化验证 | [阅读总结](blog/google-cogentic-math-proofs-中文总结.md) |
+| 2026-12-19 | Anthropic Claude 博客 × **Anthropic** | [How to evaluate new models: four best practices from six teams](https://claude.com/resources/articles/how-teams-evaluate-new-models) | Blog | 模型评测、Agent eval、成本与质量权衡 | [阅读总结](blog/anthropic-evaluate-new-models-中文总结.md) |
+| 2026-12-19 | Hugging Face 博客 × **Christopher Clark / Ai2** | [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) | Blog | 视觉语言模型、视觉 grounding、推理基础设施 | [阅读总结](blog/ai2-molmo3-vllm-中文总结.md) |
+| 2026-12-19 | Latent Space × **Mike Cannon-Brookes** | [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](https://latent.space/p/atlassian/) | Podcast | Agent协作模态、Teamwork Graph、软件工厂 | [阅读总结](podcast/latent-space-dark-factories-atlassian-podcast-中文总结.md) |
+| 2026-12-19 | 硅谷101 × **韩鸿源、丁宇、周琦** | [代码不再稀缺：AI如何真正成为一家企业的生产力？｜对话阿里云](https://www.bilibili.com/video/BV12rU8ziEoc) | Podcast | AI Coding、提效悖论、能力分权 | [阅读总结](podcast/guigu101-aliyun-ai-coding-podcast-中文总结.md) |
+| 2026-12-19 | The a16z Show × **Marc Lipschultz** | [The Capital Behind the AI Buildout \| Blue Owl's Marc Lipschultz](https://www.goloudnow.com/podcasts/the-a16z-show-381/the-capital-behind-the-ai-buildout-blue-owls-marc-lipschultz-624080) | Podcast | 私募信贷、数据中心融资、资本栈 | [阅读总结](podcast/a16z-capital-behind-ai-buildout-podcast-中文总结.md) |
+| 2026-12-19 | The Cognitive Revolution × **Daniel Miessler、Zach Lloyd、Scott Stephenson、Tim Duignan** | [AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?](https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/) | Podcast | 个人Agent、软件工厂、AI治理 | [阅读总结](podcast/cognitive-revolution-network-will-know-you-podcast-中文总结.md) |
 | 2026-12-18 | Mistral 官方 × **Mistral AI** | [Mistral 5. Nano and Flash](https://mistral.ai/news/mistral-5/) | News | 开放权重、欧洲 AI、NVIDIA 合作 | [阅读总结](news/mistral-5-nano-flash-中文总结.md) |
 | 2026-12-18 | Google 官方博客 × **Google DeepMind** | [Introducing Gemini Titanium for frontier cyber defense](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | News | 网络安全、前沿模型、双用途治理 | [阅读总结](news/google-gemini-titanium-中文总结.md) |
 | 2026-12-18 | Hugging Face 模型卡 × **Perplexity** | [perplexity-ai/hydra-1-flash](https://huggingface.co/perplexity-ai/hydra-1-flash) | News | 开放权重、多智能体、强化学习 | [阅读总结](news/perplexity-hydra-1-flash-中文总结.md) |
@@ -1389,9 +1426,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 70 篇播客与访谈总结
-├── blog/                   # 91 篇博客与技术文章总结
-└── news/                   # 312 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 74 篇播客与访谈总结
+├── blog/                   # 95 篇博客与技术文章总结
+└── news/                   # 318 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
