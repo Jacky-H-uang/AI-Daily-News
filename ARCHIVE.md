@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-21
+
+- ⭐ [晚点聊 193：对话妙动杨硕——机器人工程师也可以很浪漫](podcast/latetalk-193-yang-shuo-podcast-中文总结.md) —— 12 月 18 日播出，约 3 小时 49 分；公开完整逐字稿；不直奔人形、先做双轮足 Beni 跑通商业闭环。
+- [The a16z Show：通往 AGI 之路穿过企业——OpenAI 首席经济学家 Ronnie Chatterji](podcast/a16z-agi-enterprise-chatterji-podcast-中文总结.md) —— 12 月 20 日播出，约 1 小时 19 分；公开完整文字稿；深度而非广度，前 10% 企业与中位数差距扩大。
+- [Dialectic × Martin Casado：去找前沿——资本能直接买创新，但前沿实验室拿不走全部价值](podcast/a16z-martin-casado-frontier-podcast-中文总结.md) —— 12 月 19 日播出，约 1 小时 59 分；公开完整文字稿；限制是野心，任务是 endure 不是 hustle。
+- [Next Token Weekly #015：Astra 6.3 开启许愿编程新时代，释放野心从 Build 到 Sell](podcast/next-token-weekly-015-podcast-中文总结.md) —— 12 月 21 日凌晨上线，约 1 小时 53 分；官方完整文字稿；软件一夜能做好之后，把 Agent 派去找用户。
+
 ### 2026-12-19
 
 - ⭐ [Latent Space：黑灯工厂是胡扯——Atlassian CEO 谈 Agent 要加入团队，而非取代团队](podcast/latent-space-dark-factories-atlassian-podcast-中文总结.md) —— 12 月 18 日播出，约 56 分钟；公开完整文字稿；四模态加 2500 亿对象图谱选上下文（本期 Atlassian 赞助，已披露）。
@@ -238,6 +245,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-21
+
+- ⭐ [Anthropic《Expanding our safeguards on AI research》：下一代 Opus 起屏蔽 LLM 预训练研究，公开模型被主动放慢](blog/anthropic-safeguards-ai-research-中文总结.md) —— 12 月 18 日发表；屏蔽数据/tokenizer/架构/优化器/scaling，compute multipliers 不可召回。
+- [Hugging Face《The finest Qwen4 harness adapters》：一个 LoRA adapter 通吃三档推理，最简配方反而赢了文献改良](blog/hf-qwen4-harness-adapters-中文总结.md) —— 12 月 18 日发表；单 adapter 三档推理，baseline 省 19% token、精度 −0.4 点。
+- [Google Research《Beyond the bottleneck》：Model Specializer 自动微调的真本事是修数据，不是调参](blog/google-model-specializer-中文总结.md) —— 12 月 18 日发表；增益主来自防泄漏与拒误导指标，Auditor 对执行回执硬否决。
+- [LangChain《Building a CLI for coding agents》：CLI 的第一用户已从人变成 agent，五原则重建 LangSmith](blog/langchain-cli-coding-agents-中文总结.md) —— 12 月 18 日发表；错误写明修法、复合命令省 30–78% token，含诚实 benchmark。
+
 ### 2026-12-19
 
 - ⭐ [OpenAI《Staying in the loop》：Codex 在替研究者做设计决策，而他们最重要的问题只答对 51%](blog/openai-staying-in-the-loop-中文总结.md) —— 12 月 18 日发表；15 万内部会话，设计决策 4→11 月涨 16 倍，自我感觉与真实理解脱钩。
@@ -463,6 +477,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-21
+
+- ⭐ [Meta 开源 Muse Glimmer 1.5：30B 本地智能体模型 Apache 2.0，单卡跑满 1M 上下文](news/meta-muse-glimmer-1-5-中文总结.md) —— 12 月 18 日发布；约 29.6B 稠密多模态，DeepSWE 74.1，INT4/NVFP4 与本地推理包同步开源。
+- [Google 发布 Gemini Helium：同价替换 Hydrogen，把便宜快的子智能体层做成默认](news/google-gemini-helium-中文总结.md) —— 12 月 18 日发布；$1.50/$7.50 同价、1M 上下文，默认档少 40% 以上输出 token。
+- [OpenAI 发布 GPT-Live-1.2：全双工视频语音模型，同时听、说、看](news/openai-gpt-live-1-2-中文总结.md) —— 12 月 18 日发布；付费档默认语音并开放 API，41 个声音含普通话。
+- ⭐ [Prime Intellect 发布 INTELLECT-4：284B 开放权重递归智能体模型，连训练栈一起开源](news/prime-intellect-intellect-4-中文总结.md) —— 12 月 18 日发布；284B MoE/13B 激活、MIT，权重与 prime-rl/verifiers/Prime Agent 一并开源。
+- [据报道：Current Research Labs 谈判以 25 亿美元估值融资至少 2 亿美元，尚未官宣](news/current-research-labs-2-5b-中文总结.md) —— Forbes 12 月 18 日据报道；前 Anthropic 研究员团队押注 flow mapping，谈判价非成交价。
+- [Sterling 完成 3000 万美元种子轮：每月 30 美元、能用短信指挥的 AI 股票研究订阅](news/sterling-seed-30m-中文总结.md) —— 12 月 18 日宣布；投后估值 1.25 亿美元，Lightspeed 与 Ribbit 共同领投。
 
 ### 2026-12-19
 
@@ -930,6 +953,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | Meta 官方 × **Meta Superintelligence Labs** | [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5) | News | 开源模型、本地智能体、Apache 2.0 | [阅读总结](news/meta-muse-glimmer-1-5-中文总结.md) |
+| 2026-12-21 | Google 官方博客 × **Google DeepMind** | [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | News | 大模型发布、智能体基础设施 | [阅读总结](news/google-gemini-helium-中文总结.md) |
+| 2026-12-21 | OpenAI 官方 × **OpenAI** | [Introducing GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/) | News | 实时多模态模型、语音智能体 | [阅读总结](news/openai-gpt-live-1-2-中文总结.md) |
+| 2026-12-21 | Prime Intellect 官方 × **Prime Intellect** | [INTELLECT-4](https://www.primeintellect.ai/blog/intellect-4) | News | neo labs、开源模型、智能体后训练 | [阅读总结](news/prime-intellect-intellect-4-中文总结.md) |
+| 2026-12-21 | Forbes（转载） × **Current Research Labs** | [Former Anthropic Researcher In Talks To Raise $200 Million For Neolab](https://ramaonhealthcare.com/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/) | News | neo labs、融资（据报道） | [阅读总结](news/current-research-labs-2-5b-中文总结.md) |
+| 2026-12-21 | Dealroom × **Sterling** | [Sterling raises $30M seed for AI stock research aimed at retail investors](https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/) | News | AI 创业公司融资、金融智能体 | [阅读总结](news/sterling-seed-30m-中文总结.md) |
+| 2026-12-21 | Anthropic × **Sam McCandlish** | [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) | Blog | AI 安全、模型能力限制、负责任扩展 | [阅读总结](blog/anthropic-safeguards-ai-research-中文总结.md) |
+| 2026-12-21 | Hugging Face 博客 × **Hugging Face harness-hub 团队** | [The finest Qwen4 harness adapters](https://huggingface.co/blog/qwen4-harness-adapters) | Blog | Agent 训练、GRPO、LoRA | [阅读总结](blog/hf-qwen4-harness-adapters-中文总结.md) |
+| 2026-12-21 | Google Research × **Peggy Bui、Andy Gao** | [Beyond the bottleneck: Rapid AI prototyping with Model Specializer](https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/) | Blog | 生物医学 AI、自动微调、数据卫生 | [阅读总结](blog/google-model-specializer-中文总结.md) |
+| 2026-12-21 | LangChain 博客 × **LangChain LangSmith 团队** | [Building a CLI for coding agents](https://www.langchain.com/blog/building-a-cli-for-coding-agents) | Blog | 开发者工具、编码 Agent、CLI 设计 | [阅读总结](blog/langchain-cli-coding-agents-中文总结.md) |
+| 2026-12-21 | 晚点聊 LateTalk × **杨硕** | [193: 对话妙动杨硕：机器人工程师也可以很浪漫](https://podcast.latepost.com/193) | Podcast | 具身智能、人形机器人、创业 | [阅读总结](podcast/latetalk-193-yang-shuo-podcast-中文总结.md) |
+| 2026-12-21 | The a16z Show × **Ronnie Chatterji** | [The Path to AGI Runs Through the Enterprise](https://vo.fm/podcast/the-a16z-show/the-path-to-agi-runs-through-the-enterprise-openais-ronnie-YhV2NRTS) | Podcast | 企业 AI、生产率、组织变革 | [阅读总结](podcast/a16z-agi-enterprise-chatterji-podcast-中文总结.md) |
+| 2026-12-21 | Dialectic × **Martin Casado** | [Martin Casado: Go Find the Frontier](https://dialectic.fm/martin-casado) | Podcast | AI 投资、资本与创新、前沿实验室 | [阅读总结](podcast/a16z-martin-casado-frontier-podcast-中文总结.md) |
+| 2026-12-21 | Next Token｜词元之外 × **歸藏、向阳乔木、橘子、杨攀** | [Next Token Weekly #015](https://www.xiaoyuzhoufm.com/episode/6b27fd93ee39310e2e067d4f) | Podcast | 许愿编程、Agent 增长、独立开发 | [阅读总结](podcast/next-token-weekly-015-podcast-中文总结.md) |
 | 2026-12-19 | Thinking Machines Lab 官方 × **Thinking Machines Lab** | [Introducing Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/) | News | neo labs、实时多模态模型、语音智能体 | [阅读总结](news/thinking-machines-inkling-interaction-中文总结.md) |
 | 2026-12-19 | 新华社 × **Science** | [AI's math revolution named Science's 2026 Breakthrough of the Year, with Chinese advances among runners-up](https://english.news.cn/20261218/397b4de9370641eca25a9c02a5286116/c.html) | News | AI for Science、数学、年度盘点 | [阅读总结](news/science-breakthrough-ai-math-中文总结.md) |
 | 2026-12-19 | LionsBot 官方新闻稿 × **LionsBot International** | [LionsBot Secures Freudenberg Backing in Series B2](https://www.lionsbot.com/news/series-b2-freudenberg-2026) | News | AI 创业公司融资、具身智能、清洁机器人 | [阅读总结](news/lionsbot-series-b2-84m-中文总结.md) |
@@ -1426,9 +1463,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 74 篇播客与访谈总结
-├── blog/                   # 95 篇博客与技术文章总结
-└── news/                   # 318 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 78 篇播客与访谈总结
+├── blog/                   # 99 篇博客与技术文章总结
+└── news/                   # 324 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
