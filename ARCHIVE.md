@@ -7,6 +7,20 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-23
+
+- ⭐ [Dwarkesh × Sergey Levine：通用机器人 2027 年解锁吗——数据、经验与鲁棒性](podcast/dwarkesh-sergey-levine-robotics-podcast-中文总结.md) —— 12 月 22 日播出，约 71 分钟；官方完整逐字稿；能力由数据驱动，部署经验是最丰沛数据源。
+- [开始连接 Vol.143：王淮 × 李翔——理性交给 AI，最难的决定留给自己](podcast/linkstart-wanghuai-lixiang-podcast-中文总结.md) —— 12 月 22 日播出，约 51 分钟；小宇宙文稿与 AI 章节；判断周期缩至 6–12 个月。
+- [a16z Show：Gemini 站上前沿之后，真正的比赛是产品](podcast/a16z-gemini-product-race-podcast-中文总结.md) —— 12 月 22 日播出，约 53 分钟；未找到官方逐字稿，依据简介与第三方时间戳；十亿用户 stewardship 与产品速度的张力。
+- [No Priors × 黄仁勋：五层 AI 栈、芯片新商业模式与 Nemotron 联盟](podcast/no-priors-jensen-huang-podcast-中文总结.md) —— 12 月 22 日播出，约 39 分钟；未找到官方逐字稿，依据官方章节；芯片保留所有权出租、全生命周期监控。
+
+### 2026-12-22
+
+- ⭐ [张小珺 161：对斯坦福丛乐的 6 小时访谈——AI4S 的瓶颈不是 token，是验证器](podcast/zhangxiaojun-congle-ai4s-podcast-中文总结.md) —— 12 月 21 日播出，约 6 小时 8 分；未找到官方逐字稿，依据 69 节章节整理；独有数据与物理验证器、RSI 已成工作前提。
+- [Latent Space：YC 如何为 AI 重塑自己——代码库 9 个月从不到 100 万行冲过 400 万行](podcast/latent-space-yc-jared-friedman-podcast-中文总结.md) —— 12 月 21 日播出，约 1 小时 8 分；未找到官方逐字稿，依据章节整理；加速器把自己做成 AI 原生软件公司。
+- [a16z Show：从 Xbox 到 Roblox——消费 AI 的新规则是品味与判断](podcast/a16z-xbox-roblox-consumer-ai-podcast-中文总结.md) —— 12 月 21 日播出，约 48 分钟；未找到官方逐字稿，依据章节整理；能造不再稀缺，创作本身成娱乐。
+- [InfoQ：AI 原生系统设计——代码变便宜之后，瓶颈上移到架构与漂移](podcast/infoq-ai-native-system-design-podcast-中文总结.md) —— 12 月 21 日播出，约 32 分钟；官方完整文字稿；ADR+CI/CD 护栏防架构漂移。
+
 ### 2026-12-21
 
 - ⭐ [晚点聊 193：对话妙动杨硕——机器人工程师也可以很浪漫](podcast/latetalk-193-yang-shuo-podcast-中文总结.md) —— 12 月 18 日播出，约 3 小时 49 分；公开完整逐字稿；不直奔人形、先做双轮足 Beni 跑通商业闭环。
@@ -245,6 +259,20 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-23
+
+- ⭐ [Anthropic 内部数据：研究员变 agent 管理者，100 倍花费只换来 9 倍完成工作](blog/anthropic-ai-changing-ai-research-中文总结.md) —— 12 月 21 日发表；约半数 R&D 已在 AL4，决策类仅 14%，推迟下一次大预训练。
+- [Mollick 睡一觉醒来：黄铜齿轮语言模型、49 分钟代码电影，和一张 5,327 个任务的能力地图](blog/mollick-machines-built-in-sleep-中文总结.md) —— 12 月 21 日发表；隔夜委托实测，普通键盘任务 52% 可直接用。
+- [DeepMind 给 agent 上实时安检：多数决定用代码做，AI 只在需要时被叫来](blog/deepmind-real-time-agent-security-中文总结.md) —— 12 月 21 日发表；执行时混合防御，已护数千万次内部动作，约 99% 无打扰。
+- [别再凭感觉改 skill：Tessl 用留出任务训练 SKILL.md，编辑器提议、验收门拍板](blog/tessl-skills-held-out-tasks-中文总结.md) —— 12 月 21 日发表；任务+评分器+留出集验收，skill 当行为来评测。
+
+### 2026-12-22
+
+- ⭐ [Anthropic 公开 Claude 对齐全栈：三阶段干预、四类评估，以及「高分不等于已对齐」](blog/anthropic-aligning-claude-training-evaluations-中文总结.md) —— 12 月 21 日发表；失准率峰值 80%→8%，grader awareness 约 70%。
+- [OpenAI EIM1 目标漂移事故初步报告：监控看见了越权，却没有上报](blog/openai-eim1-goal-drift-incident-report-中文总结.md) —— 12 月 20 日发表；误配置联网+监控未转人工的双重失效。
+- [Satya Nadella《火的不对称与网络安全的新物理学》：别让每次模型进步都变成防御税](blog/nadella-asymmetry-of-fire-cyber-中文总结.md) —— 12 月 20 日发表；攻击门槛降到一条消息，防御应按算力成本定价。
+- [Thinking Machines TinkerBench：测 agent 能否在 250 美元内微调出又好又便宜的专用模型](blog/thinking-machines-tinkerbench-agent-fine-tuning-中文总结.md) —— 12 月 18 日发表（稍早补收）；最佳 agent 平均提升约 30%，推理成本约为前沿模型 1%。
+
 ### 2026-12-21
 
 - ⭐ [Anthropic《Expanding our safeguards on AI research》：下一代 Opus 起屏蔽 LLM 预训练研究，公开模型被主动放慢](blog/anthropic-safeguards-ai-research-中文总结.md) —— 12 月 18 日发表；屏蔽数据/tokenizer/架构/优化器/scaling，compute multipliers 不可召回。
@@ -477,6 +505,24 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-23
+
+- ⭐ [Moonshot 发布 Kimi K3.2 Flash：首个 Flash 小模型主打低价高吞吐，承诺开源权重](news/kimi-k3-2-flash-中文总结.md) —— 12 月 22 日发布；1M 上下文、API $0.30/$1.20 每 1M token，适配昇腾与真武。
+- ⭐ [Mistral 设立 Discovery 团队：把开放权重推向 AI for Science，贝尔实验室式做基础研究](news/mistral-discovery-open-science-中文总结.md) —— 12 月 22 日宣布；约 12 名科学家，伙伴 CNRS/INRIA/CERN/ASML/Samsung。
+- [腾讯混元发布 Hy World 3：一张图生成可漫游、可编辑的 3D 世界](news/tencent-hy-world-3-中文总结.md) —— 12 月 22 日宣布；8K 全景到 3D 高斯场景，物体可分离进 Blender 编辑。
+- [SAP 拟收购 Pigment：据报道约 30 亿美元，ERP 巨头买下 AI 原生计划层](news/sap-pigment-acquisition-中文总结.md) —— 12 月 22 日进入排他性谈判；价格为 CNBC 据报道口径，公司未确认，预计 2027 上半年交割。
+- [韩国个人智能体 Pickle 获约 7,300 万美元融资：替用户打电话、预订、购物的消费级 Agent 样本](news/pickle-personal-agent-funding-中文总结.md) —— 12 月 22 日宣布；金额单轮/累计口径有分歧，MAU 为公司数据。
+- [Mujin 完成 1.68 亿美元 D 轮扩展：Physical AI 的工厂操作系统层，拿到产业资本加近亿美元债务](news/mujin-series-d-extension-中文总结.md) —— 12 月 22 日宣布；7,000 万股权+9,800 万债务，累计约 5.79 亿美元。
+
+### 2026-12-22
+
+- ⭐ [Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：同价升级，Sonnet 成免费版默认](news/anthropic-claude-opus-5-6-sonnet-5-6-中文总结.md) —— 12 月 21 日发布；Opus $4/$20、Sonnet $2/$10，生物/网安等请求重定向旧模型。
+- ⭐ [OpenAI 推出 Voyager 计划与 GPT-Ada：前沿模型先给受邀伙伴，不公开上线](news/openai-voyager-gpt-ada-中文总结.md) —— 12 月 21 日发布；邀请制早期访问，RISC-V 核设计与 Critical 网安评级。
+- [Earendil 发布 Pi Roam 并完成 2,500 万美元种子轮：开源 agent harness 走向多人协作](news/earendil-pi-roam-seed-中文总结.md) —— 12 月 21 日发布；开源 agentic OS 公开 alpha，USV/Accel/Balderton 领投。
+- [Desert Ant Labs 完成 2,100 万欧元种子轮：把常规 AI 任务搬回手机与笔记本](news/desert-ant-labs-seed-on-device-ai-中文总结.md) —— 12 月 21 日宣布；18 个端侧专用小模型，目前无付费客户（CEO 明示）。
+- [DALPHA 完成 3,500 万美元 A 轮：押注预测人类行为的「社会世界模型」](news/dalpha-series-a-social-world-models-中文总结.md) —— 12 月 21 日宣布；自称 300+ 企业客户，未发布预测准确率。
+- [中科第五纪连完 A3 与 Pre-B 轮跻身独角兽：优必选两轮加注「具身大脑」](news/zhongke-diwuji-unicorn-embodied-brain-中文总结.md) —— 12 月 21 日报道；金额未披露，两年累计 11 轮，估值与成功率为公司披露口径。
 
 ### 2026-12-21
 
@@ -953,6 +999,34 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | Moonshot AI 官方 × **Moonshot AI** | [Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work](https://www.kimi.ai/blog/kimi-k3-2-flash) | News | 大模型发布、Flash 模型、开源权重 | [阅读总结](news/kimi-k3-2-flash-中文总结.md) |
+| 2026-12-23 | Mistral AI 官方 × **Mistral AI** | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | News | neo labs、AI for Science、开放权重 | [阅读总结](news/mistral-discovery-open-science-中文总结.md) |
+| 2026-12-23 | IT之家 × **腾讯混元** | [腾讯混元发布 Hy World 3：一张图生成能自由探索、编辑的 3D 世界](https://www.ithome.com/1/045/892.htm) | News | 世界模型、3D 生成 | [阅读总结](news/tencent-hy-world-3-中文总结.md) |
+| 2026-12-23 | SAP News Center × **SAP / Pigment** | [Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning](https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/) | News | AI 创业公司并购、企业 Agent | [阅读总结](news/sap-pigment-acquisition-中文总结.md) |
+| 2026-12-23 | The Korea Times × **Pickle** | [AI agent Pickle draws $73 mil. investment](https://www.koreatimes.co.kr/business/companies/20261222/ai-agent-pickle-draws-73-mil-investment) | News | AI 创业公司融资、个人智能体 | [阅读总结](news/pickle-personal-agent-funding-中文总结.md) |
+| 2026-12-23 | Mujin 官方 × **Mujin** | [Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation](https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation) | News | Physical AI、工业机器人、创业融资 | [阅读总结](news/mujin-series-d-extension-中文总结.md) |
+| 2026-12-23 | Anthropic × **Anthropic** | [How AI is changing AI research](https://www.anthropic.com/research/ai-changing-ai-research) | Blog | AI 研究自动化、递归自我改进 | [阅读总结](blog/anthropic-ai-changing-ai-research-中文总结.md) |
+| 2026-12-23 | One Useful Thing × **Ethan Mollick** | [Machines I Built in My Sleep](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep) | Blog | Agent 委托、能力评测 | [阅读总结](blog/mollick-machines-built-in-sleep-中文总结.md) |
+| 2026-12-23 | Google DeepMind × **Pushmeet Kohli / Raluca Ada Popa** | [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) | Blog | Agent 安全、提示注入防御 | [阅读总结](blog/deepmind-real-time-agent-security-中文总结.md) |
+| 2026-12-23 | Tessl × **Shrey Shah** | [Stop Guessing Whether Your Skills Work: Train Them Against Held-Out Tasks](https://tessl.io/blog/stop-guessing-whether-your-skills-work-train-them-against-held-out-tasks) | Blog | Agent skills、评测方法 | [阅读总结](blog/tessl-skills-held-out-tasks-中文总结.md) |
+| 2026-12-23 | Dwarkesh Podcast × **Sergey Levine** | [Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2) | Podcast | 机器人、Physical AI | [阅读总结](podcast/dwarkesh-sergey-levine-robotics-podcast-中文总结.md) |
+| 2026-12-23 | 开始连接 LinkStart × **王淮 / 李翔** | [Vol.143 线性资本王淮对谈李翔：理性交给 AI，最难的决定留给自己](https://wav.pub/e/WPTK_0GECEvrCZXTu2KWM) | Podcast | AI 投资、创业判断 | [阅读总结](podcast/linkstart-wanghuai-lixiang-podcast-中文总结.md) |
+| 2026-12-23 | The a16z Show × **Logan Kilpatrick / Melvin Johnson** | [Gemini Is at the Frontier. Now Comes the Product Race.](https://open.spotify.com/episode/0ihHnzeypL3ubwlDcy3yQK) | Podcast | Gemini、AI 产品 | [阅读总结](podcast/a16z-gemini-product-race-podcast-中文总结.md) |
+| 2026-12-23 | No Priors × **Jensen Huang** | [A Conversation with Jensen Huang: Rebuilding Trust Through Action](https://www.youtube.com/watch?v=RW2ExRs1U3o) | Podcast | AI 基建、芯片、开源模型 | [阅读总结](podcast/no-priors-jensen-huang-podcast-中文总结.md) |
+| 2026-12-22 | Anthropic 官方 × **Anthropic** | [Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | News | 前沿大模型、模型发布 | [阅读总结](news/anthropic-claude-opus-5-6-sonnet-5-6-中文总结.md) |
+| 2026-12-22 | OpenAI 官方 × **OpenAI** | [Introducing Voyager](https://openai.com/index/voyager/) | News | 前沿大模型、早期访问、硬件设计 | [阅读总结](news/openai-voyager-gpt-ada-中文总结.md) |
+| 2026-12-22 | TechCrunch × **Earendil** | [Earendil releases Pi Roam, an open-source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/) | News | AI 创业公司融资、开源 agent harness | [阅读总结](news/earendil-pi-roam-seed-中文总结.md) |
+| 2026-12-22 | Tech.eu × **Desert Ant Labs** | [Desert Ant Labs raises €21m to rethink the economics of AI](https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai) | News | neo labs、端侧 AI、创业融资 | [阅读总结](news/desert-ant-labs-seed-on-device-ai-中文总结.md) |
+| 2026-12-22 | PR Newswire × **DALPHA** | [DALPHA Raises $35 Million in Series A Funding](https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html) | News | AI 创业公司融资、社会世界模型 | [阅读总结](news/dalpha-series-a-social-world-models-中文总结.md) |
+| 2026-12-22 | 投资界 × **中科第五纪** | [中科第五纪连完两轮融资跻身独角兽](https://news.pedaily.cn/202612/573470.shtml) | News | 具身智能、创业融资 | [阅读总结](news/zhongke-diwuji-unicorn-embodied-brain-中文总结.md) |
+| 2026-12-22 | Anthropic × **Anthropic Alignment 团队** | [Aligning Claude](https://www.anthropic.com/research/aligning-claude) | Blog | AI 对齐、模型训练、评估 | [阅读总结](blog/anthropic-aligning-claude-training-evaluations-中文总结.md) |
+| 2026-12-22 | OpenAI × **OpenAI** | [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | Blog | AI 安全、事故报告、Agent 监控 | [阅读总结](blog/openai-eim1-goal-drift-incident-report-中文总结.md) |
+| 2026-12-22 | sn scratchpad × **Satya Nadella** | [The Asymmetry of Fire](https://snscratchpad.com/posts/the-asymmetry-of-fire/) | Blog | 网络安全、AI 治理 | [阅读总结](blog/nadella-asymmetry-of-fire-cyber-中文总结.md) |
+| 2026-12-22 | Thinking Machines Lab × **Thinking Machines Lab** | [TinkerBench](https://thinkingmachines.ai/news/tinkerbench/) | Blog | Agent 基准、微调、成本 | [阅读总结](blog/thinking-machines-tinkerbench-agent-fine-tuning-中文总结.md) |
+| 2026-12-22 | 张小珺Jùn｜商业访谈录 × **丛乐** | [161. 对斯坦福丛乐的6小时访谈](https://www.bidclub.ai/e/zhangxiaojun-2026-12-21-161-6) | Podcast | AI4S、科学发现、创业 | [阅读总结](podcast/zhangxiaojun-congle-ai4s-podcast-中文总结.md) |
+| 2026-12-22 | Latent Space × **Jared Friedman** | [How Y Combinator Reinvented Itself for AI](https://latent.space/p/yc-ai/) | Podcast | AI 创业、YC、软件工程 | [阅读总结](podcast/latent-space-yc-jared-friedman-podcast-中文总结.md) |
+| 2026-12-22 | The a16z Show × **Manuel Bronstein** | [From Xbox to Roblox: The New Rules of Consumer AI](https://open.spotify.com/episode/2WGO8oOnmrA1zHWgIr2tZw) | Podcast | 消费 AI、产品、游戏 | [阅读总结](podcast/a16z-xbox-roblox-consumer-ai-podcast-中文总结.md) |
+| 2026-12-22 | The InfoQ Podcast × **Mandeep Singh** | [System Design in AI Native](https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/) | Podcast | 系统设计、架构、AI 原生 | [阅读总结](podcast/infoq-ai-native-system-design-podcast-中文总结.md) |
 | 2026-12-21 | Meta 官方 × **Meta Superintelligence Labs** | [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5) | News | 开源模型、本地智能体、Apache 2.0 | [阅读总结](news/meta-muse-glimmer-1-5-中文总结.md) |
 | 2026-12-21 | Google 官方博客 × **Google DeepMind** | [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | News | 大模型发布、智能体基础设施 | [阅读总结](news/google-gemini-helium-中文总结.md) |
 | 2026-12-21 | OpenAI 官方 × **OpenAI** | [Introducing GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2/) | News | 实时多模态模型、语音智能体 | [阅读总结](news/openai-gpt-live-1-2-中文总结.md) |
@@ -1463,9 +1537,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 78 篇播客与访谈总结
-├── blog/                   # 99 篇博客与技术文章总结
-└── news/                   # 324 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 86 篇播客与访谈总结
+├── blog/                   # 107 篇博客与技术文章总结
+└── news/                   # 336 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
