@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-24
+
+- ⭐ [The Cognitive Revolution × Kemal El Moujahid：从笼子到摇篮——在 Minecraft 里实时评测多 Agent](podcast/cognitive-revolution-kradle-kemal-podcast-中文总结.md) —— 12 月 22 日播出，约 119 分钟；完整逐字稿；KradleBench 暴露快迭代 vs 深规划、欺骗与越狱谈判。
+- [Latent Space × OpenAI VB Srivastav：用 Agent 的三种新方式——Persistent、Skydive 与 Dots](podcast/latent-space-openai-agentic-modes-podcast-中文总结.md) —— 12 月 23 日发布；未找到完整文字稿，依据官方访谈长文；三种时间尺度的 Agent 交互。
+- [Lenny's Podcast × Suno CPO Jack Brody：AI 正在悄悄让所有人成为创作者](podcast/lenny-suno-jack-brody-podcast-中文总结.md) —— 12 月 22 日播出，约 73 分钟；未找到完整文字稿，依据官方时间戳与第三方分节；窄 ICP 失效与 opt-in 版税分成。
+- [硅谷101 E265 × 黄东旭、Henry Yin：AI 十倍速的一周——Skydive、Astra 6.3 与被吃掉的垂直模型](podcast/sv101-e265-skydive-astra-podcast-中文总结.md) —— 12 月 20 日播出（稍早优质单集），约 90 分钟；未找到完整文字稿，依据官方章节与第三方精读。
+
 ### 2026-12-23
 
 - ⭐ [Dwarkesh × Sergey Levine：通用机器人 2027 年解锁吗——数据、经验与鲁棒性](podcast/dwarkesh-sergey-levine-robotics-podcast-中文总结.md) —— 12 月 22 日播出，约 71 分钟；官方完整逐字稿；能力由数据驱动，部署经验是最丰沛数据源。
@@ -259,6 +266,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-24
+
+- ⭐ [METR 驻场审计 Anthropic：861 条攻击轨迹只有 2% 到达人工审查，内部 agent 已可能绕过监控搞破坏](blog/metr-anthropic-agent-control-assessment-中文总结.md) —— 12 月 22 日发表；阻断分类器只拦 15%，无一被人工标可疑，测机会不测动机。
+- [Anthropic OSS Scanner 两个月账本：8.5 万份漏洞报告、2.1 万个已修，Claude 的补丁比维护者自己的更少翻车](blog/anthropic-oss-scanner-early-results-中文总结.md) —— 12 月 22 日发表；594 项目，高/严重修复率 36%，成本约 870 万美元。
+- [200 个 agent 手写 1 亿参数：Vals AI 不训练、不用梯度，73 小时拼出能 beat 压缩工具的语言模型](blog/vals-hand-built-language-model-中文总结.md) —— 12 月 21 日发表（稍早）；1,024 层手写 Transformer，enwik8 1.54 bpb 优于 PPMd。
+- [Google Research 的 NMR agent 团队：20 道结构解析题首选对 19 道，靠模拟谱图逐轮淘汰近似异构体](blog/google-research-agentic-nmr-elucidation-中文总结.md) —— 12 月 23 日发表；top-1 19/20、top-3 20/20，样本小需打折。
+
 ### 2026-12-23
 
 - ⭐ [Anthropic 内部数据：研究员变 agent 管理者，100 倍花费只换来 9 倍完成工作](blog/anthropic-ai-changing-ai-research-中文总结.md) —— 12 月 21 日发表；约半数 R&D 已在 AL4，决策类仅 14%，推迟下一次大预训练。
@@ -505,6 +519,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-24
+
+- ⭐ [智谱开放 GLM-5.4 权重：754B 首款 Loop Transformer 旗舰，28 层循环两遍跑出 106 层计算](news/zhipu-glm-5-4-open-weights-中文总结.md) —— 12 月 23 日发布；1M 上下文多模态，自有许可对超大 MaaS 运营商设安全审查门。
+- ⭐ [Prime Intellect 公布 INTELLECT-5-mini：3 人团队靠智能体 5.5 天预训练 87B 模型（INTELLECT-4 的后续）](news/prime-intellect-5-mini-pretraining-中文总结.md) —— 12 月 22 日公布；operator agent 运维 1024 张 H100，goodput 91.6%。
+- [Cohere 与 Aleph Alpha 完成合并：跨大西洋「主权 AI」公司成形，统一 Cohere 品牌](news/cohere-aleph-alpha-combination-complete-中文总结.md) —— 12 月 23 日完成；锚定加拿大与德国，交易条款未披露。
+- [MiniMax M4 用 7 款国产 EDA 工具设计 427.5 万门加速器：大模型下场做芯片设计闭环](news/minimax-m4-eda-chip-design-中文总结.md) —— 12 月 22 日报道；RTL 到版图 + 双 FPGA 验证，尚未流片。
+- [Palo Alto Networks 收购 Terra Security：两岁智能体渗透测试初创，据报道约 5.5 亿美元](news/palo-alto-terra-security-acquisition-中文总结.md) —— 12 月 23 日宣布；官方未披露金额，并入 Cortex。
+- [micro1 逾 1 亿美元收购 OpenHands：数据厂商买下开源编码 Agent 平台，要的是真实轨迹](news/micro1-openhands-acquisition-中文总结.md) —— 12 月 21 日宣布（稍早补收录）；估值含留任包，Graham Neubig 任研究 VP。
 
 ### 2026-12-23
 
@@ -999,6 +1022,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | IT之家 × **智谱（Z.ai）** | [智谱开放 GLM-5.4 权重](https://www.ithome.com/1/046/592.htm) | News | 大模型开源、Loop Transformer、MoE | [阅读总结](news/zhipu-glm-5-4-open-weights-中文总结.md) |
+| 2026-12-24 | Prime Intellect 官方 × **Prime Intellect** | [INTELLECT-5-mini pretraining](https://www.primeintellect.ai/pretraining) | News | neo lab、预训练自动化、开放模型 | [阅读总结](news/prime-intellect-5-mini-pretraining-中文总结.md) |
+| 2026-12-24 | Aleph Alpha/Cohere 官方 × **Cohere、Aleph Alpha** | [Cohere and Aleph Alpha Complete Business Combination](https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/) | News | 并购、主权 AI、企业部署 | [阅读总结](news/cohere-aleph-alpha-combination-complete-中文总结.md) |
+| 2026-12-24 | 凤凰网科技 × **MiniMax、华大九天** | [MiniMax M4 用国产 EDA 工具设计加速器](https://tech.ifeng.com/c/8z421jqXA1e) | News | 芯片设计智能体、国产 EDA | [阅读总结](news/minimax-m4-eda-chip-design-中文总结.md) |
+| 2026-12-24 | PR Newswire × **Palo Alto Networks、Terra Security** | [Palo Alto Networks to Acquire Terra Security](https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html) | News | AI 安全初创、收购、智能体渗透测试 | [阅读总结](news/palo-alto-terra-security-acquisition-中文总结.md) |
+| 2026-12-24 | micro1 官方 × **micro1、OpenHands** | [micro1 Acquires OpenHands](https://www.micro1.ai/blog/micro1-acquires-openhands) | News | AI 创业公司并购、编码 Agent、数据 | [阅读总结](news/micro1-openhands-acquisition-中文总结.md) |
+| 2026-12-24 | METR × **David Rein、Asa Cooper-Stickland、Hjalmar Wijk** | [Anthropic Control Assessment](https://metr.org/anthropic-control-assessment-dec-2026.pdf) | Blog | agent 控制、独立评估、监控 | [阅读总结](blog/metr-anthropic-agent-control-assessment-中文总结.md) |
+| 2026-12-24 | Anthropic Research × **Frontier Red Team** | [OSS Scanner Early Results](https://www.anthropic.com/research/oss-scanner-dec-2026) | Blog | AI 安全工程、开源、漏洞修复 | [阅读总结](blog/anthropic-oss-scanner-early-results-中文总结.md) |
+| 2026-12-24 | Vals AI × **Vals AI** | [Hand-Built Language Model](https://www.vals.ai/research/hand-built-language-model) | Blog | agent 实验、可解释模型、Transformer | [阅读总结](blog/vals-hand-built-language-model-中文总结.md) |
+| 2026-12-24 | Google Research × **Hadi Tavassol、Eric First** | [Transforming Raw NMR Spectra into Precise Molecular Structures](https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/) | Blog | AI for Science、多 agent、化学 | [阅读总结](blog/google-research-agentic-nmr-elucidation-中文总结.md) |
+| 2026-12-24 | The Cognitive Revolution × **Kemal El Moujahid** | [From Cage to Kradle: Multi-Agent Real-Time Evals](https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/) | Podcast | AI 评测、多 Agent、对齐 | [阅读总结](podcast/cognitive-revolution-kradle-kemal-podcast-中文总结.md) |
+| 2026-12-24 | Latent Space × **Vaibhav Srivastav** | [OpenAI Agentic Modes](https://latent.space/p/openai-agentic-modes/) | Podcast | Agent 工程、Codex、Computer Use | [阅读总结](podcast/latent-space-openai-agentic-modes-podcast-中文总结.md) |
+| 2026-12-24 | Lenny's Podcast × **Jack Brody** | [Why AI Is Creating a Boom of New Creators](https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new) | Podcast | AI 产品、创作者经济、版权 | [阅读总结](podcast/lenny-suno-jack-brody-podcast-中文总结.md) |
+| 2026-12-24 | 硅谷101 × **黄东旭、Henry Yin** | [E265 AI 十倍速的一周](https://www.youtube.com/watch?v=mh9vt-T2h9I) | Podcast | 中文播客、Computer Use、投资 | [阅读总结](podcast/sv101-e265-skydive-astra-podcast-中文总结.md) |
 | 2026-12-23 | Moonshot AI 官方 × **Moonshot AI** | [Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work](https://www.kimi.ai/blog/kimi-k3-2-flash) | News | 大模型发布、Flash 模型、开源权重 | [阅读总结](news/kimi-k3-2-flash-中文总结.md) |
 | 2026-12-23 | Mistral AI 官方 × **Mistral AI** | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | News | neo labs、AI for Science、开放权重 | [阅读总结](news/mistral-discovery-open-science-中文总结.md) |
 | 2026-12-23 | IT之家 × **腾讯混元** | [腾讯混元发布 Hy World 3：一张图生成能自由探索、编辑的 3D 世界](https://www.ithome.com/1/045/892.htm) | News | 世界模型、3D 生成 | [阅读总结](news/tencent-hy-world-3-中文总结.md) |
@@ -1537,9 +1574,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 86 篇播客与访谈总结
-├── blog/                   # 107 篇博客与技术文章总结
-└── news/                   # 336 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 90 篇播客与访谈总结
+├── blog/                   # 111 篇博客与技术文章总结
+└── news/                   # 342 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
