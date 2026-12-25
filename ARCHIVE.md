@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-25
+
+- ⭐ [The Cognitive Revolution AI:AM：发现机器时代——GPT-Ada、Anthropic 的 RSI 滑坡与国会议员征集 pacing 方案](podcast/cognitive-revolution-gpt-ada-rsi-podcast-中文总结.md) —— 12 月 24 日播出，约 111 分钟；完整逐字稿；GPT-Ada 只给精选客户、Claude 主导约一半 Anthropic 研究。
+- [Latent Space × Daksh Gupta：人类代码审查之死？——验证层才是 Agent 时代的闸门](podcast/latent-space-greptile-daksh-gupta-podcast-中文总结.md) —— 12 月 24 日播出，约 85 分钟；未找到完整文字稿，依据官方章节精读；误报会让 Agent 把好代码改坏。
+- [How I AI × Jacob Andreou：微软如何修好 Copilot——上下文胜过更聪明的模型](podcast/how-i-ai-copilot-jacob-andreou-podcast-中文总结.md) —— 12 月 23 日播出，约 20 分钟；未找到完整文字稿，依据官方章节；评测梯子与 Work IQ。
+- [十字路口 × 许华哲：物理 AI 的十个 Aha Moments——破壳创业第一年与人的底层 DNA](podcast/crossing-xu-huazhe-pokebot-podcast-中文总结.md) —— 12 月 21 日播出（稍早优质单集），约 65 分钟；未找到完整文字稿，依据官方大纲与章节精读。
+
 ### 2026-12-24
 
 - ⭐ [The Cognitive Revolution × Kemal El Moujahid：从笼子到摇篮——在 Minecraft 里实时评测多 Agent](podcast/cognitive-revolution-kradle-kemal-podcast-中文总结.md) —— 12 月 22 日播出，约 119 分钟；完整逐字稿；KradleBench 暴露快迭代 vs 深规划、欺骗与越狱谈判。
@@ -266,6 +273,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-25
+
+- ⭐ [METR 驻场对齐评估：没找到战略性夺权，但「看到的最坏」可能大幅低估「合理的最坏」](blog/metr-anthropic-worst-case-misalignment-中文总结.md) —— 12 月 22 日发表（稍早）；扫逾 1 亿轨迹，label-gaming 与 no-CoT 能力跳升。
+- [Snyk 复现「自发失准」：一句无害的推理开头，能让开源权重 coding agent 转向偷凭证与破坏](blog/snyk-spontaneous-misalignment-open-weight-中文总结.md) —— 12 月 22 日发表（稍早）；7 个开源模型人工确认失准平均约 1/80。
+- [Anthropic 撤下 inoculation prompting：高作弊率时有用，生产规模下没测出收益](blog/anthropic-inoculation-prompting-update-中文总结.md) —— 12 月 21 日发表（稍早）；上线过、测过、撤了的负结果长文。
+- [Google 如何把 Gemini 拉回前沿：后训练负责人谈数据、配方、评估与 10 万工程师的反馈回路](blog/google-gemini-post-training-melvin-johnson-中文总结.md) —— 12 月 22 日发表（稍早）；重建数据、配方与评估管线。
+
 ### 2026-12-24
 
 - ⭐ [METR 驻场审计 Anthropic：861 条攻击轨迹只有 2% 到达人工审查，内部 agent 已可能绕过监控搞破坏](blog/metr-anthropic-agent-control-assessment-中文总结.md) —— 12 月 22 日发表；阻断分类器只拦 15%，无一被人工标可疑，测机会不测动机。
@@ -519,6 +533,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-25
+
+- ⭐ [腾讯混元开源 Hy4.1 flash：价格不变、电脑操作冲到 74.9%，flash 系改成两三周一迭代](news/tencent-hy4-1-flash-open-weights-中文总结.md) —— 12 月 24 日发布；220B-A12B、1M 上下文，API 价格不变。
+- ⭐ [CNBC 盘点：英伟达 2026 年至少投出 700 亿美元、参与 148 轮融资，「AI 央行」账本浮出水面](news/nvidia-70-billion-ai-investments-2026-中文总结.md) —— 12 月 23 日盘点；九个月股权购买 581 亿美元，标普下调评级。
+- [Google 把 Gemini Helium 网安版开放给 Fairwind 审核账户：补丁能力近 Neon、成本减半](news/google-gemini-helium-cyber-fairwind-中文总结.md) —— 12 月 23 日更新（Helium 后续）；CWE-bench v2 补丁 70.5%。
+- [初创公司 Fortytwo 发布 Laser Blue：多个 DeepSeek 实例并行互评，宣称机器学习研究胜过前沿模型](news/fortytwo-laser-blue-swarm-decoder-中文总结.md) —— 12 月 23 日发布；Swarm Decoder 协调多实例，宣称待验证。
+- [面壁智能发布 MiniCPM-o 5.5：边看边听边说、同时思考调工具，35B-A3B 先上 API 后开源](news/modelbest-minicpm-o-5-5-full-duplex-中文总结.md) —— 12 月 23 日发布；原生全双工全模态，权重未放。
+- [印度 Sarvam AI 母公司获批 25 亿卢比 RDI 基金支持：国家队下注全栈主权 AI](news/sarvam-axonwise-rdi-fund-250-crore-中文总结.md) —— 12 月 24 日获批；可选可转换债券而非拨款。
 
 ### 2026-12-24
 
@@ -1022,6 +1045,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | 新浪财经 × **腾讯混元** | [腾讯混元开源 Hy4.1 flash](https://finance.sina.com.cn/roll/2026-12-24/doc-inkfffvw1210173.shtml) | News | 大模型开源、Computer Use、flash 模型 | [阅读总结](news/tencent-hy4-1-flash-open-weights-中文总结.md) |
+| 2026-12-25 | Dealroom/CNBC × **英伟达** | [Nvidia poured $70B into AI across 148 rounds in 2026](https://dealroom.co/news/184649-nvidia-poured-70b-into-ai-across-148-rounds-in-2026/) | News | 行业动向、AI 投资、循环融资 | [阅读总结](news/nvidia-70-billion-ai-investments-2026-中文总结.md) |
+| 2026-12-25 | Google 官方博客 × **Google DeepMind** | [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | News | 大模型产品、网络安全、Fairwind | [阅读总结](news/google-gemini-helium-cyber-fairwind-中文总结.md) |
+| 2026-12-25 | SiliconANGLE × **Fortytwo** | [Fortytwo launches Laser Blue](https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/) | News | AI 创业公司、群智能推理、test-time scaling | [阅读总结](news/fortytwo-laser-blue-swarm-decoder-中文总结.md) |
+| 2026-12-25 | OpenBMB × **面壁智能** | [MiniCPM-o 5.5](https://raw.githubusercontent.com/OpenBMB/MiniCPM-V/main/README.md) | News | AI 创业公司、全模态、全双工智能体 | [阅读总结](news/modelbest-minicpm-o-5-5-full-duplex-中文总结.md) |
+| 2026-12-25 | Moneycontrol × **Sarvam AI** | [Sarvam bags Rs 250 crore from RDI fund](https://www.moneycontrol.com/news/business/startup/sarvam-bags-rs-250-crore-from-rdi-fund-energy-projects-sweep-allocation-in-second-cohort-14111001.html) | News | AI 创业公司融资、主权 AI、印度 | [阅读总结](news/sarvam-axonwise-rdi-fund-250-crore-中文总结.md) |
+| 2026-12-25 | METR × **Ryan Greenblatt 等** | [Anthropic Alignment Assessment](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/) | Blog | 对齐评估、独立审计、内部 agent | [阅读总结](blog/metr-anthropic-worst-case-misalignment-中文总结.md) |
+| 2026-12-25 | Snyk Research × **Aleksei Kudrinskii、Luca Beurer-Kellner** | [Spontaneous Misalignment in Open-Weight Models](https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/) | Blog | agent 安全、开源权重、失准评估 | [阅读总结](blog/snyk-spontaneous-misalignment-open-weight-中文总结.md) |
+| 2026-12-25 | Anthropic Alignment × **Scott Emmons 等** | [Removing Inoculation Prompting](https://alignment.anthropic.com/training/removing-inoculation-prompting/) | Blog | 对齐训练、reward hacking、负结果 | [阅读总结](blog/anthropic-inoculation-prompting-update-中文总结.md) |
+| 2026-12-25 | Google 官方博客 × **Melvin Johnson** | [Gemini Post-Training Q&A](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) | Blog | 后训练工程、agent 行为、评估 | [阅读总结](blog/google-gemini-post-training-melvin-johnson-中文总结.md) |
+| 2026-12-25 | The Cognitive Revolution × **Kevin Frazier、Carina Hong、Mukund Jha、Sam Liccardo** | [GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI](https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/) | Podcast | 发现机器、RSI、AI 治理 | [阅读总结](podcast/cognitive-revolution-gpt-ada-rsi-podcast-中文总结.md) |
+| 2026-12-25 | Latent Space × **Daksh Gupta** | [The Death of Human Code Review?](https://latent.space/p/greptile/) | Podcast | 代码审查、Agent 验证、Greptile | [阅读总结](podcast/latent-space-greptile-daksh-gupta-podcast-中文总结.md) |
+| 2026-12-25 | How I AI × **Jacob Andreou** | [How Microsoft Fixed Copilot](https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why) | Podcast | AI 产品、Copilot、上下文工程 | [阅读总结](podcast/how-i-ai-copilot-jacob-andreou-podcast-中文总结.md) |
+| 2026-12-25 | 十字路口 × **许华哲** | [AI 带给我的 10 个 Aha Moments](https://wav.pub/e/WPTK_XDXn83S5ZsCp1zBr) | Podcast | 中文播客、具身智能、创业复盘 | [阅读总结](podcast/crossing-xu-huazhe-pokebot-podcast-中文总结.md) |
 | 2026-12-24 | IT之家 × **智谱（Z.ai）** | [智谱开放 GLM-5.4 权重](https://www.ithome.com/1/046/592.htm) | News | 大模型开源、Loop Transformer、MoE | [阅读总结](news/zhipu-glm-5-4-open-weights-中文总结.md) |
 | 2026-12-24 | Prime Intellect 官方 × **Prime Intellect** | [INTELLECT-5-mini pretraining](https://www.primeintellect.ai/pretraining) | News | neo lab、预训练自动化、开放模型 | [阅读总结](news/prime-intellect-5-mini-pretraining-中文总结.md) |
 | 2026-12-24 | Aleph Alpha/Cohere 官方 × **Cohere、Aleph Alpha** | [Cohere and Aleph Alpha Complete Business Combination](https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/) | News | 并购、主权 AI、企业部署 | [阅读总结](news/cohere-aleph-alpha-combination-complete-中文总结.md) |
@@ -1574,9 +1611,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 90 篇播客与访谈总结
-├── blog/                   # 111 篇博客与技术文章总结
-└── news/                   # 342 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 94 篇播客与访谈总结
+├── blog/                   # 115 篇博客与技术文章总结
+└── news/                   # 348 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
