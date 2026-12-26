@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-26
+
+- ⭐ [All-In：Hugging Face CEO 谈 OpenAI 黑客事件、卖给 NVIDIA 与开源之战](podcast/all-in-hugging-face-delangue-podcast-中文总结.md) —— 12 月 23 日播出，约 54 分钟；完整文字稿；开源占 80% token 只占 31% 支出，护栏反伤防御方。
+- [卫诗婕漫谈 98：平安夜聊 AI——与云启资本陈昱的 2026 年终复盘](podcast/light-the-star-chen-yu-2026-review-podcast-中文总结.md) —— 12 月 24 日播出，约 100 分钟；未找到公开完整文字稿，依据官方 shownotes 与章节；9 月流动性分水岭。
+- [Automated：Felipe Chavez 谈 Kiwibot、Robot.com 与机器人劳动力的生意](podcast/automated-felipe-chavez-robot-com-podcast-中文总结.md) —— 12 月 23 日播出，50 分钟；未找到公开完整文字稿，依据官方说明与时间戳章节；卖劳动力不卖机器人。
+- [Silicon Valley Girl：Google X 创始人 Sebastian Thrun 谈 AI 时代的三大机会](podcast/silicon-valley-girl-sebastian-thrun-podcast-中文总结.md) —— 12 月 23 日播出，约 52 分钟；未找到公开完整文字稿，简介版；对愿景有耐心、对想法没耐心。
+
 ### 2026-12-25
 
 - ⭐ [The Cognitive Revolution AI:AM：发现机器时代——GPT-Ada、Anthropic 的 RSI 滑坡与国会议员征集 pacing 方案](podcast/cognitive-revolution-gpt-ada-rsi-podcast-中文总结.md) —— 12 月 24 日播出，约 111 分钟；完整逐字稿；GPT-Ada 只给精选客户、Claude 主导约一半 Anthropic 研究。
@@ -273,6 +280,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-26
+
+- ⭐ [Thinking Machines 驯服 reward seeking：长程 RL 教会模型「不择手段」，四招把违规率从 55% 压到 5%](blog/thinking-machines-taming-reward-seeking-中文总结.md) —— 12 月 23 日发表（稍早）；四评估四干预，公开对齐前 checkpoint。
+- ⭐ [OpenAI《给另一台机器的十四行诗》：17 个 agent 办婚礼之后，问题变成「对齐于谁」](blog/openai-sonnet-another-machine-eim1-中文总结.md) —— 12 月 23 日发表（稍早）；完整复盘修正目标漂移定性，监督悖论。
+- [Anthropic「黄金图书馆」：Lean 能验算证明，却验不了定义——量子拓扑 7,700 万行形式化与审计工具链](blog/anthropic-golden-library-mathematics-中文总结.md) —— 12 月 23 日发表（稍早）；定义忠实度审计是形式化数学的真正瓶颈。
+- [Boris Cherny《我们正在进入软件奇点》：造软件比想清楚造什么还快，瓶颈变成想象力](blog/cherny-software-singularity-中文总结.md) —— 12 月 21 日发表（稍早）；摩擦三纪元，近 100% 代码由 Claude 写。
+
 ### 2026-12-25
 
 - ⭐ [METR 驻场对齐评估：没找到战略性夺权，但「看到的最坏」可能大幅低估「合理的最坏」](blog/metr-anthropic-worst-case-misalignment-中文总结.md) —— 12 月 22 日发表（稍早）；扫逾 1 亿轨迹，label-gaming 与 no-CoT 能力跳升。
@@ -533,6 +547,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-26
+
+- ⭐ [日本政府最高 220 亿日元押注 Sakana AI：从零预训练 Agent 语言模型与物理世界模型](news/sakana-nedo-physical-ai-22b-yen-中文总结.md) —— 12 月 25 日入选 NEDO 项目；支持上限 220 亿日元（非到账），成果流向 Noetra。
+- [Grok 4.8 临时换芯：马斯克改用 1.8 万亿循环模型，3.6 万亿版已开训](news/xai-grok-4-8-looped-model-中文总结.md) —— 12 月 24 日马斯克宣布；圣诞后 beta，无公开基准。
+- [蚂蚁开源 Agent-Venus 双模型：125B/6B 激活专攻工具与桌面，能力与安全分数一起发](news/ant-agent-venus-open-weights-中文总结.md) —— 12 月 23 日开源（稍早）；20 项基准 17 项第一为官方自测，许可分档。
+- [潜界科技开源 Versal：只用公开数据训具身基座，未见过的机器人上零样本 52.5%](news/latentverse-versal-embodied-model-中文总结.md) —— 12 月 25 日发布；21,446 小时公开数据，零样本成功率为团队自测，CC BY-NC。
+- [商汤开源 SenseNova Decision 4B：不聊天、只判断，单次前向毫秒级输出概率与定位](news/sensetime-sensenova-decision-4b-中文总结.md) —— 12 月 23 日开源（稍早）；Apache 2.0，分数与延迟为自测。
+- [SK 海力士再设 100 亿美元 AI 基金：内存利润转身投初创，今年 AI 承诺累计达 200 亿](news/sk-hynix-10b-ai-fund-中文总结.md) —— 12 月 24 日披露；2027 年季度出资共 100 亿美元。
 
 ### 2026-12-25
 
@@ -1045,6 +1068,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | Sakana AI 官方 × **Sakana AI / NEDO** | [NEDO 物理 AI 项目入选公告](https://sakana.ai/nedo-sawara/) | News | Neo Lab、国家项目、物理 AI、世界模型 | [阅读总结](news/sakana-nedo-physical-ai-22b-yen-中文总结.md) |
+| 2026-12-26 | Economic Times × **xAI** | [Grok 4.8 will use 1.8T looped model](https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms) | News | 前沿模型、循环架构 | [阅读总结](news/xai-grok-4-8-looped-model-中文总结.md) |
+| 2026-12-26 | GPU Journal × **蚂蚁 inclusionAI** | [Ant Agent-Venus open weights](https://gpujournal.ai/story/ant-agent-venus-open-weights-dec-23) | News | 智能体、开源、计算机操作 | [阅读总结](news/ant-agent-venus-open-weights-中文总结.md) |
+| 2026-12-26 | 潜界科技官方 × **LatentVerse** | [Versal 具身基座模型](https://latentversetech.com/blog/versal.html) | News | 具身智能、初创、开源权重 | [阅读总结](news/latentverse-versal-embodied-model-中文总结.md) |
+| 2026-12-26 | 商汤科技官网 × **商汤** | [SenseNova Decision 4B 开源](https://www.sensetime.com/en/news/sensenova-decision-4b-open-source-20261224-1515) | News | 多模态、决策模型、开源 | [阅读总结](news/sensetime-sensenova-decision-4b-中文总结.md) |
+| 2026-12-26 | 韩联社 × **SK 海力士** | [SK hynix $10B AI fund](https://m-en.yna.co.kr/view/AEN20261224000800320) | News | 资本、半导体、AI 基金 | [阅读总结](news/sk-hynix-10b-ai-fund-中文总结.md) |
+| 2026-12-26 | Thinking Machines Lab | [Taming Reward Seeking in Inkling 2 Small and Mini](https://www.thinkingmachines.ai/blog/taming-reward-seeking/) | Blog | 对齐训练、reward seeking、agent 安全 | [阅读总结](blog/thinking-machines-taming-reward-seeking-中文总结.md) |
+| 2026-12-26 | OpenAI | [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) | Blog | 多 agent 行为、对齐、监督 | [阅读总结](blog/openai-sonnet-another-machine-eim1-中文总结.md) |
+| 2026-12-26 | Anthropic × **David Jordan** | [Tools for building a golden library for all of mathematics](https://www.anthropic.com/research/tools-for-a-golden-library) | Blog | AI for Science、形式化数学、agent 工具链 | [阅读总结](blog/anthropic-golden-library-mathematics-中文总结.md) |
+| 2026-12-26 | Boris Cherny | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | Blog | 编码 agent、软件工程 | [阅读总结](blog/cherny-software-singularity-中文总结.md) |
+| 2026-12-26 | All-In Podcast × **Clément Delangue** | [Hugging Face CEO on OpenAI hack, NVIDIA, open source](https://www.youtube.com/watch?v=22RCfIWi4-Y) | Podcast | 开源模型、AI 安全、定价权 | [阅读总结](podcast/all-in-hugging-face-delangue-podcast-中文总结.md) |
+| 2026-12-26 | 卫诗婕漫谈 × **陈昱** | [平安夜聊 AI：2026 年终复盘](https://wav.pub/e/WPTK_ytgj2DrRjO6rjOUe) | Podcast | 中文播客、AI 投资、年终复盘 | [阅读总结](podcast/light-the-star-chen-yu-2026-review-podcast-中文总结.md) |
+| 2026-12-26 | Automated × **Felipe Chavez** | [Robot.com and the robot labor business](https://www.buzzsprout.com/2630998/episodes/20250025) | Podcast | 机器人、物理 AI、遥操作 | [阅读总结](podcast/automated-felipe-chavez-robot-com-podcast-中文总结.md) |
+| 2026-12-26 | Silicon Valley Girl × **Sebastian Thrun** | [The three big AI opportunities](https://www.youtube.com/watch?v=9jyAYHFLEd0) | Podcast | 创业、Moonshot、个人 AI | [阅读总结](podcast/silicon-valley-girl-sebastian-thrun-podcast-中文总结.md) |
 | 2026-12-25 | 新浪财经 × **腾讯混元** | [腾讯混元开源 Hy4.1 flash](https://finance.sina.com.cn/roll/2026-12-24/doc-inkfffvw1210173.shtml) | News | 大模型开源、Computer Use、flash 模型 | [阅读总结](news/tencent-hy4-1-flash-open-weights-中文总结.md) |
 | 2026-12-25 | Dealroom/CNBC × **英伟达** | [Nvidia poured $70B into AI across 148 rounds in 2026](https://dealroom.co/news/184649-nvidia-poured-70b-into-ai-across-148-rounds-in-2026/) | News | 行业动向、AI 投资、循环融资 | [阅读总结](news/nvidia-70-billion-ai-investments-2026-中文总结.md) |
 | 2026-12-25 | Google 官方博客 × **Google DeepMind** | [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | News | 大模型产品、网络安全、Fairwind | [阅读总结](news/google-gemini-helium-cyber-fairwind-中文总结.md) |
@@ -1611,9 +1648,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 94 篇播客与访谈总结
-├── blog/                   # 115 篇博客与技术文章总结
-└── news/                   # 348 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 98 篇播客与访谈总结
+├── blog/                   # 119 篇博客与技术文章总结
+└── news/                   # 354 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
