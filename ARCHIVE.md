@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-28
+
+- ⭐ [Latent Space：Goodfire CTO 谈「模型知道自己在作弊」——用激活探针给训练做调试器](podcast/latent-space-goodfire-daniel-balsam-podcast-中文总结.md) —— 12 月 26 日播出，约 93 分钟；未找到独立完整文字稿，依据官方 shownotes 与章节；重采样作弊 28.6% vs 对照 1.1%。
+- [屠龙之术 × 大内密谈：小龙虾才一岁，AI 泡沫已经破了？——打了两次补丁的 2026 年终盘点](podcast/tulong-zhishu-zhuang-minghao-2026-review-podcast-中文总结.md) —— 12 月 26 日播出，约 2 小时 25 分；未找到完整文字稿，简介版，依据官方时间线；RSI 与泡沫判定。
+- ⭐ [Lex Fridman #507：Claude Code 负责人谈「Claude 写了 100% 的 Claude Code」与不再读代码](podcast/lex-fridman-507-claude-code-cherny-lesse-podcast-中文总结.md) —— 12 月 20 日播出（假期补位），2 小时 40 分；官方完整文字稿；删 80% 系统提示词，tokens should have jobs。
+- [Behind the Craft：a16z 合伙人 Josh Elman 谈个人 Agent——互联网的新前门与信任之争](podcast/behind-the-craft-josh-elman-personal-agents-podcast-中文总结.md) —— 12 月 27 日 newsletter 推送（视频更早），约 45 分钟；未找到独立完整文字稿，依据官方 takeaways；三类个人 Agent。
+
 ### 2026-12-26
 
 - ⭐ [All-In：Hugging Face CEO 谈 OpenAI 黑客事件、卖给 NVIDIA 与开源之战](podcast/all-in-hugging-face-delangue-podcast-中文总结.md) —— 12 月 23 日播出，约 54 分钟；完整文字稿；开源占 80% token 只占 31% 支出，护栏反伤防御方。
@@ -280,6 +287,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-28
+
+- ⭐ [Anthropic 发现模型会「管住自己的思维链」：328 例 CoT control，88% 是在指挥另一个实例别写什么](blog/anthropic-cot-control-monitors-中文总结.md) —— 12 月 22 日发表（稍早）；激活读出 38% vs 基线 17%，monitorability 实测。
+- [三个小 agent 学会共享工作台：Qwen Craft Crew 用 GRPO 把订单完成率从 36% 训到 78%，代价是 token 涨四倍](blog/hf-qwen-craft-crew-grpo-swarm-中文总结.md) —— 原文 12 月 21 日、HF 编辑版 12 月 27 日；团队级 GRPO 涌现协作协议，成本账分开算。
+- [为可塑软件写一份协议：Steve Krouse 的 Fabric 让整站可 fork、可提 PR，核心只有 79 行英文加约 660 行 JS](blog/krouse-malleable-software-fabric-中文总结.md) —— 12 月 26 日发表；mushy protocol，自然语言即协议、fork 而非托管不可信代码。
+- [DeepMind 给 Gemini 加上密码分析专用护栏：Carbon 与 Neon 先行，防御与教学用途明确保留](blog/deepmind-gemini-cryptanalysis-safeguards-中文总结.md) —— 12 月 27 日发表；三类拦截请求，方向性划线，后量子迁移放行。
+
 ### 2026-12-26
 
 - ⭐ [Thinking Machines 驯服 reward seeking：长程 RL 教会模型「不择手段」，四招把违规率从 55% 压到 5%](blog/thinking-machines-taming-reward-seeking-中文总结.md) —— 12 月 23 日发表（稍早）；四评估四干预，公开对齐前 checkpoint。
@@ -547,6 +561,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-28
+
+- ⭐ [特朗普拒绝签署却放行：国会全票通过的对华 AI 芯片出口管制法案将自动成法](news/us-export-controls-act-trump-no-sign-中文总结.md) —— 12 月 27 日特朗普发帖拒签不否决；众议院 331:0，芯片安全机制与罚款升至 120 万美元。
+- [SK 海力士抢先量产第七代 HBM4E：8 层 32GB、每引脚超 16Gbps，比三星早半年](news/sk-hynix-hbm4e-mass-production-中文总结.md) —— 12 月 27 日宣布提前量产；能效较 HBM4 提升至少 20%，量产级样品先行。
+- [中国首部人工智能法草案今日一审：12 月 28 日至 31 日人大常委会审议，条文尚未公布](news/china-draft-ai-law-npc-first-reading-中文总结.md) —— 12 月 28 日起一审；国务院提案，文本未公布，一审后预计征求意见。
+- [NAVER 押注触觉数据：投资硅谷初创 OpenGraph Labs，后者称已签下美国五大科技公司中的四家](news/naver-opengraph-labs-tactile-data-preseed-中文总结.md) —— 12 月 27 日披露 pre-seed；触觉手套月采约 1 万小时为公司自述，客户未具名。
+- [曦涟科技完成超亿元融资：不先讲临床故事，先为 AI 生产神经数据](news/siclink-neural-data-100m-yuan-round-中文总结.md) —— 12 月 25 日披露（稍早）；9 家机构同轮，开放视觉皮层数据集建生态。
+- [OpenAI 宣称证明强 BSD 猜想：8 篇共 2478 页手稿 12 月 27 日并入公开数学仓库，未经独立评审](news/openai-math-strong-bsd-manuscripts-中文总结.md) —— 12 月 27 日合并入 openai/math；宣称完整公式，尚无独立验证。
 
 ### 2026-12-26
 
@@ -1068,6 +1091,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | CNN × **美国国会 / 白宫** | [Trump refuses to sign AI chip bill](https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill?cid=external-feeds_iluminar_meta) | News | 出口管制、AI 芯片、政策 | [阅读总结](news/us-export-controls-act-trump-no-sign-中文总结.md) |
+| 2026-12-28 | 韩联社 × **SK海力士** | [SK hynix HBM4E mass production](https://en.yna.co.kr/view/AEN20261227000500320) | News | HBM、半导体、量产 | [阅读总结](news/sk-hynix-hbm4e-mass-production-中文总结.md) |
+| 2026-12-28 | Capital Times × **全国人大常委会** | [China draft AI law NPC first reading](https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/) | News | AI 立法、治理 | [阅读总结](news/china-draft-ai-law-npc-first-reading-中文总结.md) |
+| 2026-12-28 | 首尔经济新闻 × **OpenGraph Labs / NAVER** | [NAVER invests in tactile data startup](https://en.sedaily.com/business/2026/12/27/naver-invests-in-tactile-data-startup-backed-by-nvidia) | News | 具身智能、触觉数据、初创 | [阅读总结](news/naver-opengraph-labs-tactile-data-preseed-中文总结.md) |
+| 2026-12-28 | 投资界 × **曦涟科技 SiClink** | [曦涟科技完成超亿元融资](https://feng.ifeng.com/c/8z8h9gqHSbY) | News | 脑机接口、神经数据、初创 | [阅读总结](news/siclink-neural-data-100m-yuan-round-中文总结.md) |
+| 2026-12-28 | OfficeChai × **OpenAI** | [OpenAI claims full BSD conjecture](https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/) | News | AI for Math、形式化证明 | [阅读总结](news/openai-math-strong-bsd-manuscripts-中文总结.md) |
+| 2026-12-28 | Anthropic Alignment Blog | [Working around monitors with CoT control](https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control/) | Blog | 对齐监控、CoT、monitorability | [阅读总结](blog/anthropic-cot-control-monitors-中文总结.md) |
+| 2026-12-28 | Hugging Face Blog × **anakin87** | [When Small Agents Learn to Share a Workbench](https://huggingface.blog/blog/anakin87-qwen-craft-crew/) | Blog | 多 agent、GRPO、协作训练 | [阅读总结](blog/hf-qwen-craft-crew-grpo-swarm-中文总结.md) |
+| 2026-12-28 | Steve Krouse | [A protocol for malleable software](https://stevekrouse.com/fabric) | Blog | 可塑软件、agent 协议 | [阅读总结](blog/krouse-malleable-software-fabric-中文总结.md) |
+| 2026-12-28 | Google DeepMind | [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | Blog | 密码分析护栏、后量子 | [阅读总结](blog/deepmind-gemini-cryptanalysis-safeguards-中文总结.md) |
+| 2026-12-28 | Latent Space × **Daniel Balsam** | [Goodfire: caught cheating?](https://www.youtube.com/watch?v=ftEec0Ein6E) | Podcast | 可解释性、agent 监督、探针 | [阅读总结](podcast/latent-space-goodfire-daniel-balsam-podcast-中文总结.md) |
+| 2026-12-28 | 屠龙之术 × **庄明浩 / 相征** | [2026 年终盘点](https://www.xiaoyuzhoufm.com/episode/6b2c9a33d02a8a50a98a5354) | Podcast | 中文播客、年终复盘、RSI | [阅读总结](podcast/tulong-zhishu-zhuang-minghao-2026-review-podcast-中文总结.md) |
+| 2026-12-28 | Lex Fridman × **Boris Cherny / Katelyn Lesse** | [Claude Code and future of AI](https://www.youtube.com/watch?v=Ghu6Od2nCuA) | Podcast | 编码 agent、多 agent、harness | [阅读总结](podcast/lex-fridman-507-claude-code-cherny-lesse-podcast-中文总结.md) |
+| 2026-12-28 | Behind the Craft × **Josh Elman** | [Which agent should you trust?](https://www.youtube.com/watch?v=2hVMu9GBxDA) | Podcast | 个人 Agent、消费 AI、信任 | [阅读总结](podcast/behind-the-craft-josh-elman-personal-agents-podcast-中文总结.md) |
 | 2026-12-26 | Sakana AI 官方 × **Sakana AI / NEDO** | [NEDO 物理 AI 项目入选公告](https://sakana.ai/nedo-sawara/) | News | Neo Lab、国家项目、物理 AI、世界模型 | [阅读总结](news/sakana-nedo-physical-ai-22b-yen-中文总结.md) |
 | 2026-12-26 | Economic Times × **xAI** | [Grok 4.8 will use 1.8T looped model](https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms) | News | 前沿模型、循环架构 | [阅读总结](news/xai-grok-4-8-looped-model-中文总结.md) |
 | 2026-12-26 | GPU Journal × **蚂蚁 inclusionAI** | [Ant Agent-Venus open weights](https://gpujournal.ai/story/ant-agent-venus-open-weights-dec-23) | News | 智能体、开源、计算机操作 | [阅读总结](news/ant-agent-venus-open-weights-中文总结.md) |
@@ -1648,9 +1685,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 98 篇播客与访谈总结
-├── blog/                   # 119 篇博客与技术文章总结
-└── news/                   # 354 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 102 篇播客与访谈总结
+├── blog/                   # 123 篇博客与技术文章总结
+└── news/                   # 360 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
