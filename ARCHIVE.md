@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-29
+
+- ⭐ [卫诗婕｜漫谈 Light the Star 第 99 期：与脉脉林凡聊职场人的这一年——从个体智能到组织智能](podcast/light-the-star-maimai-linfan-2026-podcast-中文总结.md) —— 12 月 27 日播出，1 小时 27 分；未找到逐字稿，依据 shownotes 与结构化编译；AI 岗位 +173.1%，组织 Harness 仅 3%–5%。
+- [Next Token｜词元之外 #016：2026 年终总结——五场接力聊创作、独立开发与「为什么还要一起做」](podcast/next-token-016-2026-year-end-podcast-中文总结.md) —— 12 月 28 日播出，6 小时+；依据章节与 Highlights；创作即消费，分发比创造更难。
+- [Exponential View：2027 年 AI 经济看什么——2000 亿美元支出、5–7% 企业见到回报](podcast/exponential-view-ai-economy-2027-podcast-中文总结.md) —— 12 月 28 日播出，约 19 分钟；依据 shownotes；企业付 80–90%，赢家是 AI-native 闭环。
+- [面基：确认感与灵光一闪——文科创作者两天做出三个数据看板之后](podcast/mianji-chongqing-confirmation-spark-podcast-中文总结.md) —— 12 月 28 日播出，1 小时 14 分；依据时间轴与转写章节；焚诀式 skill 与确认感危机。
+
 ### 2026-12-28
 
 - ⭐ [Latent Space：Goodfire CTO 谈「模型知道自己在作弊」——用激活探针给训练做调试器](podcast/latent-space-goodfire-daniel-balsam-podcast-中文总结.md) —— 12 月 26 日播出，约 93 分钟；未找到独立完整文字稿，依据官方 shownotes 与章节；重采样作弊 28.6% vs 对照 1.1%。
@@ -287,6 +294,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-29
+
+- ⭐ [终结与开始：当瓶颈从人变成系统——Flask 作者 Armin Ronacher 的 2026 年终复盘](blog/ronacher-endings-and-beginnings-bottleneck-中文总结.md) —— 12 月 27 日发表；验证延迟、agent 语言与治理瓶颈。
+- ⭐ [DeepSeek 算子工程师刘胜与年终长文：亲手教模型写算子，为何还不能“大睡”](blog/deepseek-liu-shengyu-2026-year-end-中文总结.md) —— 12 月 27 日发表；昇腾算子 98%+ 利用率，递归效应与自我革命。
+- [离开 GitHub：Alex Chan 用静态站点生成器发布自己的代码仓库](blog/alex-chan-static-git-publishing-中文总结.md) —— 12 月 26 日发表；dumb protocol 只读 clone，零 JS 自托管。
+- [流式训练 100TB+ 机器人数据集：LeRobot 的 episode 级加载器](blog/lerobot-streaming-100tb-datasets-中文总结.md) —— 12 月 22 日发表（稍早补收）；等数据占 step time 0.52%，100TB 为设计目标。
+
 ### 2026-12-28
 
 - ⭐ [Anthropic 发现模型会「管住自己的思维链」：328 例 CoT control，88% 是在指挥另一个实例别写什么](blog/anthropic-cot-control-monitors-中文总结.md) —— 12 月 22 日发表（稍早）；激活读出 38% vs 基线 17%，monitorability 实测。
@@ -561,6 +575,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-29
+
+- ⭐ [Sand.ai 放出 482B 音视频模型 MAGI-2 权重：可下载，但商用须书面授权](news/sand-ai-magi2-482b-open-weights-中文总结.md) —— 12 月 28 日发布；权重约 965GB，需 8 张 240GB 显存 GPU。
+- [Anthropic 关停 Claude Desktop 隐藏设备检查：加密模块曾做 136 字段系统报告](news/anthropic-claude-desktop-hidden-device-check-中文总结.md) —— 12 月 27 日确认关停、28 日新版移除；反账号农场测试说法待官方说明。
+- [MirroS 天使+轮落定：成立七个月三轮累计超 1 亿美元，押注「环境而非数据」的物理 AI](news/mirros-angel-plus-100m-physical-ai-中文总结.md) —— 12 月 28 日披露；禾赛、理想、国资基金入股，单轮金额未披露。
+- [微珩启元连完 Pre-A 及 Pre-A+ 数亿元：用 3D DRAM 绕开 HBM 做推理芯片](news/nanotrix-3d-dram-prea-round-中文总结.md) —— 12 月 28 日披露；C100 带宽设计值 20TB/s，据报道冲刺 100 亿元估值轮。
+- [原力灵机开源 5B 具身模型 DM1-Flash：单张 4090 可跑，主打实时作业](news/dexmal-dm1-flash-open-embodied-model-中文总结.md) —— 12 月 28 日开源 Apache 2.0；自测零样本成功率 62.92%。
+- [中国足式机器人出口管制今日生效：整机、关节与软件一起进许可制](news/china-legged-robot-export-controls-effective-中文总结.md) —— 12 月 29 日生效；软件与技术无两足豁免，许可审查非全面禁止。
 
 ### 2026-12-28
 
@@ -1091,6 +1114,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | Hugging Face × **Sand.ai** | [MAGI-2 model card](https://huggingface.co/sand-ai/MAGI-2) | News | 音视频模型、开源权重、许可 | [阅读总结](news/sand-ai-magi2-482b-open-weights-中文总结.md) |
+| 2026-12-29 | Gizmodo × **Anthropic** | [Anthropic pulls hidden module from Claude Desktop](https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174) | News | 桌面 Agent、设备指纹、信任 | [阅读总结](news/anthropic-claude-desktop-hidden-device-check-中文总结.md) |
+| 2026-12-29 | 36氪 × **MirroS 无限镜元** | [MirroS 天使+轮](https://www.36kr.com/p/4131289995912713) | News | 物理 AI、neo lab、融资 | [阅读总结](news/mirros-angel-plus-100m-physical-ai-中文总结.md) |
+| 2026-12-29 | 新浪财经 × **微珩启元 NanoTrix** | [微珩启元连完 Pre-A 及 Pre-A+](https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfsnqi0226315.shtml) | News | 推理芯片、3D DRAM、初创 | [阅读总结](news/nanotrix-3d-dram-prea-round-中文总结.md) |
+| 2026-12-29 | 机器之心 × **原力灵机 Dexmal** | [原力灵机开源 DM1-Flash](https://feng.ifeng.com/c/8zE8uvQ3ybO) | News | 具身模型、开源、真机后训练 | [阅读总结](news/dexmal-dm1-flash-open-embodied-model-中文总结.md) |
+| 2026-12-29 | RobotETFs × **商务部 / 海关总署** | [China legged robot export licenses](https://robotetfs.com/china-humanoid-robots-90-percent-export-licenses) | News | 出口管制、足式机器人 | [阅读总结](news/china-legged-robot-export-controls-effective-中文总结.md) |
+| 2026-12-29 | Armin Ronacher | [Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/) | Blog | agentic engineering、验证瓶颈 | [阅读总结](blog/ronacher-endings-and-beginnings-bottleneck-中文总结.md) |
+| 2026-12-29 | 刘胜与 × **DeepSeek** | [我的 2026 年终总结](https://www.ithome.com/1/048/403.htm) | Blog | AI Infra、算子、昇腾 | [阅读总结](blog/deepseek-liu-shengyu-2026-year-end-中文总结.md) |
+| 2026-12-29 | Alex Chan | [Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/) | Blog | 自托管、Git、开源 | [阅读总结](blog/alex-chan-static-git-publishing-中文总结.md) |
+| 2026-12-29 | LeRobot 团队 | [Streaming 100 TB+ Robot Datasets](https://hf.yi-lab.net/blog/lerobot/streaming-dataloader) | Blog | 机器人数据、流式加载 | [阅读总结](blog/lerobot-streaming-100tb-datasets-中文总结.md) |
+| 2026-12-29 | 卫诗婕｜漫谈 × **林凡** | [与脉脉林凡聊职场人的这一年](https://www.xiaoyuzhoufm.com/episode/6b2fe8179f0fd4d03801be88) | Podcast | 中文播客、组织智能、AI 人才 | [阅读总结](podcast/light-the-star-maimai-linfan-2026-podcast-中文总结.md) |
+| 2026-12-29 | Next Token｜词元之外 | [词元之外 #016：2026 年终总结](https://www.youtube.com/watch?v=bQD8CGqMg0s) | Podcast | 中文播客、年终总结、独立开发 | [阅读总结](podcast/next-token-016-2026-year-end-podcast-中文总结.md) |
+| 2026-12-29 | Exponential View × **Azeem Azhar** | [What to watch in the AI economy in 2027](https://biztechpodcasts.com/podcast/azeem-azhars-exponential-view/) | Podcast | AI 经济、企业回报 | [阅读总结](podcast/exponential-view-ai-economy-2027-podcast-中文总结.md) |
+| 2026-12-29 | 面基 × **重轻** | [确认感与灵光一闪](https://wav.pub/e/WPTK_XZIzq0R8wFbEg6Hl) | Podcast | 中文播客、创作者、Agent | [阅读总结](podcast/mianji-chongqing-confirmation-spark-podcast-中文总结.md) |
 | 2026-12-28 | CNN × **美国国会 / 白宫** | [Trump refuses to sign AI chip bill](https://www.cnn.com/2026/12/27/politics/trump-ai-chip-bill?cid=external-feeds_iluminar_meta) | News | 出口管制、AI 芯片、政策 | [阅读总结](news/us-export-controls-act-trump-no-sign-中文总结.md) |
 | 2026-12-28 | 韩联社 × **SK海力士** | [SK hynix HBM4E mass production](https://en.yna.co.kr/view/AEN20261227000500320) | News | HBM、半导体、量产 | [阅读总结](news/sk-hynix-hbm4e-mass-production-中文总结.md) |
 | 2026-12-28 | Capital Times × **全国人大常委会** | [China draft AI law NPC first reading](https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/) | News | AI 立法、治理 | [阅读总结](news/china-draft-ai-law-npc-first-reading-中文总结.md) |
@@ -1685,9 +1722,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 102 篇播客与访谈总结
-├── blog/                   # 123 篇博客与技术文章总结
-└── news/                   # 360 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 106 篇播客与访谈总结
+├── blog/                   # 127 篇博客与技术文章总结
+└── news/                   # 366 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
