@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-30
+
+- [Latent Space：计算的未来是一场对话——语音 agent 的 1.5 秒生死线](podcast/latent-space-future-of-computing-conversation-podcast-中文总结.md) —— 12 月 29 日播出，约 1 小时 16 分；依据 shownotes 与章节；P95 首 token 与打断处理。
+- ⭐ [Cognitive Revolution：不要信任，要验证——中美 AI 限速条约需要什么技术](podcast/cognitive-revolution-us-china-pacing-treaty-verify-podcast-中文总结.md) —— 12 月 29 日播出，约 2 小时 10 分；有完整文字稿；芯片身份、光速测距与零知识证明。
+- [无时差研究所 EP399：2026 投资热点大盘点——AI 一天，人间一年](podcast/wushicha-yanjiusuo-ep399-2026-investment-review-podcast-中文总结.md) —— 12 月 28 日播出，约 137 分钟；依据 shownotes 与转写章节；基模亲自下场重塑应用层。
+- [AI 炼金术：一个人的医疗咨询公司——客户买的是行业经验，不是 AI](podcast/ai-lianjinshu-one-person-medical-consulting-podcast-中文总结.md) —— 12 月 29 日播出，约 1 小时 47 分；依据 shownotes 与转写章节；一人公司真实样本。
+
 ### 2026-12-29
 
 - ⭐ [卫诗婕｜漫谈 Light the Star 第 99 期：与脉脉林凡聊职场人的这一年——从个体智能到组织智能](podcast/light-the-star-maimai-linfan-2026-podcast-中文总结.md) —— 12 月 27 日播出，1 小时 27 分；未找到逐字稿，依据 shownotes 与结构化编译；AI 岗位 +173.1%，组织 Harness 仅 3%–5%。
@@ -294,6 +301,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-30
+
+- ⭐ [Shadow Evaluation 读后：让原作者给 Agent 批卷，两篇开放式研究双双被拒](blog/shadow-evaluation-original-authors-grade-agents-中文总结.md) —— 12 月 28 日发表；2/6 与 1/6，五种失败模式。
+- [几百个 Agent 跑一周不散架：Loop、Swarm、Memory、Hillclimbing 四层架构拆解](blog/agent-swarm-four-layers-loop-memory-hillclimbing-中文总结.md) —— 12 月 28 日发表；长跑 Agent 工程清单。
+- [纳德拉年终长文《A Golden Age for the Living》：黄金时代，也要让活着的人过得好](blog/nadella-golden-age-for-the-living-中文总结.md) —— 12 月 27 日发表；五条功课，权威留给人。
+- [钛媒体年终盘点：整个 2026，AI 没有停下来等任何人](blog/tmtpost-2026-ai-never-waited-中文总结.md) —— 12 月 29 日发表；基本单位从问题变成任务。
+
 ### 2026-12-29
 
 - ⭐ [终结与开始：当瓶颈从人变成系统——Flask 作者 Armin Ronacher 的 2026 年终复盘](blog/ronacher-endings-and-beginnings-bottleneck-中文总结.md) —— 12 月 27 日发表；验证延迟、agent 语言与治理瓶颈。
@@ -575,6 +589,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-30
+
+- ⭐ [谷歌确认 Gemini 4 两款模型代码被盗：圣诞假期入侵测试环境，权重是否外泄未明](news/google-gemini4-code-theft-中文总结.md) —— 12 月 29 日披露；入侵发生在 12 月 24–25 日。
+- ⭐ [蚂蚁灵波完成 60 亿元 A 轮：20 多家机构参投，押注机器人「通用大脑」](news/robbyant-series-a-6bn-yuan-中文总结.md) —— 12 月 29 日宣布；不做本体，估值据报道逾 200 亿元。
+- [据报道 OpenAI 营收增速放缓、未达四季度内部目标，IPO 与 1.25 万亿美元估值承压](news/openai-revenue-growth-slowdown-reported-中文总结.md) —— 12 月 28 日报道；数字为匿名信源，未获官方确认。
+- [OpenBMB 开源 MiniCPM-o 5.5：35B 全双工全模态智能体权重 Apache 2.0 放出](news/openbmb-minicpm-o-5-5-open-source-中文总结.md) —— 12 月 29 日开源；35B-A3B，可调用后台 Agent。
+- [据报道 Tipsy Chat 完成约 3000 万美元融资、估值逾 10 亿美元：被苹果下架两月后逆势翻倍](news/tipsy-chat-reported-funding-1b-valuation-中文总结.md) —— 12 月 28/29 日报道；AI 陪伴真实付费。
+- [EvoX 完成种子轮并发布 EvoAgent「悟理」：给机器人装上递归自我改进的进化引擎](news/evox-seed-round-evoagent-中文总结.md) —— 12 月 29 日宣布；辰韬资本领投，金额未披露。
 
 ### 2026-12-29
 
@@ -1114,6 +1137,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | 9to5Google × **Google** | [Google confirms Gemini 4 code copied](https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/) | News | 模型安全、代码外泄 | [阅读总结](news/google-gemini4-code-theft-中文总结.md) |
+| 2026-12-30 | 联合早报 × **蚂蚁灵波 Robbyant** | [蚂蚁灵波完成60亿元A轮](https://www.zaobao.com.sg/news/china/story20261229-10218690) | News | 具身智能、融资、neo lab | [阅读总结](news/robbyant-series-a-6bn-yuan-中文总结.md) |
+| 2026-12-30 | TradingView/Seeking Alpha × **OpenAI** | [OpenAI misses internal Q4 revenue targets](https://in.tradingview.com/news/seekingalpha:f19843b48094b:0-openai-misses-internal-q4-revenue-targets-as-growth-slows-ahead-of-ipo-report/) | News | 营收、IPO、据报道 | [阅读总结](news/openai-revenue-growth-slowdown-reported-中文总结.md) |
+| 2026-12-30 | OpenBMB | [MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | News | 全模态、开源、Agent | [阅读总结](news/openbmb-minicpm-o-5-5-open-source-中文总结.md) |
+| 2026-12-30 | The Edge Malaysia × **Tipsy Chat** | [Tipsy Chat reaches US$1bn valuation](https://theedgemalaysia.com/node/831312) | News | AI陪伴、融资、据报道 | [阅读总结](news/tipsy-chat-reported-funding-1b-valuation-中文总结.md) |
+| 2026-12-30 | 界面新闻 × **EvoX** | [EvoX完成种子轮](https://www.jiemian.com/article/15501421.html) | News | 物理AI、RSI、初创 | [阅读总结](news/evox-seed-round-evoagent-中文总结.md) |
+| 2026-12-30 | Hiep Tran | [Shadow Evaluation](https://halleywiki.com/blog/paper-reading/ai-agent/shadow-evaluation-ai-research/) | Blog | Agent评测、自动化研究 | [阅读总结](blog/shadow-evaluation-original-authors-grade-agents-中文总结.md) |
+| 2026-12-30 | yangshangwei | [几百个Agent四层架构](https://blog.csdn.net/yangshangwei/article/details/173195922) | Blog | 多Agent、harness、工程 | [阅读总结](blog/agent-swarm-four-layers-loop-memory-hillclimbing-中文总结.md) |
+| 2026-12-30 | Satya Nadella | [A Golden Age for the Living](https://snscratchpad.com/posts/a-golden-age-for-the-living/) | Blog | 年终长文、AI与社会 | [阅读总结](blog/nadella-golden-age-for-the-living-中文总结.md) |
+| 2026-12-30 | 纵向青年 × **钛媒体** | [整个2026，AI没有停下来等任何人](https://www.tmtpost.com/8256201.html) | Blog | 年终盘点、中国AI | [阅读总结](blog/tmtpost-2026-ai-never-waited-中文总结.md) |
+| 2026-12-30 | Latent Space × **Kwindla Hultman Kramer** | [The Future of Computing Is a Conversation](https://latent.space/p/dailygram/) | Podcast | 语音Agent、Pipecat | [阅读总结](podcast/latent-space-future-of-computing-conversation-podcast-中文总结.md) |
+| 2026-12-30 | Cognitive Revolution × **Kristian Rönn** | [Don't Trust, Verify](https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/) | Podcast | AI治理、验证、中美 | [阅读总结](podcast/cognitive-revolution-us-china-pacing-treaty-verify-podcast-中文总结.md) |
+| 2026-12-30 | 无时差研究所 | [EP399 2026投资热点大盘点](https://wav.pub/e/WPTK_i58Ob9NKRnKNFRcd) | Podcast | 中文播客、投资、年终 | [阅读总结](podcast/wushicha-yanjiusuo-ep399-2026-investment-review-podcast-中文总结.md) |
+| 2026-12-30 | AI炼金术 × **Michael 王昭卓** | [一个人的医疗咨询公司](https://wav.pub/e/WPTK_K92gpND9Crzn4Tdz) | Podcast | 中文播客、一人公司、医疗 | [阅读总结](podcast/ai-lianjinshu-one-person-medical-consulting-podcast-中文总结.md) |
 | 2026-12-29 | Hugging Face × **Sand.ai** | [MAGI-2 model card](https://huggingface.co/sand-ai/MAGI-2) | News | 音视频模型、开源权重、许可 | [阅读总结](news/sand-ai-magi2-482b-open-weights-中文总结.md) |
 | 2026-12-29 | Gizmodo × **Anthropic** | [Anthropic pulls hidden module from Claude Desktop](https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174) | News | 桌面 Agent、设备指纹、信任 | [阅读总结](news/anthropic-claude-desktop-hidden-device-check-中文总结.md) |
 | 2026-12-29 | 36氪 × **MirroS 无限镜元** | [MirroS 天使+轮](https://www.36kr.com/p/4131289995912713) | News | 物理 AI、neo lab、融资 | [阅读总结](news/mirros-angel-plus-100m-physical-ai-中文总结.md) |
@@ -1722,9 +1759,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 106 篇播客与访谈总结
-├── blog/                   # 127 篇博客与技术文章总结
-└── news/                   # 366 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 110 篇播客与访谈总结
+├── blog/                   # 131 篇博客与技术文章总结
+└── news/                   # 372 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
