@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2026-12-31
+
+- ⭐ [Latent Space × Commure：医疗 Agent 对 Agent——保险申诉的 70% 已由 AI 写出并发出](podcast/latent-space-commure-healthcare-agents-podcast-中文总结.md) —— 12 月 30 日播出，约 87 分钟；未找到完整文字稿，依据章节与 shownotes；保险合同明文禁止机器人来电。
+- [十字路口 2026 年终盘点：散步时最先想起的 23 个故事](podcast/crossing-koji-2026-23-stories-podcast-中文总结.md) —— 12 月 29 日播出，33 分钟；小宇宙有文稿；中国 AI 创业横截面。
+- [AI Daily Brief × Kevin Roose：2027 年预测辩论——权力向顶部集中，社会筑起对冲](podcast/ai-daily-brief-2027-predictions-kevin-roose-podcast-中文总结.md) —— 12 月 28 日播出，55 分钟；有完整文字稿；消费诅咒与无 AI 区。
+- [All-In 2026 Bestie Awards：Anthropic 横扫商业奖，AI 开始给自己的作业打分](podcast/all-in-2026-bestie-awards-podcast-中文总结.md) —— 12 月 30 日播出，约 1 小时 21 分；有公开机器转写；OpenAI 获用户、Anthropic 获预算。
+
 ### 2026-12-30
 
 - [Latent Space：计算的未来是一场对话——语音 agent 的 1.5 秒生死线](podcast/latent-space-future-of-computing-conversation-podcast-中文总结.md) —— 12 月 29 日播出，约 1 小时 16 分；依据 shownotes 与章节；P95 首 token 与打断处理。
@@ -301,6 +308,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2026-12-31
+
+- ⭐ [2026 年末的编码方式：kardaj 很少打开 IDE，把开发流程本身做成软件 agent-flow](blog/kardaj-coding-in-late-2026-agent-flow-中文总结.md) —— 12 月 29 日发表；对抗回路、治理 CLI 与 proof model。
+- [AI 评估的开放问题：Jessica Dai 问「我们到底在做什么」——知道得很多，却没有权力](blog/jessica-dai-open-problems-ai-evaluations-中文总结.md) —— 12 月 28 日发表；测量质量不等于行动杠杆。
+- [背包里的十亿 token：Tomasz Tunguz 把 73% 的 agent 工作搬回本地，云端 token 降 83%](blog/tunguz-billion-tokens-in-a-backpack-中文总结.md) —— 12 月 27 日发表（稍早补收）；完整日志数据的本地推理实证。
+- [最狂飙的一年，最「算账」的一年：网易《请回答2027》大模型与 Agent 篇复盘 2026](blog/netease-answer-2027-models-agents-review-中文总结.md) —— 12 月 29 日发表；竞争重心从聪明转向替人完成工作。
+
 ### 2026-12-30
 
 - ⭐ [Shadow Evaluation 读后：让原作者给 Agent 批卷，两篇开放式研究双双被拒](blog/shadow-evaluation-original-authors-grade-agents-中文总结.md) —— 12 月 28 日发表；2/6 与 1/6，五种失败模式。
@@ -589,6 +603,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2026-12-31
+
+- ⭐ [字节 Seed 发布 SeedWorld 1.0 Preview：世界不只生成，还能被「编程」控制](news/bytedance-seedworld-programmable-world-model-中文总结.md) —— 12 月 29 日发布；仅受邀企业开放，基准为官方自报。
+- ⭐ [据报道：SpaceX 被指用 Claude 蒸馏训练 Grok，Anthropic 投诉后切断访问](news/spacex-claude-distillation-grok-reported-中文总结.md) —— 12 月 30 日报道；匿名信源，未获双方确认。
+- [千问发布 Qwen-Image-3.5：卖点是「第 100 次编辑还不崩」](news/qwen-image-3-5-hundredth-edit-中文总结.md) —— 12 月 30 日发布；百轮编辑一致性，闭源 API。
+- [小米发布 Xiaomi-Robotics-2：一组权重开箱完成 200+ 未见任务](news/xiaomi-robotics-2-generalist-model-中文总结.md) —— 12 月 30 日发布；48 项任务成功率 54.2%，计划开源。
+- [普渡机器人再融约 1.5 亿美元：投后估值超 20 亿美元](news/pudu-robotics-150m-funding-2b-valuation-中文总结.md) —— 12 月 30 日宣布；投资方未披露，累计出货超 15 万台（自述）。
+- [宇生月伴（VUI Labs）完成近亿元 Pre-A 轮：押注语音交互基础设施](news/vui-labs-yusheng-yueban-prea-voice-interaction-中文总结.md) —— 12 月 30 日宣布；钱彦旻团队，多模态情感交互。
 
 ### 2026-12-30
 
@@ -1137,6 +1160,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | ByteDance Seed | [SeedWorld](https://seed.bytedance.com/seedworld) | News | 世界模型、具身、物理仿真 | [阅读总结](news/bytedance-seedworld-programmable-world-model-中文总结.md) |
+| 2026-12-31 | Reuters × **SpaceX / Anthropic** | [SpaceX covertly used Anthropic AI to train Grok](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/) | News | 蒸馏、治理、据报道 | [阅读总结](news/spacex-claude-distillation-grok-reported-中文总结.md) |
+| 2026-12-31 | Qwen | [Qwen-Image-3.5](https://qwen.ai/blog?id=qwen-image-3.5) | News | 图像模型、连续编辑 | [阅读总结](news/qwen-image-3-5-hundredth-edit-中文总结.md) |
+| 2026-12-31 | 小米机器人 | [Xiaomi-Robotics-2](https://robotics.xiaomi.com/zh/xiaomi-robotics-2.html) | News | 具身模型、VLA、零样本 | [阅读总结](news/xiaomi-robotics-2-generalist-model-中文总结.md) |
+| 2026-12-31 | PR Newswire × **普渡机器人** | [Pudu Robotics Secures US$150 Million](https://www.prnewswire.com/apac/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976373.html) | News | 服务机器人、融资、创业 | [阅读总结](news/pudu-robotics-150m-funding-2b-valuation-中文总结.md) |
+| 2026-12-31 | 投资界 × **宇生月伴 VUI Labs** | [宇生月伴获近亿元Pre-A轮](https://news.pedaily.cn/202612/573862.shtml) | News | 语音交互、neo lab、融资 | [阅读总结](news/vui-labs-yusheng-yueban-prea-voice-interaction-中文总结.md) |
+| 2026-12-31 | kardaj | [How I AI: Coding in Late 2026](https://kardaj.com/posts/2026-12-29-how-i-ai--coding-in-late-2026/) | Blog | coding agent、harness、流程软件 | [阅读总结](blog/kardaj-coding-in-late-2026-agent-flow-中文总结.md) |
+| 2026-12-31 | Jessica Dai | [Open Problems for AI Evaluations](https://www.argmin.net/p/open-problems-for-ai-evaluations) | Blog | eval、审计、治理 | [阅读总结](blog/jessica-dai-open-problems-ai-evaluations-中文总结.md) |
+| 2026-12-31 | Tomasz Tunguz | [A Billion Tokens in a Backpack](https://tomtunguz.com/tokenmaxxing-local-first) | Blog | 本地推理、token 经济学 | [阅读总结](blog/tunguz-billion-tokens-in-a-backpack-中文总结.md) |
+| 2026-12-31 | 网易科技 | [请回答2027·大模型与Agent篇](https://www.163.com/tech/article/LFB698AP00097U7T.html) | Blog | 年终复盘、中国AI、Agent | [阅读总结](blog/netease-answer-2027-models-agents-review-中文总结.md) |
+| 2026-12-31 | Latent Space × **Dhruv Parthasarathy** | [How AI Agents are Transforming Healthcare](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/) | Podcast | 医疗Agent、保险、Commure | [阅读总结](podcast/latent-space-commure-healthcare-agents-podcast-中文总结.md) |
+| 2026-12-31 | 十字路口Crossing × **Koji 杨远骋** | [2026年终盘点：23个故事](https://www.xiaoyuzhoufm.com/episode/6b3379cc9f0fd4d038064f4d) | Podcast | 中文播客、创业、年终 | [阅读总结](podcast/crossing-koji-2026-23-stories-podcast-中文总结.md) |
+| 2026-12-31 | AI Daily Brief × **Kevin Roose** | [Debating 2027 AI Predictions](https://www.aidailybrief.ai/e/2026-12-28) | Podcast | 2027预测、权力集中 | [阅读总结](podcast/ai-daily-brief-2027-predictions-kevin-roose-podcast-中文总结.md) |
+| 2026-12-31 | All-In | [2026 Bestie Awards](https://www.youtube.com/watch?v=jCzAQb0EQgE) | Podcast | 年终奖、Anthropic、SaaS | [阅读总结](podcast/all-in-2026-bestie-awards-podcast-中文总结.md) |
 | 2026-12-30 | 9to5Google × **Google** | [Google confirms Gemini 4 code copied](https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/) | News | 模型安全、代码外泄 | [阅读总结](news/google-gemini4-code-theft-中文总结.md) |
 | 2026-12-30 | 联合早报 × **蚂蚁灵波 Robbyant** | [蚂蚁灵波完成60亿元A轮](https://www.zaobao.com.sg/news/china/story20261229-10218690) | News | 具身智能、融资、neo lab | [阅读总结](news/robbyant-series-a-6bn-yuan-中文总结.md) |
 | 2026-12-30 | TradingView/Seeking Alpha × **OpenAI** | [OpenAI misses internal Q4 revenue targets](https://in.tradingview.com/news/seekingalpha:f19843b48094b:0-openai-misses-internal-q4-revenue-targets-as-growth-slows-ahead-of-ipo-report/) | News | 营收、IPO、据报道 | [阅读总结](news/openai-revenue-growth-slowdown-reported-中文总结.md) |
@@ -1759,9 +1796,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 110 篇播客与访谈总结
-├── blog/                   # 131 篇博客与技术文章总结
-└── news/                   # 372 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 114 篇播客与访谈总结
+├── blog/                   # 135 篇博客与技术文章总结
+└── news/                   # 378 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
