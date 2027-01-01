@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2027-01-01
+
+- [开始连接 LinkStart Vol.147：AI 硬件如何找到 PMF——「013」法则、身体的唯一真相与小而美](podcast/linkstart-vol147-ai-hardware-pmf-podcast-中文总结.md) —— 12 月 30 日播出，约 70 分钟；未拿到完整文字稿，依据节目说明与章节；Plaud、MossCode 与小红书的验证路径。
+- [ThursdAI 年终期：「别用 Opus 5.6」——节目方对 Anthropic 的指控与 2026 年度奖项](podcast/thursdai-opus-5-6-warning-podcast-中文总结.md) —— 12 月 31 日播出，约 2 小时 3 分；未找到完整文字稿，依据主持人节目说明；指控未独立核验。
+- [The Every Podcast：Dan Shipper 复盘 2026 年 AI 预测——约五对三错](podcast/every-ai-predictions-2026-review-podcast-中文总结.md) —— 12 月 30 日播出；官方文字稿需注册，依据时间戳目录与公开转写；agent-native 与订阅可移植。
+- [Latent Space 2026 年终回顾：与 Gergely Orosz 谈「制造运气」，及 134 期、153 小时的 Greatest Hits](podcast/latent-space-2026-recap-gergely-podcast-中文总结.md) —— 12 月 31 日播出，约 55 分钟；未找到完整文字稿，依据官方 show notes。
+
 ### 2026-12-31
 
 - ⭐ [Latent Space × Commure：医疗 Agent 对 Agent——保险申诉的 70% 已由 AI 写出并发出](podcast/latent-space-commure-healthcare-agents-podcast-中文总结.md) —— 12 月 30 日播出，约 87 分钟；未找到完整文字稿，依据章节与 shownotes；保险合同明文禁止机器人来电。
@@ -308,6 +315,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2027-01-01
+
+- ⭐ [2026 年 LLM 全景：五线并进，开源与闭源的差距稳定在 3–6 个月](blog/raschka-state-of-llms-2026-中文总结.md) —— 12 月 31 日发表；98 次开源发布统计与 KV cache 经济学。
+- ⭐ [只进化 harness、不动权重：AReaL-Harness 的递归自我改进实录](blog/inclusion-ai-areal-harness-rsi-中文总结.md) —— 12 月 30 日发表；对打 Codex 省 2.3 亿 token，团队自测。
+- [2026 AI 年度大盘点：问题从「够不够聪明」变成「管不管得住」](blog/omp-2026-ai-year-end-review-中文总结.md) —— 12 月 31 日发表；决策模型自测与缓存命中率账本。
+- [2026 年回顾：编码 agent 开始真正交付代码，审查成了新瓶颈](blog/bitdoze-2026-agents-shipping-code-中文总结.md) —— 12 月 31 日发表；agent 发起 PR 占比超 40%，验证税。
+
 ### 2026-12-31
 
 - ⭐ [2026 年末的编码方式：kardaj 很少打开 IDE，把开发流程本身做成软件 agent-flow](blog/kardaj-coding-in-late-2026-agent-flow-中文总结.md) —— 12 月 29 日发表；对抗回路、治理 CLI 与 proof model。
@@ -603,6 +617,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2027-01-01
+
+- ⭐ [Anthropic 挡住一轮入侵尝试，Amodei 呼吁把安全放到模型能力之前](news/anthropic-hacking-attempt-security-first-中文总结.md) —— 12 月 30 日报道；据知情人士，无迹象显示被盗。
+- [马斯克把新模型命名为 Grok 5 并向少数用户开放 beta，成绩单仍未公开](news/xai-grok-5-beta-musk-中文总结.md) —— 12 月 31 日宣布；性能宣称为公司自述，无公开分数。
+- [据报道：Oracle 向 Broadcom 借入最高 157 亿美元，购买 OpenAI 自研 Jalapeño 芯片](news/broadcom-oracle-loan-openai-jalapeno-reported-中文总结.md) —— 12 月 29 日报道；贷款规模有文件支撑，用途为据报道。
+- ⭐ [流形空间 Manifold AI 完成超 3 亿元 A1 轮，估值超 10 亿美元成世界模型独角兽](news/manifold-ai-a1-300m-unicorn-中文总结.md) —— 12 月 31 日宣布；累计融资超 10 亿元，北京市三支基金入股。
+- [阿里发布 Qwen-Audio-4 三款语音模型，TTS 登顶榜单且部分后训练跑在自研真武芯片上](news/qwen-audio-4-voice-models-zhenwu-中文总结.md) —— 12 月 30 日发布；全双工 Live 每分钟低至 0.18 元。
+- [灵境智源连续完成 Pre-A 与 A 轮数亿元融资，专做不造本体的「具身智脑」](news/lingjing-zhiyuan-embodied-brain-funding-中文总结.md) —— 12 月 30 日宣布；芯片+OS+模型适配的 Tier 0.5 定位。
 
 ### 2026-12-31
 
@@ -1160,6 +1183,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | Reuters × **Anthropic** | [Anthropic saw unsuccessful hacking attempts](https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631) | News | 安全、入侵、据报道 | [阅读总结](news/anthropic-hacking-attempt-security-first-中文总结.md) |
+| 2027-01-01 | xAI | [Musk claims Grok 5 outperforms other AI models](https://forklog.com/en/musk-claims-grok-5-outperforms-other-ai-models-in-engineering-tasks/) | News | Grok 5、beta、公司自述 | [阅读总结](news/xai-grok-5-beta-musk-中文总结.md) |
+| 2027-01-01 | The Information × **Broadcom / Oracle / OpenAI** | [Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips](https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331) | News | 芯片融资、Jalapeño、据报道 | [阅读总结](news/broadcom-oracle-loan-openai-jalapeno-reported-中文总结.md) |
+| 2027-01-01 | 投资界 × **流形空间 Manifold AI** | [流形空间完成超3亿元A1轮](https://news.pedaily.cn/202612/573912.shtml) | News | 世界模型、具身、neo lab、融资 | [阅读总结](news/manifold-ai-a1-300m-unicorn-中文总结.md) |
+| 2027-01-01 | 阿里巴巴 Qwen | [Qwen-Audio-4 三款语音模型](https://www.ithome.com/1/049/674.htm) | News | 语音模型、全双工、平头哥真武 | [阅读总结](news/qwen-audio-4-voice-models-zhenwu-中文总结.md) |
+| 2027-01-01 | 中金在线 × **灵境智源** | [灵境智源连续完成Pre-A及A轮融资](https://auto.cnfol.com/cheshidongtai/20261231/32458319.shtml) | News | 具身智脑、创业、融资 | [阅读总结](news/lingjing-zhiyuan-embodied-brain-funding-中文总结.md) |
+| 2027-01-01 | Sebastian Raschka | [The State of LLMs 2026](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026) | Blog | LLM全景、架构、开源差距 | [阅读总结](blog/raschka-state-of-llms-2026-中文总结.md) |
+| 2027-01-01 | Inclusion AI | [Evolving a Sota Agent with RSI: AReaL-Harness](https://www.inclusion-ai.org/blog/areal-harness-rsi) | Blog | harness、RSI、agent工程 | [阅读总结](blog/inclusion-ai-areal-harness-rsi-中文总结.md) |
+| 2027-01-01 | 阿石 OMP | [2026 AI 年度大盤點](https://omp.asia/2026-ai-year-end-review/) | Blog | 年终盘点、决策模型、缓存经济学 | [阅读总结](blog/omp-2026-ai-year-end-review-中文总结.md) |
+| 2027-01-01 | Bitdoze | [2026 in review: the year AI agents started shipping code](https://www.bitdoze.com/year-in-review/) | Blog | coding agent、验证税、开发者生态 | [阅读总结](blog/bitdoze-2026-agents-shipping-code-中文总结.md) |
+| 2027-01-01 | 开始连接 LinkStart × **倪若阳 / 冬宝 / 高雪** | [Vol.147 AI硬件如何找到PMF](https://www.xiaoyuzhoufm.com/episode/6b34825443f8cfef378bebef) | Podcast | 中文播客、AI硬件、PMF | [阅读总结](podcast/linkstart-vol147-ai-hardware-pmf-podcast-中文总结.md) |
+| 2027-01-01 | ThursdAI × **Alex Volkov** | [Don't use Opus 5.6, and Happy New Year](https://sub.thursdai.news/p/dont-use-opus-56-and-happy-new-year) | Podcast | Opus 5.6、指控未核验、年终奖 | [阅读总结](podcast/thursdai-opus-5-6-warning-podcast-中文总结.md) |
+| 2027-01-01 | The Every Podcast × **Dan Shipper** | [The AI Predictions We Got Wrong (And Right) in 2026](https://every.to/podcast/the-ai-predictions-dan-shipper-got-wrong-and-right-in-2026) | Podcast | 预测复盘、agent-native | [阅读总结](podcast/every-ai-predictions-2026-review-podcast-中文总结.md) |
+| 2027-01-01 | Latent Space × **Gergely Orosz** | [Creating Luck and Latent Space: 2026 Greatest Hits](https://latent.space/p/2026-recap/) | Podcast | AI Engineer、年终回顾 | [阅读总结](podcast/latent-space-2026-recap-gergely-podcast-中文总结.md) |
 | 2026-12-31 | ByteDance Seed | [SeedWorld](https://seed.bytedance.com/seedworld) | News | 世界模型、具身、物理仿真 | [阅读总结](news/bytedance-seedworld-programmable-world-model-中文总结.md) |
 | 2026-12-31 | Reuters × **SpaceX / Anthropic** | [SpaceX covertly used Anthropic AI to train Grok](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/) | News | 蒸馏、治理、据报道 | [阅读总结](news/spacex-claude-distillation-grok-reported-中文总结.md) |
 | 2026-12-31 | Qwen | [Qwen-Image-3.5](https://qwen.ai/blog?id=qwen-image-3.5) | News | 图像模型、连续编辑 | [阅读总结](news/qwen-image-3-5-hundredth-edit-中文总结.md) |
@@ -1796,9 +1833,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 114 篇播客与访谈总结
-├── blog/                   # 135 篇博客与技术文章总结
-└── news/                   # 378 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 118 篇播客与访谈总结
+├── blog/                   # 139 篇博客与技术文章总结
+└── news/                   # 384 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
