@@ -7,6 +7,13 @@
 播客、访谈及对谈节目的中文总结，存放于 [`podcast/`](podcast/)。
 
 
+### 2027-01-02
+
+- ⭐ [张小珺第 162 期：与 Freda 跨年对谈——智能通缩、卖结果不卖 token 与 2027 年的下注](podcast/zhangxiaojun-162-freda-intelligence-deflation-podcast-中文总结.md) —— 12 月 31 日播出，约 2.5 小时；未找到公开完整文字稿，依据章节与摘要；token 涨 50 倍、收入涨 6 倍。
+- [IBM Mixture of Experts：2026 可解释性之年——从多义神经元到 J-space 隐藏草稿纸](podcast/ibm-mixture-of-experts-interpretability-2026-podcast-中文总结.md) —— 1 月 1 日播出，约 45 分钟；YouTube 字幕可用；助手轴与情绪样状态。
+- [Cognitive Revolution AI:AM：2026 是最后一个正常年份吗——METR 植入记录、agent 婚礼与 token 税](podcast/cognitive-revolution-ai-am-last-normal-year-podcast-中文总结.md) —— 12 月 30 日播出，2 小时 2 分；官方完整文字稿；861 次植入尝试只拦下 15%。
+- [Hard Fork：2026 不可预测，2027 更不可能——11 位嘉宾的下注与反下注](podcast/hard-fork-2027-predictions-podcast-中文总结.md) —— 1 月 1 日播出，56 分钟；未找到 NYT 官方文字稿，依据第三方整理；RSI 官宣之赌。
+
 ### 2027-01-01
 
 - [开始连接 LinkStart Vol.147：AI 硬件如何找到 PMF——「013」法则、身体的唯一真相与小而美](podcast/linkstart-vol147-ai-hardware-pmf-podcast-中文总结.md) —— 12 月 30 日播出，约 70 分钟；未拿到完整文字稿，依据节目说明与章节；Plaud、MossCode 与小红书的验证路径。
@@ -315,6 +322,13 @@
 AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [`blog/`](blog/)。
 
 
+### 2027-01-02
+
+- ⭐ [Rodney Brooks 年度预测记分卡：既非狂热派，也非末日派](blog/rodney-brooks-predictions-scorecard-2027-中文总结.md) —— 1 月 1 日发表；robotaxi 非 Level 4，灵巧度 2036 年后仍逊人手。
+- [Hugging Face 推出 ARD 1.0 与 Banyan：让 agent 先找到数据，再去源头取数](blog/huggingface-agentic-resource-discovery-banyan-中文总结.md) —— 12 月 30 日发表；12.5 万变量只存说明，评测为 HF 自测。
+- [用 AI agent 跑了一年代理公司：产量翻二十倍，教训全在检查环节](blog/digital-applied-year-running-agency-agents-中文总结.md) —— 12 月 31 日发表；69 篇编造数据文章下架，no file no figure。
+- [Harness 是工具腰带，工厂是地板：多 agent 系统的分层判据](blog/agentmux-harness-toolbelt-factory-floor-中文总结.md) —— 1 月 2 日发表；loop 对 Drone，厂商博客。
+
 ### 2027-01-01
 
 - ⭐ [2026 年 LLM 全景：五线并进，开源与闭源的差距稳定在 3–6 个月](blog/raschka-state-of-llms-2026-中文总结.md) —— 12 月 31 日发表；98 次开源发布统计与 KV cache 经济学。
@@ -617,6 +631,15 @@ AI 技术专家、研究者及团队发布的博客与技术文章，存放于 [
 
 AI 实验室、科技公司与初创团队的研究、产品、融资及行业动态，存放于 [`news/`](news/)。
 
+
+### 2027-01-02
+
+- ⭐ [River AI 四人 60 天训出 2.66T 开放权重基座 River-1-Base，Perplexity 数小时后宣布在其上后训练](news/river-ai-river-1-base-open-weights-中文总结.md) —— 12 月 31 日发布权重；基准为公司自测，许可证须保留 River 名。
+- ⭐ [OpenAI 宣称攻克大黎曼假设：39 篇手稿上 GitHub，11 个结果过 Lean 机器检验但定义未经专家审查](news/openai-math-manuscripts-grand-riemann-claim-中文总结.md) —— 12 月 31 日入库；宣称而非已证明，44 个自拟定义待审。
+- [硅谷初创 Apodex 发布科学发现模型 Flash 1.0：200B MoE 激活约 7B，定价对标 DeepSeek](news/apodex-flash-1-science-model-中文总结.md) —— 1 月 1 日发布；公开分数来自强化学习前旧版本。
+- [纽约 RAISE Act 与伊利诺伊 SB 315 元旦生效：前沿 AI 事故 72 小时内上报，罚则最高 300 万美元](news/us-state-ai-laws-raise-act-january-2027-中文总结.md) —— 1 月 1 日生效；10^26 运算与 5 亿美元门槛。
+- [OpenAI 承认 Codex 桌面版 bug：关闭训练与分析后仍上传本地 Git diff，功能已禁用](news/openai-codex-desktop-git-diff-privacy-bug-中文总结.md) —— 12 月 31 日披露、1 月 1 日报道；「数据未使用」为公司声明。
+- [飞捷科思完成股改与数亿元 A2 轮：2026 年五轮融资，主攻可微分物理引擎与物理 AI](news/feijiekesi-physical-ai-a2-funding-中文总结.md) —— 1 月 1 日宣布；Fysics 引擎与 Fysiverse，评测为公司自述。
 
 ### 2027-01-01
 
@@ -1183,6 +1206,20 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 
 | 日期 | 来源 / 作者（机构） | 内容 | 分类 | 主题 | 中文总结 |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 | Kaupr × **River AI** | [River AI builds an open value chain against the AI giants](https://www.kaupr.io/en/news/river-ai-builds-an-open-value-chain-against-the-ai-giants) | News | 开放权重、neo lab、River-1 | [阅读总结](news/river-ai-river-1-base-open-weights-中文总结.md) |
+| 2027-01-02 | ZharfAI × **OpenAI** | [OpenAI Claims the Grand Riemann Hypothesis](https://zharf.ai/en/blog/openai-grand-riemann-hypothesis-proof) | News | AI数学、Lean、宣称待审 | [阅读总结](news/openai-math-manuscripts-grand-riemann-claim-中文总结.md) |
+| 2027-01-02 | PR Newswire × **Apodex** | [Introducing Apodex Flash 1.0](https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html) | News | 科学发现、neo lab、定价 | [阅读总结](news/apodex-flash-1-science-model-中文总结.md) |
+| 2027-01-02 | Neural Brew × **纽约 / 伊利诺伊** | [New York and Illinois impose new rules on frontier AI developers](https://neuralbrew.ai/en/articles/2027/01/new-york-illinois-frontier-ai-laws-january-1-2027/) | News | AI立法、RAISE Act、事故上报 | [阅读总结](news/us-state-ai-laws-raise-act-january-2027-中文总结.md) |
+| 2027-01-02 | Times of India × **OpenAI** | [ChatGPT desktop app caught sending private code to OpenAI](https://timesofindia.indiatimes.com/technology/tech-news/chatgpts-desktop-app-caught-sending-private-code-to-openai-even-when-ai-training-and-analytics-turned-off-users-of-free-plus-pro-and-team-all-accounts-included-heres-what-company-says/articleshow/137219224.cms) | News | Codex、隐私、Git diff | [阅读总结](news/openai-codex-desktop-git-diff-privacy-bug-中文总结.md) |
+| 2027-01-02 | 新浪财经 × **飞捷科思** | [飞捷科思完成股改与数亿元A2轮融资](https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxpz9718350.shtml) | News | 物理AI、创业、融资 | [阅读总结](news/feijiekesi-physical-ai-a2-funding-中文总结.md) |
+| 2027-01-02 | Rodney Brooks | [Predictions Scorecard, 2027, January 01](https://rodneybrooks.com/predictions-scorecard-2027-january-01/) | Blog | 预测记分卡、机器人、LLM | [阅读总结](blog/rodney-brooks-predictions-scorecard-2027-中文总结.md) |
+| 2027-01-02 | Hugging Face | [Agentic Resource Discovery 1.0 and Banyan](https://huggingface.co/blog/agentic-resource-discovery) | Blog | ARD、数据发现、MCP | [阅读总结](blog/huggingface-agentic-resource-discovery-banyan-中文总结.md) |
+| 2027-01-02 | Digital Applied | [A Year of Running an Agency on AI Agents](https://www.digitalapplied.com/blog/year-running-agency-on-ai-agents) | Blog | agent落地、检查、复盘 | [阅读总结](blog/digital-applied-year-running-agency-agents-中文总结.md) |
+| 2027-01-02 | AgentMux | [The harness is a toolbelt, the factory is the floor](https://agentmux.ai/blog/harness-toolbelt-factory-floor) | Blog | harness、多agent架构 | [阅读总结](blog/agentmux-harness-toolbelt-factory-floor-中文总结.md) |
+| 2027-01-02 | 张小珺Jùn｜商业访谈录 × **Freda** | [162. 2026-2027跨年对谈](https://wav.pub/e/WPTK_O5pyWw2ya3eFsctk) | Podcast | 中文播客、智能通缩、投资 | [阅读总结](podcast/zhangxiaojun-162-freda-intelligence-deflation-podcast-中文总结.md) |
+| 2027-01-02 | IBM Mixture of Experts × **Martin Keen** | [Inside AI's black box: The year in interpretability](https://www.youtube.com/watch?v=6M6NGnJP1WA) | Podcast | 可解释性、J-space | [阅读总结](podcast/ibm-mixture-of-experts-interpretability-2026-podcast-中文总结.md) |
+| 2027-01-02 | The Cognitive Revolution × **Alex Volkov / Jared Lichtman** | [AI:AM: Was 2026 the Last Normal Year?](https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/) | Podcast | METR、RSI、token税 | [阅读总结](podcast/cognitive-revolution-ai-am-last-normal-year-podcast-中文总结.md) |
+| 2027-01-02 | Hard Fork × **Kevin Roose 等** | [2026 Was Unpredictable. 2027 Will Be Impossible.](https://poddebrief.com/debrief/hard-fork/2026-was-unpredictable-2027-will-be-impossible) | Podcast | 2027预测、agent采用 | [阅读总结](podcast/hard-fork-2027-predictions-podcast-中文总结.md) |
 | 2027-01-01 | Reuters × **Anthropic** | [Anthropic saw unsuccessful hacking attempts](https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631) | News | 安全、入侵、据报道 | [阅读总结](news/anthropic-hacking-attempt-security-first-中文总结.md) |
 | 2027-01-01 | xAI | [Musk claims Grok 5 outperforms other AI models](https://forklog.com/en/musk-claims-grok-5-outperforms-other-ai-models-in-engineering-tasks/) | News | Grok 5、beta、公司自述 | [阅读总结](news/xai-grok-5-beta-musk-中文总结.md) |
 | 2027-01-01 | The Information × **Broadcom / Oracle / OpenAI** | [Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips](https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331) | News | 芯片融资、Jalapeño、据报道 | [阅读总结](news/broadcom-oracle-loan-openai-jalapeno-reported-中文总结.md) |
@@ -1833,9 +1870,9 @@ AI 实验室、科技公司与初创团队的研究、产品、融资及行业�
 ├── README.md               # 产品式介绍页（静态 hero）
 ├── ARCHIVE.md              # 全部文章索引与每日记录
 ├── docs/                   # GitHub Pages 网页版
-├── podcast/                # 118 篇播客与访谈总结
-├── blog/                   # 139 篇博客与技术文章总结
-└── news/                   # 384 篇研究、产品、融资及行业新闻总结
+├── podcast/                # 122 篇播客与访谈总结
+├── blog/                   # 143 篇博客与技术文章总结
+└── news/                   # 390 篇研究、产品、融资及行业新闻总结
 ```
 
 ## 新增内容
